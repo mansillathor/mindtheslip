@@ -1,0 +1,1379 @@
+[
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "I started working here three years ago.",
+  "key": "FOR",
+  "second": "I ___ three years.",
+  "answers": "have (worked/been working/been employed) + here for ; have had + this job for",
+  "note": "Algo que empezó antes y sigue ahora: present perfect + for + periodo de tiempo."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "This is my first visit to Rome.",
+  "key": "NEVER",
+  "second": "I ___ Rome before.",
+  "answers": "have never + (been to/visited)",
+  "note": "Experiencias hasta ahora: have never been to. «Been to» es haber ido y vuelto."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "We last went to the beach in June.",
+  "key": "BEEN",
+  "second": "We ___ the beach since June.",
+  "answers": "have not + been (to/at/back to)",
+  "note": "Desde junio hasta ahora: present perfect negativo + since."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "It's two years since I saw Paula.",
+  "key": "SEEN",
+  "second": "I ___ two years.",
+  "answers": "have not seen + (Paula/her) (for/in)",
+  "note": "«Hace dos años que no la veo»: haven't seen her for two years."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "When did you start learning English?",
+  "key": "HOW",
+  "second": "___ been learning English?",
+  "answers": "How long + have you",
+  "note": "«¿Cuánto tiempo llevas...?» es how long have you been + -ing."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "I finished my homework and then I went to bed.",
+  "key": "BEFORE",
+  "second": "I finished my homework ___ bed.",
+  "answers": "before + (going/I went) to",
+  "note": "Before + -ing, o before + sujeto + verbo."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "How long is it since you moved to Madrid?",
+  "key": "DID",
+  "second": "When ___ to Madrid?",
+  "answers": "did + you (move/go/come)",
+  "note": "When pregunta por un momento del pasado, así que va con past simple."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "I've never eaten sushi before.",
+  "key": "TIME",
+  "second": "It's the ___ eaten sushi.",
+  "answers": "first time + [that] I have [ever]",
+  "note": "It's the first time va con present perfect, no con presente."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "The last time I spoke to Marta was in March.",
+  "key": "SPOKEN",
+  "second": "I ___ Marta since March.",
+  "answers": "have not + spoken (to/with)",
+  "note": "The last time + pasado equivale a haven't + participio + since."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "The film began before we got to the cinema.",
+  "key": "ALREADY",
+  "second": "When we got to the cinema, the film ___.",
+  "answers": "had + already (begun/started) ; had (begun/started) + already ; was already + (on/showing/playing/running)",
+  "note": "Una acción anterior a otra del pasado: past perfect."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "I'll finish the report and then I'll call you immediately.",
+  "key": "AS",
+  "second": "I'll call you ___ finished the report.",
+  "answers": "as soon as + I have",
+  "note": "Después de as soon as no se usa will, aunque hablemos del futuro."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "Our friends got there an hour before us.",
+  "key": "BEEN",
+  "second": "Our friends ___ an hour when we got there.",
+  "answers": "had [already] been + (there for/waiting for/there waiting for/waiting there for/there/waiting/there waiting/waiting there)",
+  "note": "Algo que duraba ya cuando ocurrió otra cosa: had been + for."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "I intended to call you, but I forgot.",
+  "key": "GOING",
+  "second": "I ___ you, but I forgot.",
+  "answers": "was going + to (call/phone/ring)",
+  "note": "Un plan que no se cumplió: was going to."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "I had only just sat down when the phone rang.",
+  "key": "SOONER",
+  "second": "No ___ the phone rang.",
+  "answers": "sooner had I + sat down than ; sooner did I + sit down than",
+  "note": "No sooner al principio obliga a invertir: had I sat; y la segunda parte va con than."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "As soon as she had left the house, it began to rain.",
+  "key": "HARDLY",
+  "second": "___ the house when it began to rain.",
+  "answers": "Hardly had + she left ; She had + hardly left",
+  "note": "Hardly al principio obliga a invertir (hardly had she...), y la segunda parte va con when."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "He only realised the truth much later.",
+  "key": "UNTIL",
+  "second": "It was ___ he realised the truth.",
+  "answers": "not until + (much later that/much later/a lot later that/a lot later)",
+  "note": "«No fue hasta... cuando» es it was not until... that."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "Next June is their fiftieth wedding anniversary.",
+  "key": "MARRIED",
+  "second": "By next June, they ___ fifty years.",
+  "answers": "will have been + (married for/married)",
+  "note": "Lo que ya se habrá cumplido en un momento futuro: will have + participio."
+ },
+ {
+  "level": "B1",
+  "topic": "passive",
+  "text": "Someone stole my bike last night.",
+  "key": "WAS",
+  "second": "My bike ___ last night.",
+  "answers": "was + stolen",
+  "note": "Pasiva en pasado: was + participio."
+ },
+ {
+  "level": "B1",
+  "topic": "passive",
+  "text": "People speak Portuguese in Brazil.",
+  "key": "SPOKEN",
+  "second": "Portuguese ___ Brazil.",
+  "answers": "is + spoken in ; is + the language spoken in",
+  "note": "Pasiva en presente: is + participio. Es el equivalente de «se habla»."
+ },
+ {
+  "level": "B1",
+  "topic": "passive",
+  "text": "They will open the new library in May.",
+  "key": "BE",
+  "second": "The new library ___ in May.",
+  "answers": "(will/is going to/is to) + be opened",
+  "note": "Pasiva en futuro: will be + participio."
+ },
+ {
+  "level": "B1",
+  "topic": "passive",
+  "text": "Gaudí designed this house.",
+  "key": "BY",
+  "second": "This house ___ Gaudí.",
+  "answers": "was designed + by",
+  "note": "En la pasiva, quien hace la acción va con by."
+ },
+ {
+  "level": "B1",
+  "topic": "passive",
+  "text": "They make these shoes in Elche.",
+  "key": "MADE",
+  "second": "These shoes ___ Elche.",
+  "answers": "are + made in",
+  "note": "Pasiva en presente con plural: are + participio."
+ },
+ {
+  "level": "B2",
+  "topic": "passive",
+  "text": "A mechanic repaired my car yesterday.",
+  "key": "HAD",
+  "second": "I ___ yesterday.",
+  "answers": "had my car + (repaired/fixed/mended) [by a mechanic]",
+  "note": "Cuando te lo hace otro: have something done."
+ },
+ {
+  "level": "B2",
+  "topic": "passive",
+  "text": "People say that the castle is haunted.",
+  "key": "SAID",
+  "second": "The castle ___ haunted.",
+  "answers": "is said + to be",
+  "note": "«Se dice que está...» es is said to be."
+ },
+ {
+  "level": "B2",
+  "topic": "passive",
+  "text": "They are painting our house this week.",
+  "key": "BEING",
+  "second": "Our house ___ this week.",
+  "answers": "is + being painted",
+  "note": "Pasiva en presente continuo: is being + participio."
+ },
+ {
+  "level": "B2",
+  "topic": "passive",
+  "text": "Someone needs to clean the windows.",
+  "key": "NEED",
+  "second": "The windows ___.",
+  "answers": "need + (cleaning/to be cleaned/a [good] clean) ; are in need + of cleaning",
+  "note": "Need + -ing tiene sentido pasivo: necesitan que las limpien."
+ },
+ {
+  "level": "B2",
+  "topic": "passive",
+  "text": "My parents let me stay out late at weekends.",
+  "key": "ALLOWED",
+  "second": "I ___ stay out late at weekends.",
+  "answers": "am + allowed [by my parents] to",
+  "note": "Let no tiene pasiva: se usa be allowed to."
+ },
+ {
+  "level": "B2",
+  "topic": "passive",
+  "text": "They made us wait for two hours.",
+  "key": "MADE",
+  "second": "We ___ for two hours.",
+  "answers": "were + made to wait",
+  "note": "En activa, make va sin to; en pasiva, con to: be made to do."
+ },
+ {
+  "level": "B2",
+  "topic": "passive",
+  "text": "Nobody has ever spoken to me like that.",
+  "key": "NEVER",
+  "second": "I ___ to like that.",
+  "answers": "have never + been (spoken/talked)",
+  "note": "En la pasiva, la preposición del verbo se queda: be spoken to."
+ },
+ {
+  "level": "B2",
+  "topic": "passive",
+  "text": "Someone should have told her about the meeting.",
+  "key": "BEEN",
+  "second": "She ___ about the meeting.",
+  "answers": "should have + been (told/informed/notified)",
+  "note": "Modal en pasiva y en pasado: should have been + participio."
+ },
+ {
+  "level": "C1",
+  "topic": "passive",
+  "text": "People believe that the thieves escaped by boat.",
+  "key": "HAVE",
+  "second": "The thieves are ___ by boat.",
+  "answers": "(believed/thought) + to have (escaped/got away/fled)",
+  "note": "«Se cree que escaparon»: are believed to have + participio, porque el hecho es anterior."
+ },
+ {
+  "level": "C1",
+  "topic": "passive",
+  "text": "Everyone expects that the minister will resign.",
+  "key": "EXPECTED",
+  "second": "It ___ the minister will resign.",
+  "answers": "is + [widely/generally] expected that ; is + expected by everyone [that] ; is + [widely/generally] expected",
+  "note": "Pasiva impersonal: it is expected that."
+ },
+ {
+  "level": "C1",
+  "topic": "passive",
+  "text": "The dentist had to take out one of my teeth.",
+  "key": "HAVE",
+  "second": "I had to ___ out by the dentist.",
+  "answers": "have (one of my teeth/a tooth) + (taken/pulled)",
+  "note": "Cuando te lo hace otro: have something done."
+ },
+ {
+  "level": "C1",
+  "topic": "passive",
+  "text": "Nobody had told me about the change.",
+  "key": "INFORMED",
+  "second": "I ___ the change.",
+  "answers": "had (not/never) + been informed (of/about)",
+  "note": "Pasiva en past perfect: had not been + participio. Se dice informed of o about."
+ },
+ {
+  "level": "B1",
+  "topic": "reported",
+  "text": "\"I'm tired,\" said Ana.",
+  "key": "WAS",
+  "second": "Ana said ___ tired.",
+  "answers": "[that] she + was",
+  "note": "En estilo indirecto, el presente pasa a pasado: am pasa a was."
+ },
+ {
+  "level": "B1",
+  "topic": "reported",
+  "text": "\"Where do you live?\" he asked me.",
+  "key": "LIVED",
+  "second": "He asked me ___.",
+  "answers": "where + I lived",
+  "note": "Las preguntas indirectas no llevan do/did y mantienen el orden sujeto + verbo."
+ },
+ {
+  "level": "B1",
+  "topic": "reported",
+  "text": "\"Don't touch the oven,\" Dad told me.",
+  "key": "NOT",
+  "second": "Dad told me ___ the oven.",
+  "answers": "not + to touch ; [that] I must not + touch ; [that] I was not + to touch",
+  "note": "Las órdenes negativas pasan a not to + infinitivo."
+ },
+ {
+  "level": "B1",
+  "topic": "reported",
+  "text": "\"Do you like jazz?\" she asked him.",
+  "key": "IF",
+  "second": "She asked him ___ jazz.",
+  "answers": "if + he liked",
+  "note": "Las preguntas de sí o no pasan con if o whether, sin do."
+ },
+ {
+  "level": "B1",
+  "topic": "reported",
+  "text": "\"I'll help you,\" Leo told me.",
+  "key": "WOULD",
+  "second": "Leo said ___ me.",
+  "answers": "[that] he + would help",
+  "note": "En estilo indirecto, will pasa a would."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"I'm sorry I broke the vase,\" said Tom.",
+  "key": "APOLOGISED",
+  "second": "Tom ___ the vase.",
+  "answers": "apologised + for (breaking/having broken)",
+  "note": "Apologise for + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"You stole my phone!\" she said to him.",
+  "key": "ACCUSED",
+  "second": "She ___ her phone.",
+  "answers": "accused him + of (stealing/having stolen/taking/having taken)",
+  "note": "Accuse somebody of + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"Why don't we go to the cinema?\" said Eva.",
+  "key": "SUGGESTED",
+  "second": "Eva ___ the cinema.",
+  "answers": "suggested + (going/[that] (we/they) (go/should go/could go/went)/a (trip/visit)) to",
+  "note": "Suggest va con -ing o con that + sujeto, nunca con «to» + infinitivo."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"Yes, I took the money,\" said the boy.",
+  "key": "ADMITTED",
+  "second": "The boy ___ the money.",
+  "answers": "admitted [to] + (taking/having taken/stealing/having stolen) ; admitted + [that] he (had taken/took/had stolen/stole)",
+  "note": "Admit va con -ing o con that + frase."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"I didn't tell anyone,\" said Rosa.",
+  "key": "DENIED",
+  "second": "Rosa ___ anyone.",
+  "answers": "denied + (telling/having told/[that] she (had told/told))",
+  "note": "Deny ya es negativo y va con -ing: denied telling anyone."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"Did you lock the door?\" he asked me.",
+  "key": "WHETHER",
+  "second": "He asked me ___ the door.",
+  "answers": "whether [or not] + I (had locked/locked)",
+  "note": "Pregunta indirecta de sí o no: whether + sujeto + verbo, un tiempo hacia atrás."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"You should see a doctor,\" Ben told me.",
+  "key": "ADVISED",
+  "second": "Ben ___ a doctor.",
+  "answers": "advised me + to (see/visit/go to/go and see/go to see/consult) ; advised [me] + [that] I [should] (see/visit/go to/consult)",
+  "note": "Advise somebody to do something."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"I'll pay for dinner, and that's final!\" said Ana.",
+  "key": "INSISTED",
+  "second": "Ana ___ for dinner.",
+  "answers": "insisted + ((on/upon) paying/[that] she (would pay/should pay/pay/was paying/was going to pay))",
+  "note": "Insist on + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"It was your fault,\" everybody told me.",
+  "key": "BLAMED",
+  "second": "Everybody ___ it.",
+  "answers": "blamed + me for",
+  "note": "Blame somebody for something."
+ },
+ {
+  "level": "B2",
+  "topic": "reported",
+  "text": "\"Be careful, the road is icy,\" she told us.",
+  "key": "WARNED",
+  "second": "She ___ the icy road.",
+  "answers": "warned us + (about/of/to be careful (on/of/with)/to watch out for/to beware of)",
+  "note": "Warn somebody about something."
+ },
+ {
+  "level": "C1",
+  "topic": "reported",
+  "text": "The manager wouldn't let us leave early.",
+  "key": "PERMISSION",
+  "second": "The manager refused to ___ early.",
+  "answers": "(give/grant) us + [his/her/their] permission to leave ; (give/grant) permission + for us to leave",
+  "note": "«Dar permiso para» es give somebody permission to."
+ },
+ {
+  "level": "C1",
+  "topic": "reported",
+  "text": "\"I wish I'd never sold the house,\" said Pablo.",
+  "key": "REGRETTED",
+  "second": "Pablo ___ the house.",
+  "answers": "regretted + ([ever] selling/[ever] having sold/[that] he had [ever] sold/(his/the) decision to sell/the sale of)",
+  "note": "Regret + -ing: arrepentirse de algo que ya se hizo."
+ },
+ {
+  "level": "C1",
+  "topic": "reported",
+  "text": "\"I'm not planning to resign,\" said the minister.",
+  "key": "INTEND",
+  "second": "The minister said that ___ resign.",
+  "answers": "(he/she/they) did + not intend to",
+  "note": "«No tener intención de» es not intend to; el presente pasa a pasado."
+ },
+ {
+  "level": "C1",
+  "topic": "reported",
+  "text": "\"Well done, you've won the race!\" Sara said to me.",
+  "key": "CONGRATULATED",
+  "second": "Sara ___ the race.",
+  "answers": "congratulated me + (on/for) (winning/having won) ; congratulated me + (on/for) my (victory/win) in",
+  "note": "Congratulate somebody on + -ing."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "If you don't hurry, you'll miss the bus.",
+  "key": "UNLESS",
+  "second": "You'll miss the bus ___.",
+  "answers": "unless + you hurry [up]",
+  "note": "Unless significa «a menos que, si no», y el verbo va en afirmativa."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "I don't have a car, so I can't drive you there.",
+  "key": "HAD",
+  "second": "If ___ a car, I could drive you there.",
+  "answers": "I + had ; only I + had",
+  "note": "Situación irreal en el presente: if + pasado, could/would + infinitivo."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "I'm sorry that I don't speak German.",
+  "key": "WISH",
+  "second": "I ___ German.",
+  "answers": "wish [that] I + (spoke/could speak/knew)",
+  "note": "Deseo sobre el presente: wish + pasado."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "It may rain, and then we'll stay at home.",
+  "key": "IF",
+  "second": "We'll stay at home ___.",
+  "answers": "if + it (rains/is raining/does rain/should rain/starts to rain/starts raining)",
+  "note": "Después de if no se usa will: if it rains."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "I didn't know you were ill, so I didn't call you.",
+  "key": "KNOWN",
+  "second": "If ___ you were ill, I would have called you.",
+  "answers": "I + had [only] known [that] ; only I + had known [that]",
+  "note": "Situación irreal en el pasado: if + had + participio."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "I regret not studying medicine.",
+  "key": "WISH",
+  "second": "I ___ medicine.",
+  "answers": "wish [that] I + had (studied/done/chosen)",
+  "note": "Lamento sobre el pasado: wish + had + participio."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "Take a jacket because it might get cold.",
+  "key": "CASE",
+  "second": "Take a jacket ___ cold.",
+  "answers": "in case + it (gets/should get/might get/is/should be/might be/becomes/turns)",
+  "note": "«Por si» es in case, y va con presente, no con will."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "You can borrow it, but you must give it back tomorrow.",
+  "key": "LONG",
+  "second": "You can borrow it ___ it back tomorrow.",
+  "answers": "(as/so) long as + you (give/bring/hand)",
+  "note": "«Siempre que, con la condición de que» es as long as + presente."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "I'd prefer you not to smoke in here.",
+  "key": "RATHER",
+  "second": "I'd ___ in here.",
+  "answers": "rather + you (did not smoke/not smoke/were not smoking)",
+  "note": "Would rather + otra persona va con pasado: I'd rather you didn't."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "It's a pity we live so far away.",
+  "key": "ONLY",
+  "second": "If ___ so far away!",
+  "answers": "only we + (did not live/were not living/were not)",
+  "note": "Deseo sobre el presente: if only + pasado."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "We arrived late because we got lost.",
+  "key": "ARRIVED",
+  "second": "We would ___ if we hadn't got lost.",
+  "answers": "not have + arrived [so] late ; have arrived + (on time/in time/earlier/sooner)",
+  "note": "Consecuencia irreal en el pasado: would (not) have + participio."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "I didn't know about the strike, so I didn't take the car.",
+  "key": "HAD",
+  "second": "___ about the strike, I would have taken the car.",
+  "answers": "Had I + (known/heard) ; If I had + (known/heard)",
+  "note": "En registro formal se quita if y se invierte: had I known."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "Without your help, I would have failed.",
+  "key": "BEEN",
+  "second": "If it ___ your help, I would have failed.",
+  "answers": "had not + been for",
+  "note": "«De no haber sido por» es if it hadn't been for."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "If you need anything, just call me.",
+  "key": "SHOULD",
+  "second": "___ anything, just call me.",
+  "answers": "Should you + (need/want/require) ; If you should + (need/want/require)",
+  "note": "En registro formal, should you need equivale a if you need."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "She isn't here because she missed the train.",
+  "key": "CAUGHT",
+  "second": "If she ___ train, she would be here now.",
+  "answers": "had + caught (the/her)",
+  "note": "Condicional mixta: causa en el pasado (had caught) y resultado en el presente (would be)."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "We really should leave now.",
+  "key": "HIGH",
+  "second": "It's ___ left.",
+  "answers": "high time + [that] we",
+  "note": "It's high time va con pasado, aunque hablemos de ahora."
+ },
+ {
+  "level": "B1",
+  "topic": "modals",
+  "text": "It isn't necessary to book a table.",
+  "key": "HAVE",
+  "second": "You ___ a table.",
+  "answers": "do not have + to (book/reserve)",
+  "note": "Don't have to es «no hace falta»; mustn't es «está prohibido»."
+ },
+ {
+  "level": "B1",
+  "topic": "modals",
+  "text": "I think it's a good idea for you to rest.",
+  "key": "SHOULD",
+  "second": "I think ___.",
+  "answers": "[that] you + should (rest/have a rest/take a rest/get some rest/have some rest/take some rest)",
+  "note": "Should para dar consejos, seguido de infinitivo sin to."
+ },
+ {
+  "level": "B1",
+  "topic": "modals",
+  "text": "Perhaps she's at work.",
+  "key": "MIGHT",
+  "second": "She ___ at work.",
+  "answers": "might + be",
+  "note": "«Quizá» se puede expresar con might + infinitivo sin to."
+ },
+ {
+  "level": "B1",
+  "topic": "modals",
+  "text": "You aren't allowed to park here.",
+  "key": "MUST",
+  "second": "You ___ here.",
+  "answers": "must + (not/never) park [your car]",
+  "note": "Mustn't expresa prohibición."
+ },
+ {
+  "level": "B1",
+  "topic": "modals",
+  "text": "I wasn't able to sleep last night.",
+  "key": "COULD",
+  "second": "I ___ last night.",
+  "answers": "could + not (sleep/get to sleep/get any sleep/fall asleep)",
+  "note": "El pasado de can't es couldn't."
+ },
+ {
+  "level": "B2",
+  "topic": "modals",
+  "text": "I'm sure he's at home because the lights are on.",
+  "key": "MUST",
+  "second": "He ___ at home because the lights are on.",
+  "answers": "must + be",
+  "note": "Cuando estás seguro de que algo es así: must + infinitivo."
+ },
+ {
+  "level": "B2",
+  "topic": "modals",
+  "text": "I'm sure she didn't see us.",
+  "key": "SEEN",
+  "second": "She ___ us.",
+  "answers": "(cannot/could not/will not/must not) have + seen",
+  "note": "Seguro de que algo no pasó: can't have + participio."
+ },
+ {
+  "level": "B2",
+  "topic": "modals",
+  "text": "It was a mistake for you to tell him.",
+  "key": "SHOULD",
+  "second": "You ___ him.",
+  "answers": "should (not/never) + have told",
+  "note": "Reproche sobre el pasado: shouldn't have + participio."
+ },
+ {
+  "level": "B2",
+  "topic": "modals",
+  "text": "It's possible that they forgot.",
+  "key": "MAY",
+  "second": "They ___.",
+  "answers": "may + have forgotten",
+  "note": "Posibilidad sobre el pasado: may have + participio."
+ },
+ {
+  "level": "B2",
+  "topic": "modals",
+  "text": "It wasn't necessary for you to bring food, but thanks.",
+  "key": "NEED",
+  "second": "You ___ food, but thanks.",
+  "answers": "need not + have brought ; did not need + to (bring/have brought) ; had no need + to bring",
+  "note": "Needn't have + participio: lo hiciste, pero no hacía falta."
+ },
+ {
+  "level": "B2",
+  "topic": "modals",
+  "text": "Shall I open the window?",
+  "key": "LIKE",
+  "second": "___ open the window?",
+  "answers": "Would you like + me to",
+  "note": "Would you like me to...?: «¿Quieres que...?»."
+ },
+ {
+  "level": "B2",
+  "topic": "modals",
+  "text": "I strongly advise you to call the police.",
+  "key": "BETTER",
+  "second": "You ___ the police.",
+  "answers": "had better + (call/ring/phone/contact)",
+  "note": "«Más te vale, deberías» es had better + infinitivo sin to."
+ },
+ {
+  "level": "B2",
+  "topic": "modals",
+  "text": "When I was small, my grandad used to tell me stories.",
+  "key": "WOULD",
+  "second": "When I was small, my grandad ___ stories.",
+  "answers": "would + [often/always/sometimes/regularly] tell me",
+  "note": "Would también sirve para costumbres del pasado, solo con acciones."
+ },
+ {
+  "level": "C1",
+  "topic": "modals",
+  "text": "I'm certain that he'll win.",
+  "key": "BOUND",
+  "second": "He ___ win.",
+  "answers": "is + bound to",
+  "note": "«Seguro que gana» es he's bound to win."
+ },
+ {
+  "level": "C1",
+  "topic": "modals",
+  "text": "There's no way that she wrote this.",
+  "key": "POSSIBLY",
+  "second": "She ___ this.",
+  "answers": "(could not/cannot) + possibly have written",
+  "note": "Possibly refuerza can't o couldn't: «es imposible que lo escribiera»."
+ },
+ {
+  "level": "C1",
+  "topic": "modals",
+  "text": "They probably won't agree.",
+  "key": "UNLIKELY",
+  "second": "They ___.",
+  "answers": "are + unlikely to agree",
+  "note": "«Es poco probable que» es be unlikely to."
+ },
+ {
+  "level": "C1",
+  "topic": "modals",
+  "text": "According to the timetable, the train should have left at six.",
+  "key": "DUE",
+  "second": "The train ___ at six.",
+  "answers": "(was/had been) due + (to leave/to depart/to go/to have left/to have departed/for departure/out)",
+  "note": "«Tener prevista la salida» es be due to leave."
+ },
+ {
+  "level": "B1",
+  "topic": "comparisons",
+  "text": "My brother is taller than me.",
+  "key": "AS",
+  "second": "I'm not ___ my brother.",
+  "answers": "(as/so) tall + as",
+  "note": "«No tan... como» es not as... as."
+ },
+ {
+  "level": "B1",
+  "topic": "comparisons",
+  "text": "No one in the class is as funny as Leo.",
+  "key": "FUNNIEST",
+  "second": "Leo is ___ the class.",
+  "answers": "the funniest + [person/student/one/boy/pupil/member/kid/child] in",
+  "note": "Superlativo: the + -est, y después in para el grupo."
+ },
+ {
+  "level": "B1",
+  "topic": "comparisons",
+  "text": "Your bag is cheaper than mine.",
+  "key": "EXPENSIVE",
+  "second": "My bag is ___ yours.",
+  "answers": "more expensive + than",
+  "note": "Los adjetivos largos forman el comparativo con more."
+ },
+ {
+  "level": "B1",
+  "topic": "comparisons",
+  "text": "The exam was easier than I expected.",
+  "key": "SO",
+  "second": "The exam wasn't ___ I expected.",
+  "answers": "so (difficult/hard/tough/bad) + as",
+  "note": "«No tan difícil como» es not so difficult as (o not as difficult as)."
+ },
+ {
+  "level": "B1",
+  "topic": "comparisons",
+  "text": "There's only a little milk left.",
+  "key": "MUCH",
+  "second": "There ___ milk left.",
+  "answers": "is not + [very/that/too] much",
+  "note": "Milk es incontable: much, no many."
+ },
+ {
+  "level": "B2",
+  "topic": "comparisons",
+  "text": "I've never read a better book.",
+  "key": "BEST",
+  "second": "It's ___ ever read.",
+  "answers": "the best book + [that] I have",
+  "note": "Superlativo + present perfect: the best book I've ever read."
+ },
+ {
+  "level": "B2",
+  "topic": "comparisons",
+  "text": "She plays better than anyone else in the team.",
+  "key": "PLAYER",
+  "second": "She's ___ the team.",
+  "answers": "the best player + (in/on/of)",
+  "note": "El superlativo de good es the best."
+ },
+ {
+  "level": "B2",
+  "topic": "comparisons",
+  "text": "If you practise more, you'll play better.",
+  "key": "THE",
+  "second": "The more you practise, ___ play.",
+  "answers": "the better + you [will/can]",
+  "note": "«Cuanto más..., mejor...» lleva «the» en las dos partes."
+ },
+ {
+  "level": "B2",
+  "topic": "comparisons",
+  "text": "The two hotels cost the same.",
+  "key": "EXPENSIVE",
+  "second": "One hotel is ___ the other.",
+  "answers": "[just/exactly] as expensive + as ; no more expensive + than",
+  "note": "Igualdad: as + adjetivo + as."
+ },
+ {
+  "level": "B2",
+  "topic": "comparisons",
+  "text": "He was more patient in the past.",
+  "key": "LESS",
+  "second": "He's ___ he used to be.",
+  "answers": "[much/far/a lot] less patient + [now] than",
+  "note": "Less + adjetivo + than: «menos... que»."
+ },
+ {
+  "level": "B2",
+  "topic": "comparisons",
+  "text": "There were fewer people than we expected.",
+  "key": "MANY",
+  "second": "There weren't ___ we expected.",
+  "answers": "(as/so) many people + (as/there as)",
+  "note": "People es plural: many. «No tantos... como» es not as many... as."
+ },
+ {
+  "level": "C1",
+  "topic": "comparisons",
+  "text": "The flat is much smaller than the photos suggest.",
+  "key": "NOWHERE",
+  "second": "The flat is ___ the photos suggest.",
+  "answers": "nowhere near + (as/so) (big/large/spacious) as ; nowhere near + the size [that]",
+  "note": "«Ni de lejos tan... como» es nowhere near as... as."
+ },
+ {
+  "level": "C1",
+  "topic": "comparisons",
+  "text": "Paris is far more expensive than Lisbon.",
+  "key": "DEAL",
+  "second": "Paris is ___ expensive than Lisbon.",
+  "answers": "a (great/good) deal + more",
+  "note": "«Mucho más» en registro formal: a great deal more."
+ },
+ {
+  "level": "C1",
+  "topic": "comparisons",
+  "text": "He's more a singer than an actor.",
+  "key": "MUCH",
+  "second": "He's not ___ a singer.",
+  "answers": "so much + [of] an actor as",
+  "note": "Not so much A as B: «no tanto A como B»."
+ },
+ {
+  "level": "C1",
+  "topic": "comparisons",
+  "text": "No other player has scored as many goals as she has.",
+  "key": "MORE",
+  "second": "She has scored ___ player.",
+  "answers": "more goals than + any other",
+  "note": "«Más que ningún otro» es more than any other + singular."
+ },
+ {
+  "level": "C1",
+  "topic": "comparisons",
+  "text": "The new model costs twice as much as the old one.",
+  "key": "PRICE",
+  "second": "The new model is ___ the old one.",
+  "answers": "(twice/double) the + price of",
+  "note": "«El doble de precio que» es twice the price of."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "Learning languages is fun.",
+  "key": "IT",
+  "second": "___ learn languages.",
+  "answers": "It is + [really/great/good] fun to",
+  "note": "En inglés el sujeto it es obligatorio: it is fun to."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "I like football more than tennis.",
+  "key": "PREFER",
+  "second": "I ___ tennis.",
+  "answers": "prefer football + (to/over)",
+  "note": "Prefer something to something, nunca «than»."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "Let's go out tonight.",
+  "key": "ABOUT",
+  "second": "How ___ tonight?",
+  "answers": "about + (going/we go/us going/if we (go/went)) out",
+  "note": "How about + -ing para hacer propuestas."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "I need an hour to get to work.",
+  "key": "TAKES",
+  "second": "It ___ to get to work.",
+  "answers": "takes me + (an/one) hour ; takes (an/one) hour + for me",
+  "note": "«Tardo una hora» es it takes me an hour."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "She's too young to drive.",
+  "key": "OLD",
+  "second": "She isn't ___ drive.",
+  "answers": "old enough + to",
+  "note": "Enough va detrás del adjetivo: old enough."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "I'm very excited about seeing you.",
+  "key": "LOOKING",
+  "second": "I'm really ___ you.",
+  "answers": "looking forward + to seeing",
+  "note": "Look forward to + -ing: aquí to es una preposición."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "Getting up early isn't a problem for me any more.",
+  "key": "USED",
+  "second": "I'm ___ up early now.",
+  "answers": "used to + (getting/waking)",
+  "note": "Be used to + -ing: «estar acostumbrado a»."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "I'm sorry I was so rude.",
+  "key": "REGRET",
+  "second": "I ___ so rude.",
+  "answers": "regret + (being/having been/[that] I was)",
+  "note": "Regret + -ing: arrepentirse de algo que ya se hizo."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "Because of the storm, we couldn't go to the party.",
+  "key": "PREVENTED",
+  "second": "The storm ___ to the party.",
+  "answers": "prevented us + [from] (going/getting)",
+  "note": "Prevent somebody from + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "I managed to pass the exam.",
+  "key": "SUCCEEDED",
+  "second": "I ___ the exam.",
+  "answers": "succeeded + in passing",
+  "note": "Manage to + infinitivo, pero succeed in + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "It's not worth arguing with him.",
+  "key": "POINT",
+  "second": "There's ___ with him.",
+  "answers": "(no/not much/not any/little) point + [in] arguing",
+  "note": "«No tiene sentido» es there's no point in + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "Could you turn the music down, please?",
+  "key": "MIND",
+  "second": "Would ___ the music down, please?",
+  "answers": "you mind + turning",
+  "note": "Would you mind + -ing para pedir algo con educación."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "I don't feel like cooking tonight.",
+  "key": "MOOD",
+  "second": "I'm not ___ tonight.",
+  "answers": "(in the/in any) mood + (for cooking/to cook) ; in a cooking + mood",
+  "note": "«No estar de humor para» es not be in the mood for + -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "He didn't mean to offend you.",
+  "key": "INTENTION",
+  "second": "He had ___ you.",
+  "answers": "no intention + (of offending/to offend)",
+  "note": "«No tener intención de» es have no intention of + -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "I couldn't help laughing when I saw him.",
+  "key": "MYSELF",
+  "second": "I couldn't ___ when I saw him.",
+  "answers": "(stop/prevent) myself + [from] laughing ; (keep/restrain) myself + from laughing",
+  "note": "«No poder evitar» se dice también couldn't stop myself + -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "She finds it difficult to express her feelings.",
+  "key": "DIFFICULTY",
+  "second": "She ___ her feelings.",
+  "answers": "(has/finds/experiences) [great/some/a lot of] difficulty + [in] expressing",
+  "note": "«Tener dificultad para» es have difficulty (in) + -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "They don't want him to join the club.",
+  "key": "OPPOSED",
+  "second": "They ___ the club.",
+  "answers": "are opposed + to ((him/his) joining/letting him join)",
+  "note": "Be opposed to + -ing: aquí to es una preposición."
+ },
+ {
+  "level": "B1",
+  "topic": "linkers",
+  "text": "Although it was raining, we went out.",
+  "key": "BUT",
+  "second": "It ___ went out.",
+  "answers": "was raining + but we [still]",
+  "note": "Although y but no se usan juntos en la misma frase: o uno u otro."
+ },
+ {
+  "level": "B1",
+  "topic": "linkers",
+  "text": "The soup was very hot, so I couldn't eat it.",
+  "key": "TOO",
+  "second": "The soup was ___ eat.",
+  "answers": "too hot + (for me to/to)",
+  "note": "Too + adjetivo + to: «demasiado... para». No se repite it al final."
+ },
+ {
+  "level": "B1",
+  "topic": "linkers",
+  "text": "I went to the shop because I needed milk.",
+  "key": "SO",
+  "second": "I ___ to the shop.",
+  "answers": "needed [some] milk + so I went",
+  "note": "Because introduce la causa; so, la consecuencia."
+ },
+ {
+  "level": "B1",
+  "topic": "linkers",
+  "text": "She learnt English because she wanted to work abroad.",
+  "key": "ORDER",
+  "second": "She learnt English ___ abroad.",
+  "answers": "in order + to work",
+  "note": "La finalidad se expresa con (in order) to + infinitivo, nunca con «for to»."
+ },
+ {
+  "level": "B1",
+  "topic": "linkers",
+  "text": "It was a cold day, but we swam in the sea.",
+  "key": "ALTHOUGH",
+  "second": "We swam in the sea ___ cold day.",
+  "answers": "although + it was a [very]",
+  "note": "Although + sujeto + verbo: «aunque»."
+ },
+ {
+  "level": "B2",
+  "topic": "linkers",
+  "text": "Although he was ill, he went to work.",
+  "key": "DESPITE",
+  "second": "He went to work ___ ill.",
+  "answers": "despite + (being/having been/feeling/the fact [that] he was)",
+  "note": "Despite va con sustantivo o -ing, y sin of."
+ },
+ {
+  "level": "B2",
+  "topic": "linkers",
+  "text": "It was such a boring film that we left.",
+  "key": "SO",
+  "second": "The film ___ we left.",
+  "answers": "was so + boring [that] ; bored us + so much [that]",
+  "note": "So + adjetivo, pero such a + adjetivo + sustantivo."
+ },
+ {
+  "level": "B2",
+  "topic": "linkers",
+  "text": "It rained, so the match was cancelled.",
+  "key": "DUE",
+  "second": "The match was cancelled ___ rain.",
+  "answers": "due + to [the] [heavy]",
+  "note": "«Debido a» es due to + sustantivo."
+ },
+ {
+  "level": "B2",
+  "topic": "linkers",
+  "text": "Although the traffic was heavy, we arrived on time.",
+  "key": "SPITE",
+  "second": "We arrived on time ___ heavy traffic.",
+  "answers": "in spite + of [the]",
+  "note": "«A pesar de» es in spite of o despite, con sustantivo o -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "linkers",
+  "text": "I spoke quietly because I didn't want to wake the baby.",
+  "key": "SO",
+  "second": "I spoke quietly ___ wake the baby.",
+  "answers": "so as + (not to/to not) ; so [that] I + (would/did/might) not",
+  "note": "La finalidad negativa es so as not to o in order not to; «to not» suena menos natural."
+ },
+ {
+  "level": "B2",
+  "topic": "linkers",
+  "text": "He speaks English and he also speaks Arabic.",
+  "key": "WELL",
+  "second": "He speaks Arabic ___ English.",
+  "answers": "as well + as",
+  "note": "«Además de» es as well as."
+ },
+ {
+  "level": "B2",
+  "topic": "linkers",
+  "text": "Tom was the only person who didn't pass.",
+  "key": "APART",
+  "second": "Everyone passed ___.",
+  "answers": "apart + from (Tom/him)",
+  "note": "«Aparte de, excepto» es apart from."
+ },
+ {
+  "level": "C1",
+  "topic": "linkers",
+  "text": "I can try as hard as I like, but I can't open it.",
+  "key": "MATTER",
+  "second": "I can't open it, ___ I try.",
+  "answers": "no matter + how (hard/much)",
+  "note": "No matter how + adjetivo o adverbio: «por mucho que»."
+ },
+ {
+  "level": "C1",
+  "topic": "linkers",
+  "text": "Although he's rich, he isn't happy.",
+  "key": "AS",
+  "second": "Rich ___, he isn't happy.",
+  "answers": "as + he (is/may be/might be)",
+  "note": "Adjetivo + as + sujeto + verbo equivale a although."
+ },
+ {
+  "level": "C1",
+  "topic": "linkers",
+  "text": "He told nobody because he was afraid of losing his job.",
+  "key": "FEAR",
+  "second": "He told nobody ___ his job.",
+  "answers": "(for/out of/through) fear + (of losing/[that] he (would/might/could/may/should) lose)",
+  "note": "«Por miedo a» es for fear of + -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "linkers",
+  "text": "If you consider his age, he's very fit.",
+  "key": "ACCOUNT",
+  "second": "If you ___, he's very fit.",
+  "answers": "take his age + into account ; take into account + his age ; take account + of his age",
+  "note": "«Tener en cuenta» es take into account o take something into account."
+ },
+ {
+  "level": "C1",
+  "topic": "linkers",
+  "text": "He lost his passport and his phone.",
+  "key": "ONLY",
+  "second": "Not ___ his passport, but he also lost his phone.",
+  "answers": "only did + he lose",
+  "note": "Not only al principio obliga a invertir: not only did he lose."
+ },
+ {
+  "level": "B1",
+  "topic": "phrasal",
+  "text": "I'll collect you at the station.",
+  "key": "PICK",
+  "second": "I'll ___ at the station.",
+  "answers": "pick + you up",
+  "note": "Pick somebody up: el pronombre va siempre en medio."
+ },
+ {
+  "level": "B1",
+  "topic": "phrasal",
+  "text": "He stopped smoking last year.",
+  "key": "GAVE",
+  "second": "He ___ last year.",
+  "answers": "gave up + (smoking/cigarettes) ; gave + smoking up",
+  "note": "«Dejar» un hábito es give up + -ing."
+ },
+ {
+  "level": "B1",
+  "topic": "phrasal",
+  "text": "I have a good relationship with my sister.",
+  "key": "GET",
+  "second": "I ___ my sister.",
+  "answers": "get (on/along) + ([very/really] well/great/fine) with ; get (on/along) + with",
+  "note": "«Llevarse bien con» es get on (well) with."
+ },
+ {
+  "level": "B1",
+  "topic": "phrasal",
+  "text": "I'm trying to find my keys.",
+  "key": "LOOKING",
+  "second": "I ___ my keys.",
+  "answers": "am + looking [everywhere] for",
+  "note": "«Buscar» es look for."
+ },
+ {
+  "level": "B1",
+  "topic": "phrasal",
+  "text": "The plane left at six.",
+  "key": "TOOK",
+  "second": "The plane ___ six.",
+  "answers": "took + off at",
+  "note": "«Despegar» es take off."
+ },
+ {
+  "level": "B2",
+  "topic": "phrasal",
+  "text": "They postponed the meeting until Friday.",
+  "key": "PUT",
+  "second": "The meeting ___ until Friday.",
+  "answers": "(was/has been) + put (off/back)",
+  "note": "«Aplazar» es put off."
+ },
+ {
+  "level": "B2",
+  "topic": "phrasal",
+  "text": "I can't tolerate this noise.",
+  "key": "UP",
+  "second": "I can't ___ this noise.",
+  "answers": "put + up with",
+  "note": "«Soportar» es put up with."
+ },
+ {
+  "level": "B2",
+  "topic": "phrasal",
+  "text": "We have no milk left.",
+  "key": "RUN",
+  "second": "We ___ milk.",
+  "answers": "have + run out of",
+  "note": "«Quedarse sin» es run out of."
+ },
+ {
+  "level": "B2",
+  "topic": "phrasal",
+  "text": "She's very similar to her mother.",
+  "key": "TAKES",
+  "second": "She ___ her mother.",
+  "answers": "takes + after",
+  "note": "«Salir a, parecerse a» alguien de la familia es take after."
+ },
+ {
+  "level": "B2",
+  "topic": "phrasal",
+  "text": "I met an old friend by chance.",
+  "key": "RAN",
+  "second": "I ___ an old friend.",
+  "answers": "ran + (into/across)",
+  "note": "«Encontrarse con alguien por casualidad» es run into."
+ },
+ {
+  "level": "B2",
+  "topic": "phrasal",
+  "text": "In the end, he rejected the job offer.",
+  "key": "TURNED",
+  "second": "In the end, he ___.",
+  "answers": "turned down + (the job offer/the job/the offer) ; turned + (the job offer/the job/the offer/it) down",
+  "note": "«Rechazar» es turn down."
+ },
+ {
+  "level": "B2",
+  "topic": "phrasal",
+  "text": "You're the one who has to decide.",
+  "key": "UP",
+  "second": "It's ___ decide.",
+  "answers": "up + to you to",
+  "note": "«Depende de ti, te toca a ti» es it's up to you."
+ },
+ {
+  "level": "C1",
+  "topic": "phrasal",
+  "text": "I suddenly realised that I was wrong.",
+  "key": "DAWNED",
+  "second": "It ___ I was wrong.",
+  "answers": "[suddenly] dawned + (on me that/upon me that/on me/upon me)",
+  "note": "«Caer en la cuenta» es it dawned on me that."
+ },
+ {
+  "level": "C1",
+  "topic": "phrasal",
+  "text": "I can't understand why he left.",
+  "key": "MAKE",
+  "second": "I can't ___ why he left.",
+  "answers": "make + (out/[any] sense of/head or tail of/head nor tail of)",
+  "note": "«Entender, descifrar» es make out."
+ },
+ {
+  "level": "C1",
+  "topic": "phrasal",
+  "text": "His plan failed because of a lack of money.",
+  "key": "FELL",
+  "second": "His plan ___ because of a lack of money.",
+  "answers": "fell + (through/apart/flat/by the wayside)",
+  "note": "«Fracasar, quedar en nada» un plan es fall through."
+ },
+ {
+  "level": "C1",
+  "topic": "phrasal",
+  "text": "I completely forgot about the meeting.",
+  "key": "SLIPPED",
+  "second": "The meeting ___.",
+  "answers": "[had] [completely/totally] slipped + my (mind/memory) ; [had] slipped + my (mind/memory) completely",
+  "note": "«Se me pasó» es it slipped my mind."
+ },
+ {
+  "level": "C1",
+  "topic": "phrasal",
+  "text": "She criticises him all the time.",
+  "key": "FAULT",
+  "second": "She's ___ him.",
+  "answers": "(always/constantly/forever/continually) finding + fault with",
+  "note": "«Sacarle defectos a» es find fault with."
+ }
+]

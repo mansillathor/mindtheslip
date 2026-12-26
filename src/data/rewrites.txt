@@ -1,0 +1,157 @@
+# level|topic|first sentence|KEY WORD|second sentence with a gap ___|answers|explanation
+# Answers: "+" splits the two halves (one point each, as in the exam), ";" separates whole answers,
+# (a/b) is a choice and [x] is optional. The first combination, without the optional words, is the model answer.
+# Write full forms (I have, did not): the game also accepts the contractions.
+B1|tenses|I started working here three years ago.|FOR|I ___ three years.|have (worked/been working/been employed) + here for ; have had + this job for|Algo que empezó antes y sigue ahora: present perfect + for + periodo de tiempo.
+B1|tenses|This is my first visit to Rome.|NEVER|I ___ Rome before.|have never + (been to/visited)|Experiencias hasta ahora: have never been to. «Been to» es haber ido y vuelto.
+B1|tenses|We last went to the beach in June.|BEEN|We ___ the beach since June.|have not + been (to/at/back to)|Desde junio hasta ahora: present perfect negativo + since.
+B1|tenses|It's two years since I saw Paula.|SEEN|I ___ two years.|have not seen + (Paula/her) (for/in)|«Hace dos años que no la veo»: haven't seen her for two years.
+B1|tenses|When did you start learning English?|HOW|___ been learning English?|How long + have you|«¿Cuánto tiempo llevas...?» es how long have you been + -ing.
+B1|tenses|I finished my homework and then I went to bed.|BEFORE|I finished my homework ___ bed.|before + (going/I went) to|Before + -ing, o before + sujeto + verbo.
+B1|tenses|How long is it since you moved to Madrid?|DID|When ___ to Madrid?|did + you (move/go/come)|When pregunta por un momento del pasado, así que va con past simple.
+B2|tenses|I've never eaten sushi before.|TIME|It's the ___ eaten sushi.|first time + [that] I have [ever]|It's the first time va con present perfect, no con presente.
+B2|tenses|The last time I spoke to Marta was in March.|SPOKEN|I ___ Marta since March.|have not + spoken (to/with)|The last time + pasado equivale a haven't + participio + since.
+B2|tenses|The film began before we got to the cinema.|ALREADY|When we got to the cinema, the film ___.|had + already (begun/started) ; had (begun/started) + already ; was already + (on/showing/playing/running)|Una acción anterior a otra del pasado: past perfect.
+B2|tenses|I'll finish the report and then I'll call you immediately.|AS|I'll call you ___ finished the report.|as soon as + I have|Después de as soon as no se usa will, aunque hablemos del futuro.
+B2|tenses|Our friends got there an hour before us.|BEEN|Our friends ___ an hour when we got there.|had [already] been + (there for/waiting for/there waiting for/waiting there for/there/waiting/there waiting/waiting there)|Algo que duraba ya cuando ocurrió otra cosa: had been + for.
+B2|tenses|I intended to call you, but I forgot.|GOING|I ___ you, but I forgot.|was going + to (call/phone/ring)|Un plan que no se cumplió: was going to.
+C1|tenses|I had only just sat down when the phone rang.|SOONER|No ___ the phone rang.|sooner had I + sat down than ; sooner did I + sit down than|No sooner al principio obliga a invertir: had I sat; y la segunda parte va con than.
+C1|tenses|As soon as she had left the house, it began to rain.|HARDLY|___ the house when it began to rain.|Hardly had + she left ; She had + hardly left|Hardly al principio obliga a invertir (hardly had she...), y la segunda parte va con when.
+C1|tenses|He only realised the truth much later.|UNTIL|It was ___ he realised the truth.|not until + (much later that/much later/a lot later that/a lot later)|«No fue hasta... cuando» es it was not until... that.
+C1|tenses|Next June is their fiftieth wedding anniversary.|MARRIED|By next June, they ___ fifty years.|will have been + (married for/married)|Lo que ya se habrá cumplido en un momento futuro: will have + participio.
+B1|passive|Someone stole my bike last night.|WAS|My bike ___ last night.|was + stolen|Pasiva en pasado: was + participio.
+B1|passive|People speak Portuguese in Brazil.|SPOKEN|Portuguese ___ Brazil.|is + spoken in ; is + the language spoken in|Pasiva en presente: is + participio. Es el equivalente de «se habla».
+B1|passive|They will open the new library in May.|BE|The new library ___ in May.|(will/is going to/is to) + be opened|Pasiva en futuro: will be + participio.
+B1|passive|Gaudí designed this house.|BY|This house ___ Gaudí.|was designed + by|En la pasiva, quien hace la acción va con by.
+B1|passive|They make these shoes in Elche.|MADE|These shoes ___ Elche.|are + made in|Pasiva en presente con plural: are + participio.
+B2|passive|A mechanic repaired my car yesterday.|HAD|I ___ yesterday.|had my car + (repaired/fixed/mended) [by a mechanic]|Cuando te lo hace otro: have something done.
+B2|passive|People say that the castle is haunted.|SAID|The castle ___ haunted.|is said + to be|«Se dice que está...» es is said to be.
+B2|passive|They are painting our house this week.|BEING|Our house ___ this week.|is + being painted|Pasiva en presente continuo: is being + participio.
+B2|passive|Someone needs to clean the windows.|NEED|The windows ___.|need + (cleaning/to be cleaned/a [good] clean) ; are in need + of cleaning|Need + -ing tiene sentido pasivo: necesitan que las limpien.
+B2|passive|My parents let me stay out late at weekends.|ALLOWED|I ___ stay out late at weekends.|am + allowed [by my parents] to|Let no tiene pasiva: se usa be allowed to.
+B2|passive|They made us wait for two hours.|MADE|We ___ for two hours.|were + made to wait|En activa, make va sin to; en pasiva, con to: be made to do.
+B2|passive|Nobody has ever spoken to me like that.|NEVER|I ___ to like that.|have never + been (spoken/talked)|En la pasiva, la preposición del verbo se queda: be spoken to.
+B2|passive|Someone should have told her about the meeting.|BEEN|She ___ about the meeting.|should have + been (told/informed/notified)|Modal en pasiva y en pasado: should have been + participio.
+C1|passive|People believe that the thieves escaped by boat.|HAVE|The thieves are ___ by boat.|(believed/thought) + to have (escaped/got away/fled)|«Se cree que escaparon»: are believed to have + participio, porque el hecho es anterior.
+C1|passive|Everyone expects that the minister will resign.|EXPECTED|It ___ the minister will resign.|is + [widely/generally] expected that ; is + expected by everyone [that] ; is + [widely/generally] expected|Pasiva impersonal: it is expected that.
+C1|passive|The dentist had to take out one of my teeth.|HAVE|I had to ___ out by the dentist.|have (one of my teeth/a tooth) + (taken/pulled)|Cuando te lo hace otro: have something done.
+C1|passive|Nobody had told me about the change.|INFORMED|I ___ the change.|had (not/never) + been informed (of/about)|Pasiva en past perfect: had not been + participio. Se dice informed of o about.
+B1|reported|"I'm tired," said Ana.|WAS|Ana said ___ tired.|[that] she + was|En estilo indirecto, el presente pasa a pasado: am pasa a was.
+B1|reported|"Where do you live?" he asked me.|LIVED|He asked me ___.|where + I lived|Las preguntas indirectas no llevan do/did y mantienen el orden sujeto + verbo.
+B1|reported|"Don't touch the oven," Dad told me.|NOT|Dad told me ___ the oven.|not + to touch ; [that] I must not + touch ; [that] I was not + to touch|Las órdenes negativas pasan a not to + infinitivo.
+B1|reported|"Do you like jazz?" she asked him.|IF|She asked him ___ jazz.|if + he liked|Las preguntas de sí o no pasan con if o whether, sin do.
+B1|reported|"I'll help you," Leo told me.|WOULD|Leo said ___ me.|[that] he + would help|En estilo indirecto, will pasa a would.
+B2|reported|"I'm sorry I broke the vase," said Tom.|APOLOGISED|Tom ___ the vase.|apologised + for (breaking/having broken)|Apologise for + -ing.
+B2|reported|"You stole my phone!" she said to him.|ACCUSED|She ___ her phone.|accused him + of (stealing/having stolen/taking/having taken)|Accuse somebody of + -ing.
+B2|reported|"Why don't we go to the cinema?" said Eva.|SUGGESTED|Eva ___ the cinema.|suggested + (going/[that] (we/they) (go/should go/could go/went)/a (trip/visit)) to|Suggest va con -ing o con that + sujeto, nunca con «to» + infinitivo.
+B2|reported|"Yes, I took the money," said the boy.|ADMITTED|The boy ___ the money.|admitted [to] + (taking/having taken/stealing/having stolen) ; admitted + [that] he (had taken/took/had stolen/stole)|Admit va con -ing o con that + frase.
+B2|reported|"I didn't tell anyone," said Rosa.|DENIED|Rosa ___ anyone.|denied + (telling/having told/[that] she (had told/told))|Deny ya es negativo y va con -ing: denied telling anyone.
+B2|reported|"Did you lock the door?" he asked me.|WHETHER|He asked me ___ the door.|whether [or not] + I (had locked/locked)|Pregunta indirecta de sí o no: whether + sujeto + verbo, un tiempo hacia atrás.
+B2|reported|"You should see a doctor," Ben told me.|ADVISED|Ben ___ a doctor.|advised me + to (see/visit/go to/go and see/go to see/consult) ; advised [me] + [that] I [should] (see/visit/go to/consult)|Advise somebody to do something.
+B2|reported|"I'll pay for dinner, and that's final!" said Ana.|INSISTED|Ana ___ for dinner.|insisted + ((on/upon) paying/[that] she (would pay/should pay/pay/was paying/was going to pay))|Insist on + -ing.
+B2|reported|"It was your fault," everybody told me.|BLAMED|Everybody ___ it.|blamed + me for|Blame somebody for something.
+B2|reported|"Be careful, the road is icy," she told us.|WARNED|She ___ the icy road.|warned us + (about/of/to be careful (on/of/with)/to watch out for/to beware of)|Warn somebody about something.
+C1|reported|The manager wouldn't let us leave early.|PERMISSION|The manager refused to ___ early.|(give/grant) us + [his/her/their] permission to leave ; (give/grant) permission + for us to leave|«Dar permiso para» es give somebody permission to.
+C1|reported|"I wish I'd never sold the house," said Pablo.|REGRETTED|Pablo ___ the house.|regretted + ([ever] selling/[ever] having sold/[that] he had [ever] sold/(his/the) decision to sell/the sale of)|Regret + -ing: arrepentirse de algo que ya se hizo.
+C1|reported|"I'm not planning to resign," said the minister.|INTEND|The minister said that ___ resign.|(he/she/they) did + not intend to|«No tener intención de» es not intend to; el presente pasa a pasado.
+C1|reported|"Well done, you've won the race!" Sara said to me.|CONGRATULATED|Sara ___ the race.|congratulated me + (on/for) (winning/having won) ; congratulated me + (on/for) my (victory/win) in|Congratulate somebody on + -ing.
+B1|conditionals|If you don't hurry, you'll miss the bus.|UNLESS|You'll miss the bus ___.|unless + you hurry [up]|Unless significa «a menos que, si no», y el verbo va en afirmativa.
+B1|conditionals|I don't have a car, so I can't drive you there.|HAD|If ___ a car, I could drive you there.|I + had ; only I + had|Situación irreal en el presente: if + pasado, could/would + infinitivo.
+B1|conditionals|I'm sorry that I don't speak German.|WISH|I ___ German.|wish [that] I + (spoke/could speak/knew)|Deseo sobre el presente: wish + pasado.
+B1|conditionals|It may rain, and then we'll stay at home.|IF|We'll stay at home ___.|if + it (rains/is raining/does rain/should rain/starts to rain/starts raining)|Después de if no se usa will: if it rains.
+B2|conditionals|I didn't know you were ill, so I didn't call you.|KNOWN|If ___ you were ill, I would have called you.|I + had [only] known [that] ; only I + had known [that]|Situación irreal en el pasado: if + had + participio.
+B2|conditionals|I regret not studying medicine.|WISH|I ___ medicine.|wish [that] I + had (studied/done/chosen)|Lamento sobre el pasado: wish + had + participio.
+B2|conditionals|Take a jacket because it might get cold.|CASE|Take a jacket ___ cold.|in case + it (gets/should get/might get/is/should be/might be/becomes/turns)|«Por si» es in case, y va con presente, no con will.
+B2|conditionals|You can borrow it, but you must give it back tomorrow.|LONG|You can borrow it ___ it back tomorrow.|(as/so) long as + you (give/bring/hand)|«Siempre que, con la condición de que» es as long as + presente.
+B2|conditionals|I'd prefer you not to smoke in here.|RATHER|I'd ___ in here.|rather + you (did not smoke/not smoke/were not smoking)|Would rather + otra persona va con pasado: I'd rather you didn't.
+B2|conditionals|It's a pity we live so far away.|ONLY|If ___ so far away!|only we + (did not live/were not living/were not)|Deseo sobre el presente: if only + pasado.
+B2|conditionals|We arrived late because we got lost.|ARRIVED|We would ___ if we hadn't got lost.|not have + arrived [so] late ; have arrived + (on time/in time/earlier/sooner)|Consecuencia irreal en el pasado: would (not) have + participio.
+C1|conditionals|I didn't know about the strike, so I didn't take the car.|HAD|___ about the strike, I would have taken the car.|Had I + (known/heard) ; If I had + (known/heard)|En registro formal se quita if y se invierte: had I known.
+C1|conditionals|Without your help, I would have failed.|BEEN|If it ___ your help, I would have failed.|had not + been for|«De no haber sido por» es if it hadn't been for.
+C1|conditionals|If you need anything, just call me.|SHOULD|___ anything, just call me.|Should you + (need/want/require) ; If you should + (need/want/require)|En registro formal, should you need equivale a if you need.
+C1|conditionals|She isn't here because she missed the train.|CAUGHT|If she ___ train, she would be here now.|had + caught (the/her)|Condicional mixta: causa en el pasado (had caught) y resultado en el presente (would be).
+C1|conditionals|We really should leave now.|HIGH|It's ___ left.|high time + [that] we|It's high time va con pasado, aunque hablemos de ahora.
+B1|modals|It isn't necessary to book a table.|HAVE|You ___ a table.|do not have + to (book/reserve)|Don't have to es «no hace falta»; mustn't es «está prohibido».
+B1|modals|I think it's a good idea for you to rest.|SHOULD|I think ___.|[that] you + should (rest/have a rest/take a rest/get some rest/have some rest/take some rest)|Should para dar consejos, seguido de infinitivo sin to.
+B1|modals|Perhaps she's at work.|MIGHT|She ___ at work.|might + be|«Quizá» se puede expresar con might + infinitivo sin to.
+B1|modals|You aren't allowed to park here.|MUST|You ___ here.|must + (not/never) park [your car]|Mustn't expresa prohibición.
+B1|modals|I wasn't able to sleep last night.|COULD|I ___ last night.|could + not (sleep/get to sleep/get any sleep/fall asleep)|El pasado de can't es couldn't.
+B2|modals|I'm sure he's at home because the lights are on.|MUST|He ___ at home because the lights are on.|must + be|Cuando estás seguro de que algo es así: must + infinitivo.
+B2|modals|I'm sure she didn't see us.|SEEN|She ___ us.|(cannot/could not/will not/must not) have + seen|Seguro de que algo no pasó: can't have + participio.
+B2|modals|It was a mistake for you to tell him.|SHOULD|You ___ him.|should (not/never) + have told|Reproche sobre el pasado: shouldn't have + participio.
+B2|modals|It's possible that they forgot.|MAY|They ___.|may + have forgotten|Posibilidad sobre el pasado: may have + participio.
+B2|modals|It wasn't necessary for you to bring food, but thanks.|NEED|You ___ food, but thanks.|need not + have brought ; did not need + to (bring/have brought) ; had no need + to bring|Needn't have + participio: lo hiciste, pero no hacía falta.
+B2|modals|Shall I open the window?|LIKE|___ open the window?|Would you like + me to|Would you like me to...?: «¿Quieres que...?».
+B2|modals|I strongly advise you to call the police.|BETTER|You ___ the police.|had better + (call/ring/phone/contact)|«Más te vale, deberías» es had better + infinitivo sin to.
+B2|modals|When I was small, my grandad used to tell me stories.|WOULD|When I was small, my grandad ___ stories.|would + [often/always/sometimes/regularly] tell me|Would también sirve para costumbres del pasado, solo con acciones.
+C1|modals|I'm certain that he'll win.|BOUND|He ___ win.|is + bound to|«Seguro que gana» es he's bound to win.
+C1|modals|There's no way that she wrote this.|POSSIBLY|She ___ this.|(could not/cannot) + possibly have written|Possibly refuerza can't o couldn't: «es imposible que lo escribiera».
+C1|modals|They probably won't agree.|UNLIKELY|They ___.|are + unlikely to agree|«Es poco probable que» es be unlikely to.
+C1|modals|According to the timetable, the train should have left at six.|DUE|The train ___ at six.|(was/had been) due + (to leave/to depart/to go/to have left/to have departed/for departure/out)|«Tener prevista la salida» es be due to leave.
+B1|comparisons|My brother is taller than me.|AS|I'm not ___ my brother.|(as/so) tall + as|«No tan... como» es not as... as.
+B1|comparisons|No one in the class is as funny as Leo.|FUNNIEST|Leo is ___ the class.|the funniest + [person/student/one/boy/pupil/member/kid/child] in|Superlativo: the + -est, y después in para el grupo.
+B1|comparisons|Your bag is cheaper than mine.|EXPENSIVE|My bag is ___ yours.|more expensive + than|Los adjetivos largos forman el comparativo con more.
+B1|comparisons|The exam was easier than I expected.|SO|The exam wasn't ___ I expected.|so (difficult/hard/tough/bad) + as|«No tan difícil como» es not so difficult as (o not as difficult as).
+B1|comparisons|There's only a little milk left.|MUCH|There ___ milk left.|is not + [very/that/too] much|Milk es incontable: much, no many.
+B2|comparisons|I've never read a better book.|BEST|It's ___ ever read.|the best book + [that] I have|Superlativo + present perfect: the best book I've ever read.
+B2|comparisons|She plays better than anyone else in the team.|PLAYER|She's ___ the team.|the best player + (in/on/of)|El superlativo de good es the best.
+B2|comparisons|If you practise more, you'll play better.|THE|The more you practise, ___ play.|the better + you [will/can]|«Cuanto más..., mejor...» lleva «the» en las dos partes.
+B2|comparisons|The two hotels cost the same.|EXPENSIVE|One hotel is ___ the other.|[just/exactly] as expensive + as ; no more expensive + than|Igualdad: as + adjetivo + as.
+B2|comparisons|He was more patient in the past.|LESS|He's ___ he used to be.|[much/far/a lot] less patient + [now] than|Less + adjetivo + than: «menos... que».
+B2|comparisons|There were fewer people than we expected.|MANY|There weren't ___ we expected.|(as/so) many people + (as/there as)|People es plural: many. «No tantos... como» es not as many... as.
+C1|comparisons|The flat is much smaller than the photos suggest.|NOWHERE|The flat is ___ the photos suggest.|nowhere near + (as/so) (big/large/spacious) as ; nowhere near + the size [that]|«Ni de lejos tan... como» es nowhere near as... as.
+C1|comparisons|Paris is far more expensive than Lisbon.|DEAL|Paris is ___ expensive than Lisbon.|a (great/good) deal + more|«Mucho más» en registro formal: a great deal more.
+C1|comparisons|He's more a singer than an actor.|MUCH|He's not ___ a singer.|so much + [of] an actor as|Not so much A as B: «no tanto A como B».
+C1|comparisons|No other player has scored as many goals as she has.|MORE|She has scored ___ player.|more goals than + any other|«Más que ningún otro» es more than any other + singular.
+C1|comparisons|The new model costs twice as much as the old one.|PRICE|The new model is ___ the old one.|(twice/double) the + price of|«El doble de precio que» es twice the price of.
+B1|patterns|Learning languages is fun.|IT|___ learn languages.|It is + [really/great/good] fun to|En inglés el sujeto it es obligatorio: it is fun to.
+B1|patterns|I like football more than tennis.|PREFER|I ___ tennis.|prefer football + (to/over)|Prefer something to something, nunca «than».
+B1|patterns|Let's go out tonight.|ABOUT|How ___ tonight?|about + (going/we go/us going/if we (go/went)) out|How about + -ing para hacer propuestas.
+B1|patterns|I need an hour to get to work.|TAKES|It ___ to get to work.|takes me + (an/one) hour ; takes (an/one) hour + for me|«Tardo una hora» es it takes me an hour.
+B1|patterns|She's too young to drive.|OLD|She isn't ___ drive.|old enough + to|Enough va detrás del adjetivo: old enough.
+B2|patterns|I'm very excited about seeing you.|LOOKING|I'm really ___ you.|looking forward + to seeing|Look forward to + -ing: aquí to es una preposición.
+B2|patterns|Getting up early isn't a problem for me any more.|USED|I'm ___ up early now.|used to + (getting/waking)|Be used to + -ing: «estar acostumbrado a».
+B2|patterns|I'm sorry I was so rude.|REGRET|I ___ so rude.|regret + (being/having been/[that] I was)|Regret + -ing: arrepentirse de algo que ya se hizo.
+B2|patterns|Because of the storm, we couldn't go to the party.|PREVENTED|The storm ___ to the party.|prevented us + [from] (going/getting)|Prevent somebody from + -ing.
+B2|patterns|I managed to pass the exam.|SUCCEEDED|I ___ the exam.|succeeded + in passing|Manage to + infinitivo, pero succeed in + -ing.
+B2|patterns|It's not worth arguing with him.|POINT|There's ___ with him.|(no/not much/not any/little) point + [in] arguing|«No tiene sentido» es there's no point in + -ing.
+B2|patterns|Could you turn the music down, please?|MIND|Would ___ the music down, please?|you mind + turning|Would you mind + -ing para pedir algo con educación.
+C1|patterns|I don't feel like cooking tonight.|MOOD|I'm not ___ tonight.|(in the/in any) mood + (for cooking/to cook) ; in a cooking + mood|«No estar de humor para» es not be in the mood for + -ing.
+C1|patterns|He didn't mean to offend you.|INTENTION|He had ___ you.|no intention + (of offending/to offend)|«No tener intención de» es have no intention of + -ing.
+C1|patterns|I couldn't help laughing when I saw him.|MYSELF|I couldn't ___ when I saw him.|(stop/prevent) myself + [from] laughing ; (keep/restrain) myself + from laughing|«No poder evitar» se dice también couldn't stop myself + -ing.
+C1|patterns|She finds it difficult to express her feelings.|DIFFICULTY|She ___ her feelings.|(has/finds/experiences) [great/some/a lot of] difficulty + [in] expressing|«Tener dificultad para» es have difficulty (in) + -ing.
+C1|patterns|They don't want him to join the club.|OPPOSED|They ___ the club.|are opposed + to ((him/his) joining/letting him join)|Be opposed to + -ing: aquí to es una preposición.
+B1|linkers|Although it was raining, we went out.|BUT|It ___ went out.|was raining + but we [still]|Although y but no se usan juntos en la misma frase: o uno u otro.
+B1|linkers|The soup was very hot, so I couldn't eat it.|TOO|The soup was ___ eat.|too hot + (for me to/to)|Too + adjetivo + to: «demasiado... para». No se repite it al final.
+B1|linkers|I went to the shop because I needed milk.|SO|I ___ to the shop.|needed [some] milk + so I went|Because introduce la causa; so, la consecuencia.
+B1|linkers|She learnt English because she wanted to work abroad.|ORDER|She learnt English ___ abroad.|in order + to work|La finalidad se expresa con (in order) to + infinitivo, nunca con «for to».
+B1|linkers|It was a cold day, but we swam in the sea.|ALTHOUGH|We swam in the sea ___ cold day.|although + it was a [very]|Although + sujeto + verbo: «aunque».
+B2|linkers|Although he was ill, he went to work.|DESPITE|He went to work ___ ill.|despite + (being/having been/feeling/the fact [that] he was)|Despite va con sustantivo o -ing, y sin of.
+B2|linkers|It was such a boring film that we left.|SO|The film ___ we left.|was so + boring [that] ; bored us + so much [that]|So + adjetivo, pero such a + adjetivo + sustantivo.
+B2|linkers|It rained, so the match was cancelled.|DUE|The match was cancelled ___ rain.|due + to [the] [heavy]|«Debido a» es due to + sustantivo.
+B2|linkers|Although the traffic was heavy, we arrived on time.|SPITE|We arrived on time ___ heavy traffic.|in spite + of [the]|«A pesar de» es in spite of o despite, con sustantivo o -ing.
+B2|linkers|I spoke quietly because I didn't want to wake the baby.|SO|I spoke quietly ___ wake the baby.|so as + (not to/to not) ; so [that] I + (would/did/might) not|La finalidad negativa es so as not to o in order not to; «to not» suena menos natural.
+B2|linkers|He speaks English and he also speaks Arabic.|WELL|He speaks Arabic ___ English.|as well + as|«Además de» es as well as.
+B2|linkers|Tom was the only person who didn't pass.|APART|Everyone passed ___.|apart + from (Tom/him)|«Aparte de, excepto» es apart from.
+C1|linkers|I can try as hard as I like, but I can't open it.|MATTER|I can't open it, ___ I try.|no matter + how (hard/much)|No matter how + adjetivo o adverbio: «por mucho que».
+C1|linkers|Although he's rich, he isn't happy.|AS|Rich ___, he isn't happy.|as + he (is/may be/might be)|Adjetivo + as + sujeto + verbo equivale a although.
+C1|linkers|He told nobody because he was afraid of losing his job.|FEAR|He told nobody ___ his job.|(for/out of/through) fear + (of losing/[that] he (would/might/could/may/should) lose)|«Por miedo a» es for fear of + -ing.
+C1|linkers|If you consider his age, he's very fit.|ACCOUNT|If you ___, he's very fit.|take his age + into account ; take into account + his age ; take account + of his age|«Tener en cuenta» es take into account o take something into account.
+C1|linkers|He lost his passport and his phone.|ONLY|Not ___ his passport, but he also lost his phone.|only did + he lose|Not only al principio obliga a invertir: not only did he lose.
+B1|phrasal|I'll collect you at the station.|PICK|I'll ___ at the station.|pick + you up|Pick somebody up: el pronombre va siempre en medio.
+B1|phrasal|He stopped smoking last year.|GAVE|He ___ last year.|gave up + (smoking/cigarettes) ; gave + smoking up|«Dejar» un hábito es give up + -ing.
+B1|phrasal|I have a good relationship with my sister.|GET|I ___ my sister.|get (on/along) + ([very/really] well/great/fine) with ; get (on/along) + with|«Llevarse bien con» es get on (well) with.
+B1|phrasal|I'm trying to find my keys.|LOOKING|I ___ my keys.|am + looking [everywhere] for|«Buscar» es look for.
+B1|phrasal|The plane left at six.|TOOK|The plane ___ six.|took + off at|«Despegar» es take off.
+B2|phrasal|They postponed the meeting until Friday.|PUT|The meeting ___ until Friday.|(was/has been) + put (off/back)|«Aplazar» es put off.
+B2|phrasal|I can't tolerate this noise.|UP|I can't ___ this noise.|put + up with|«Soportar» es put up with.
+B2|phrasal|We have no milk left.|RUN|We ___ milk.|have + run out of|«Quedarse sin» es run out of.
+B2|phrasal|She's very similar to her mother.|TAKES|She ___ her mother.|takes + after|«Salir a, parecerse a» alguien de la familia es take after.
+B2|phrasal|I met an old friend by chance.|RAN|I ___ an old friend.|ran + (into/across)|«Encontrarse con alguien por casualidad» es run into.
+B2|phrasal|In the end, he rejected the job offer.|TURNED|In the end, he ___.|turned down + (the job offer/the job/the offer) ; turned + (the job offer/the job/the offer/it) down|«Rechazar» es turn down.
+B2|phrasal|You're the one who has to decide.|UP|It's ___ decide.|up + to you to|«Depende de ti, te toca a ti» es it's up to you.
+C1|phrasal|I suddenly realised that I was wrong.|DAWNED|It ___ I was wrong.|[suddenly] dawned + (on me that/upon me that/on me/upon me)|«Caer en la cuenta» es it dawned on me that.
+C1|phrasal|I can't understand why he left.|MAKE|I can't ___ why he left.|make + (out/[any] sense of/head or tail of/head nor tail of)|«Entender, descifrar» es make out.
+C1|phrasal|His plan failed because of a lack of money.|FELL|His plan ___ because of a lack of money.|fell + (through/apart/flat/by the wayside)|«Fracasar, quedar en nada» un plan es fall through.
+C1|phrasal|I completely forgot about the meeting.|SLIPPED|The meeting ___.|[had] [completely/totally] slipped + my (mind/memory) ; [had] slipped + my (mind/memory) completely|«Se me pasó» es it slipped my mind.
+C1|phrasal|She criticises him all the time.|FAULT|She's ___ him.|(always/constantly/forever/continually) finding + fault with|«Sacarle defectos a» es find fault with.

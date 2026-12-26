@@ -1,0 +1,198 @@
+# Three kinds of line:
+#   @sound|Spanish explanation, where {A} and {B} are the two options
+#   level|topic|sound|A|B            a pair: the game says one of the two
+#   level|dictation|sentence|Spanish note
+# Avoid words with two pronunciations (live, read, use) and pairs that some accents pronounce the same.
+
+@i|La vocal de «{A}» es corta y relajada, entre la «i» y la «e» españolas. La de «{B}» es larga y con los labios estirados.
+B1|vowels|i|ship|sheep
+B1|vowels|i|bit|beat
+B1|vowels|i|fill|feel
+B1|vowels|i|sit|seat
+B1|vowels|i|chip|cheap
+B1|vowels|i|hit|heat
+B1|vowels|i|slip|sleep
+B1|vowels|i|rich|reach
+B1|vowels|i|it|eat
+B2|vowels|i|grin|green
+B2|vowels|i|lip|leap
+@ae-u|En «{A}» la boca se abre mucho, entre la «a» y la «e». En «{B}» es una «a» corta y con la boca más cerrada.
+B1|vowels|ae-u|cat|cut
+B1|vowels|ae-u|cap|cup
+B1|vowels|ae-u|hat|hut
+B1|vowels|ae-u|bag|bug
+B1|vowels|ae-u|fan|fun
+B1|vowels|ae-u|ran|run
+B2|vowels|ae-u|match|much
+B2|vowels|ae-u|ankle|uncle
+@ae-e|En «{A}» la boca se abre mucho, entre la «a» y la «e». La de «{B}» es como la «e» española.
+B2|vowels|ae-e|bad|bed
+B2|vowels|ae-e|pan|pen
+B2|vowels|ae-e|man|men
+B2|vowels|ae-e|sad|said
+@u|La vocal de «{A}» es corta y relajada. La de «{B}» es una «u» larga y con los labios redondos.
+B2|vowels|u|full|fool
+B2|vowels|u|pull|pool
+B2|vowels|u|look|Luke
+@o-ou|«{A}» tiene una sola vocal, corta. «{B}» tiene un diptongo, parecido a «ou».
+B1|vowels|o-ou|not|note
+B2|vowels|o-ou|want|won't
+B2|vowels|o-ou|cost|coast
+@or-er|En «{A}» se oye una «o» larga. En «{B}», una vocal larga y neutra, con la lengua en el centro y los labios relajados.
+B1|vowels|or-er|walk|work
+B2|vowels|or-er|born|burn
+B1|vowels|or-er|short|shirt
+C1|vowels|or-er|warm|worm
+C1|vowels|or-er|ward|word
+@ar-er|En «{A}» se oye una «a» larga. En «{B}», una vocal larga y neutra, con los labios relajados.
+B2|vowels|ar-er|heart|hurt
+B2|vowels|ar-er|far|fur
+@or-ou|«{A}» tiene una sola vocal, larga. «{B}» tiene un diptongo, parecido a «ou».
+C1|vowels|or-ou|law|low
+C1|vowels|or-ou|bought|boat
+C1|vowels|or-ou|caught|coat
+B2|vowels|or-ou|walk|woke
+@e-ei|«{A}» tiene una «e» corta. «{B}» tiene un diptongo, parecido a «ei».
+B1|vowels|e-ei|wet|wait
+B1|vowels|e-ei|pepper|paper
+B1|vowels|e-ei|letter|later
+B2|vowels|e-ei|test|taste
+
+@b-v|En «{A}» los labios se cierran del todo. En «{B}» los dientes de arriba rozan el labio de abajo y el sonido vibra.
+B1|consonants|b-v|berry|very
+B1|consonants|b-v|ban|van
+B1|consonants|b-v|boat|vote
+B1|consonants|b-v|best|vest
+B2|consonants|b-v|bet|vet
+B2|consonants|b-v|curb|curve
+C1|consonants|b-v|marble|marvel
+@s-z|«{A}» termina con una «s» como la española. «{B}» termina con un zumbido, como el de una abeja, y la vocal dura algo más.
+B1|consonants|s-z|price|prize
+B1|consonants|s-z|ice|eyes
+B1|consonants|s-z|place|plays
+B2|consonants|s-z|peace|peas
+B2|consonants|s-z|rice|rise
+B2|consonants|s-z|bus|buzz
+B2|consonants|s-z|loose|lose
+@sh-ch|«{A}» lleva el sonido de pedir silencio, «shhh». «{B}» lleva una «ch» como la española.
+B1|consonants|sh-ch|ship|chip
+B1|consonants|sh-ch|shoes|choose
+B1|consonants|sh-ch|wash|watch
+B1|consonants|sh-ch|cash|catch
+B2|consonants|sh-ch|share|chair
+B2|consonants|sh-ch|dish|ditch
+@s-sh|«{A}» lleva una «s». «{B}» lleva el sonido de pedir silencio, «shhh».
+B1|consonants|s-sh|see|she
+B2|consonants|s-sh|save|shave
+B2|consonants|s-sh|same|shame
+B2|consonants|s-sh|sort|short
+@j-y|«{A}» empieza con un golpe, parecido a la «y» de «inyectar». «{B}» empieza con una «i» suave y rápida, sin golpe, como la de «bien».
+B2|consonants|j-y|jet|yet
+C1|consonants|j-y|joke|yolk
+C1|consonants|j-y|jail|Yale
+@th-s|En «{A}» la lengua asoma entre los dientes, como en la «z» de «zapato». En «{B}» se oye una «s».
+B1|consonants|th-s|think|sink
+B1|consonants|th-s|mouth|mouse
+B2|consonants|th-s|thick|sick
+C1|consonants|th-s|worth|worse
+@th-t|En «{A}» la lengua asoma entre los dientes, como en la «z» de «zapato». «{B}» empieza con una «t».
+B1|consonants|th-t|three|tree
+B2|consonants|th-t|thin|tin
+@th-f|En «{A}» la lengua asoma entre los dientes, como en la «z» de «zapato». «{B}» empieza con una «f».
+B2|consonants|th-f|three|free
+C1|consonants|th-f|thirst|first
+@dh-d|En «{A}» la lengua asoma entre los dientes, como en la «d» de «nada». «{B}» empieza con una «d» fuerte, como la de «doy».
+B2|consonants|dh-d|they|day
+B2|consonants|dh-d|then|den
+@n-ng|«{A}» termina con una «n» clara. En «{B}» la lengua se va hacia atrás, como en la «n» de «tango», y no se oye la «g».
+B1|consonants|n-ng|thin|thing
+B1|consonants|n-ng|win|wing
+B2|consonants|n-ng|ran|rang
+B2|consonants|n-ng|sin|sing
+@h|«{A}» empieza con un soplo de aire, más suave que la «j» española. «{B}» empieza directamente con la vocal.
+B1|consonants|h|hear|ear
+B1|consonants|h|hair|air
+B1|consonants|h|hold|old
+B2|consonants|h|hill|ill
+B2|consonants|h|heat|eat
+@final|«{A}» termina en un sonido sin vibración («p», «t», «k») y su vocal es más corta. «{B}» termina en uno con vibración («b», «d», «g») y su vocal dura más.
+B2|consonants|final|back|bag
+B2|consonants|final|bet|bed
+B2|consonants|final|cap|cab
+B2|consonants|final|write|ride
+@es|«{A}» empieza directamente con la «s», sin ninguna vocal delante. «{B}» sí tiene una vocal delante.
+B2|consonants|es|state|estate
+C1|consonants|es|steam|esteem
+
+@ed|La única diferencia es el sonido final del verbo: con «-ed» se habla del pasado.
+B1|grammar|ed|I live in Leeds.|I lived in Leeds.
+B1|grammar|ed|We play every Sunday.|We played every Sunday.
+B1|grammar|ed|They open at nine.|They opened at nine.
+B1|grammar|ed|He likes it.|He liked it.
+B1|grammar|ed|She works in a bank.|She worked in a bank.
+B2|grammar|ed|I agree with him.|I agreed with him.
+@teen|Los que acaban en «-teen» terminan en una «i» larga y una «n». Los que acaban en «-ty» terminan en una «i» corta, sin «n», y llevan siempre la fuerza en la primera sílaba.
+B1|grammar|teen|It costs fifteen pounds.|It costs fifty pounds.
+B1|grammar|teen|There were thirteen people.|There were thirty people.
+B1|grammar|teen|My neighbour is seventeen.|My neighbour is seventy.
+@neg|En la afirmativa el auxiliar es débil y muy corto. En la negativa lleva fuerza y acaba en «-nt», aunque la «t» a veces apenas se oye.
+B1|grammar|neg|She can dance.|She can't dance.
+B1|grammar|neg|They were at home.|They weren't at home.
+B2|grammar|neg|You should ask.|You shouldn't ask.
+B2|grammar|neg|I could open it.|I couldn't open it.
+C1|grammar|neg|I would have gone.|I wouldn't have gone.
+@short|La diferencia es un solo sonido pegado al sujeto: 'd puede ser had o would, 'll es will y 've es have.
+B1|grammar|short|I like tea.|I'd like tea.
+B2|grammar|short|She'll help you.|She'd help you.
+B2|grammar|short|I've met her before.|I'd met her before.
+B2|grammar|short|We've arrived.|We arrived.
+C1|grammar|short|They'll arrive early.|They'd arrive early.
+C1|grammar|short|We've always lived here.|We'd always lived here.
+@aux|El auxiliar va muy rápido y casi se come. Fíjate en su primera vocal.
+B2|grammar|aux|Do you want to go?|Did you want to go?
+B2|grammar|aux|Where does she work?|Where did she work?
+B2|grammar|aux|When does it start?|When did it start?
+C1|grammar|aux|What is he like?|What does he like?
+
+B1|dictation|I've got a lot of friends in this city.|«Lot of» suena unido, casi «lotov».
+B1|dictation|What are you going to do at the weekend?|«What are you» suena casi como una sola palabra.
+B1|dictation|She doesn't like getting up early.|La «t» de doesn't casi desaparece delante de like.
+B1|dictation|There isn't any milk in the fridge.|«Isn't any» se une: la «t» o la «n» se pega a la vocal siguiente.
+B1|dictation|We went to the cinema last night.|En «went to» y «last night» se oye una sola «t» o ninguna.
+B1|dictation|Could you help me with these bags?|These lleva «i» larga y zumbido final; this, «i» corta y «s».
+B1|dictation|He's taller than his older brother.|Than es una palabra débil: su vocal casi no se oye.
+B1|dictation|I haven't seen that film yet.|Haven't no se reduce como have, pero su «t» casi desaparece delante de seen.
+B1|dictation|They were having dinner when I called.|Were suena muy débil. La «-ed» de called es solo una «d».
+B1|dictation|You don't have to pay to go in.|«Have to» suena «haf tu».
+B1|dictation|Is there a bank near your office?|La «a» de «a bank» es una vocal muy corta y neutra.
+B1|dictation|My sister has lived in Dublin since March.|Has suena débil, y la «-ed» de lived se pega a in.
+B1|dictation|I used to play tennis when I was a child.|En «used to» no se oye la «d»: suena «iusstu».
+B1|dictation|Let's meet in front of the station.|«In front of» suena unido, y station empieza por «s», sin «e».
+B1|dictation|If it rains, we'll stay at home.|We'll suena casi como will: la contracción apenas se nota.
+B2|dictation|I wish I'd told you the truth from the beginning.|La «'d» de I'd casi desaparece delante de told.
+B2|dictation|She should have arrived an hour ago.|«Should have» suena «shudav». La «h» de hour es muda.
+B2|dictation|The bridge was built before the war.|Was suena débil, y built termina en una «t» casi muda.
+B2|dictation|I'd rather stay in tonight, if you don't mind.|La «'d» de I'd se oye muy poco delante de rather.
+B2|dictation|We're looking forward to seeing you again.|«Forward to» se une. Si después va un verbo, va en -ing.
+B2|dictation|As soon as I heard the news, I phoned my parents.|As suena muy débil las dos veces: una vocal muy corta y neutra, y un zumbido final.
+B2|dictation|It was such a good book that I finished it in a day.|«Such a» se une, y that suena débil.
+B2|dictation|You'd better take an umbrella with you.|La «'d» de you'd casi no se oye delante de better, pero hay que escribirla.
+B2|dictation|They must have forgotten about the meeting.|«Must have» suena «mastav».
+B2|dictation|It's not worth waiting any longer.|En waiting no se oye la «g» final, pero en longer sí se oye.
+B2|dictation|I'm not used to driving on the left.|«Used to» suena «iusstu», también cuando significa «acostumbrado a».
+B2|dictation|He gave up smoking a couple of years ago.|«Gave up» se une: la «v» se pega a up. «Couple of» suena «caplov».
+B2|dictation|What would you have done in my place?|«Would you have» se dice muy rápido: have pierde la «h».
+B2|dictation|There's no point in arguing about it.|En «point in» y «about it», la «t» se pega a la vocal siguiente.
+B2|dictation|He told us not to touch anything.|En «not to», las dos tes seguidas suenan como una sola.
+C1|dictation|Had I known about the delay, I would have taken the train.|Had al principio equivale a if I had. «Would have» suena «wudav».
+C1|dictation|No sooner had we sat down than the lights went out.|«Sat down» y «went out» se pronuncian unidos.
+C1|dictation|It's high time somebody did something about it.|Did es aquí el verbo principal, no un auxiliar: por eso no suena débil.
+C1|dictation|He can't have been serious when he said that.|«Can't have been» suena casi seguido: have pierde la «h».
+C1|dictation|Not only was the food cold, but it was also expensive.|Fíjate en la inversión: was va delante de the food.
+C1|dictation|She's bound to find out sooner or later.|«Bound to» pierde la «d», y «find out» se une.
+C1|dictation|I'd have thought he would be here by now.|«I'd have» suena «aidav».
+C1|dictation|Whatever you do, don't let him talk you into it.|Him pierde la «h» y se pega a let: «letim».
+C1|dictation|It turned out that they had been living next door all along.|«Turned out» y «all along» se unen. Next pierde la «t» delante de door.
+C1|dictation|By the time you get this, I'll have left the country.|«I'll have left»: have suena «av».
+C1|dictation|The more I think about it, the less I understand it.|The suena débil: lo que lleva la fuerza es more y less.
+C1|dictation|I could have sworn I had left my keys on the table.|«Could have» suena «cudav», e «I had» suena casi «I'd».

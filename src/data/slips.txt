@@ -1,0 +1,295 @@
+# level|topic|sentence with the [mistake]|accepted corrections separated by / (empty = the sentence is correct)|explanation
+B1|articles|[The life] is more expensive in London than here.|Life|Hablamos de la vida en general, así que va sin «the».
+B1|articles|My sister is [engineer] and she works in Bilbao.|an engineer|Las profesiones en singular llevan «a/an».
+B1|articles|I love [the animals], especially dogs and horses.|animals|Los animales en general van sin «the».
+B1|articles|We usually have [the dinner] at nine o'clock.|dinner|Las comidas del día van sin artículo: have breakfast, have lunch, have dinner.
+B1|articles|She goes to [the work] by bus.|work|«Ir al trabajo» es go to work, sin artículo.
+B1|articles|We go to the cinema twice [the month].|a month/each month/every month/per month|La frecuencia se expresa con «a»: once a week, twice a month.
+B1|articles|I haven't got [car], so I take the bus.|a car|Un sustantivo contable en singular casi nunca va solo: necesita «a», «the», «my»...
+B1|articles|We waited for [a hour] outside the museum.|an hour/one hour|La «h» de hour es muda: la palabra empieza por sonido de vocal.
+B1|articles|What a lovely day!||Está bien: en las exclamaciones con contable singular se dice «what a...».
+B1|articles|Dogs are more sociable than cats.||Está bien: hablamos de perros y gatos en general, sin «the».
+B2|articles|[The most people] in my class want to pass the exam.|Most people/Most of the people/Most/The majority of people/The majority of the people|«La mayoría de la gente» es most people, sin «the».
+B2|articles|[The unemployment] is falling in most of Europe.|Unemployment|Los conceptos abstractos en general van sin «the».
+B2|articles|She broke [the arm] while she was skiing.|her arm/an arm|Con las partes del cuerpo el inglés usa el posesivo.
+B2|articles|About [the sixty per cent] of the students failed.|sixty per cent/sixty percent/60%/60 per cent/60 percent|Los porcentajes no llevan artículo delante.
+B2|articles|[The next week] I'm starting a new job.|Next week|«La semana que viene» es next week, sin «the».
+B2|articles|The report gives [an useful] overview of the problem.|a useful|Useful empieza por el sonido /j/, que es consonante: a useful, a university.
+B2|articles|It was [a so good film] that we saw it twice.|such a good film/so good a film|Con adjetivo + sustantivo se usa «such a»: such a good film.
+B2|articles|[The half of the class] was ill last week.|Half of the class/Half the class|«La mitad de» es half (of), sin «the» delante.
+B2|articles|The rich should pay more tax than the poor.||Está bien: «the» + adjetivo nombra a un grupo de personas.
+B2|articles|He's been in hospital for a week.||Está bien: como paciente se dice «in hospital» en inglés británico.
+C1|articles|[The nature] can be cruel as well as beautiful.|Nature|Nature, con el sentido de medio natural, va sin «the».
+C1|articles|What we need is [a better access] to public services.|better access|Access es incontable: no admite «a».
+C1|articles|[Bigger the city], the higher the rents.|The bigger the city|En «cuanto más..., más...» las dos partes llevan «the».
+C1|articles|[The both] solutions have their drawbacks.|Both/Both of the/Both the/Both of these/The two/Both these|«Ambas» es both, sin «the» delante.
+C1|articles|He has had [such successful career] that he can retire at fifty.|such a successful career/so successful a career|Career es contable y singular: such a + adjetivo + sustantivo.
+C1|articles|She's doing [a research] into sleep disorders.|research/some research/a piece of research/a research project|Research es incontable: research, some research, a piece of research.
+C1|articles|The more you practise, the easier it gets.||Está bien: «cuanto más..., más...» lleva «the» en las dos partes.
+C1|articles|It was so good a film that we watched it twice.||Está bien: so + adjetivo + a + sustantivo es una alternativa formal a «such a good film».
+B1|prepositions|We [arrived to] the airport two hours early.|arrived at/got to/reached/came to|Arrive at (un lugar) o arrive in (una ciudad o país), nunca «to».
+B1|prepositions|I often [listen music] on the bus.|listen to music|Listen necesita «to» delante de lo que escuchas.
+B1|prepositions|The meeting is [in Monday] at ten.|on Monday/Monday/this Monday/next Monday/on Mondays/on a Monday|Los días de la semana llevan «on».
+B1|prepositions|It [depends of] the weather.|depends on|«Depender de» es depend on.
+B1|prepositions|I'm [waiting my sister] outside the bank.|waiting for my sister|«Esperar a alguien» es wait for someone.
+B1|prepositions|She's very [good in] playing chess.|good at|«Ser bueno en algo» es be good at.
+B1|prepositions|He's been [married with] a French woman for years.|married to|«Casado con» es married to.
+B1|prepositions|Don't [ask to the teacher] every time you don't know a word.|ask the teacher|Ask va sin «to» delante de la persona.
+B1|prepositions|We [entered in the shop] to get out of the rain.|entered the shop/went into the shop/came into the shop|Enter no lleva preposición: enter the shop, o go into the shop.
+B1|prepositions|The film is [based in] a true story.|based on|«Basado en» es based on.
+B1|prepositions|We got home at midnight.||Está bien: home va sin preposición tras verbos como go, get o come.
+B1|prepositions|What are you looking at?||Está bien: en las preguntas la preposición suele ir al final.
+B2|prepositions|I'm [thinking in] changing jobs.|thinking of/thinking about/considering|«Pensar en» es think of o think about.
+B2|prepositions|She [insisted in] paying for dinner.|insisted on|«Insistir en» es insist on.
+B2|prepositions|The course [consists in] three short modules.|consists of/is made up of/comprises/includes/has|«Constar de» es consist of.
+B2|prepositions|He was [accused for] stealing a phone.|accused of/charged with/arrested for|«Acusar de» es accuse of.
+B2|prepositions|Who's [responsible of] this project?|responsible for/in charge of|«Responsable de» es responsible for.
+B2|prepositions|We [discussed about] the problem for hours.|discussed/talked about/spoke about/argued about|Discuss no lleva «about»: discuss the problem.
+B2|prepositions|I [spend a lot of money in] clothes.|spend a lot of money on|«Gastar en» es spend on.
+B2|prepositions|They [blamed me of] the delay.|blamed me for|«Culpar a alguien de algo» es blame someone for something.
+B2|prepositions|There has been a sharp [increase of] house prices.|increase in/rise in|Una subida «de» algo es an increase in something.
+B2|prepositions|She reminds me of my aunt.||Está bien: remind someone of es «recordarle a alguien a otra persona».
+B2|prepositions|I need somebody to talk to.||Está bien: talk to conserva su preposición al final.
+C1|prepositions|The new law will [benefit to] small businesses.|benefit/be good for/be of benefit to/be beneficial to|Benefit lleva complemento directo, sin «to».
+C1|prepositions|The report [emphasises on] the need for change.|emphasises/emphasizes/stresses/places emphasis on/puts emphasis on/highlights/underlines/focuses on|Emphasise va sin preposición; con el sustantivo sí: put emphasis on.
+C1|prepositions|His speech [lacked of] substance.|lacked/was lacking in|El verbo lack no lleva «of». Con el sustantivo sí: a lack of substance.
+C1|prepositions|All staff must [comply to] the new rules.|comply with/follow/obey/abide by/adhere to/stick to|«Cumplir una norma» es comply with a rule.
+C1|prepositions|I'm fully [aware about] the risks.|aware of/conscious of|«Consciente de» es aware of.
+C1|prepositions|Let's not [jump into] conclusions.|jump to/rush to/leap to|La expresión fija es jump to conclusions.
+C1|prepositions|He was charged with fraud.||Está bien: es accuse of, pero charge with.
+C1|prepositions|We ended up staying in on account of the storm.||Está bien: on account of significa «a causa de».
+B1|order|[Is important] to sleep well before an exam.|It is important/It is very important/It is really important|En inglés la frase necesita sujeto: «it».
+B1|order|I liked the film because [was very funny].|it was very funny/it was funny/it was really funny/it is very funny|No se puede omitir el sujeto: «it was».
+B1|order|I [like very much football].|like football very much/really like football/love football/very much like football/like football a lot|No se separa el verbo de su complemento: like football very much.
+B1|order|We [go always] to the beach in summer.|always go|El adverbio de frecuencia va delante del verbo principal.
+B1|order|She [is late always] for class.|is always late/always arrives late/always comes late|Con el verbo be, el adverbio de frecuencia va justo detrás.
+B1|order|Do you know where [is the station]?|the station is|En las preguntas indirectas el orden es el de una afirmación.
+B1|order|[Rains a lot] in Galicia.|It rains a lot/It often rains|El tiempo atmosférico necesita el sujeto «it».
+B1|order|They live in a [house very big] near the sea.|very big house|El adjetivo va delante del sustantivo.
+B1|order|What time [you get up] on Sundays?|do you get up|La pregunta en presente necesita el auxiliar «do».
+B1|order|He isn't [enough old] to drive.|old enough|Enough va detrás del adjetivo.
+B1|order|[My parents they live] in a small village.|My parents live/They live|El sujeto no se repite con un pronombre.
+B1|order|There are four of us in my family.||Está bien: es la forma natural de decir «somos cuatro».
+B1|order|Who broke the window?||Está bien: cuando who es el sujeto, no se usa «did».
+B1|order|Do you know what this word means?||Está bien: tras «do you know» el orden es el de una afirmación.
+B2|order|Can you tell me what time [does the shop close]?|the shop closes|En una pregunta indirecta desaparece el auxiliar «does».
+B2|order|He [speaks very well English].|speaks English very well/speaks very good English/speaks English really well|El complemento va pegado al verbo: speak English very well.
+B2|order|She [explained me the problem] twice.|explained the problem to me/explained the problem|Es explain something to someone, nunca «explain me».
+B2|order|I think [is a good idea] to leave now.|it is a good idea/it would be a good idea|También en la subordinada hace falta sujeto: «it».
+B2|order|He [gave to me] a strange look.|gave me|Si la persona va primero, no lleva «to»: give me something.
+B2|order|Suddenly [appeared a man] at the door.|a man appeared/there appeared a man/there was a man|En inglés normal el sujeto va delante del verbo.
+B2|order|Hardly anyone came to the party.||Está bien: hardly anyone significa «casi nadie» y el verbo va en afirmativa.
+B2|order|I love sushi and so does my brother.||Está bien: «y mi hermano también» es so + auxiliar + sujeto.
+C1|order|Never [I have seen] such a mess.|have I seen/had I seen|Tras un adverbio negativo al principio hay inversión: never have I seen.
+C1|order|Not until midnight [we got] home.|did we get|Not until al principio obliga a invertir en la oración principal.
+C1|order|Only when I got home [I realised] my mistake.|did I realise/did I realize|Con only when, la inversión va en la oración principal.
+C1|order|Under no circumstances [you should sign] that contract.|should you sign/must you sign|Una expresión negativa al principio provoca inversión.
+C1|order|Not only [he sings], but he also plays the guitar.|does he sing|Not only al principio lleva inversión: not only does he sing.
+C1|order|[What worries me it is] the cost.|What worries me is|«What worries me» ya es el sujeto: sobra «it».
+C1|order|I [find difficult] to believe that he knew nothing.|find it difficult/find it hard|Find + it + adjetivo + infinitivo: el «it» es obligatorio.
+C1|order|In August [would be advisable] to book in advance.|it would be advisable/it is advisable|Falta el sujeto «it», aunque la frase empiece por otra cosa.
+C1|order|No sooner had we sat down [that] the phone rang.|than|No sooner va con than; hardly va con when.
+C1|order|Little [they knew] that the house had been sold.|did they know|Little con sentido negativo al principio lleva inversión.
+C1|order|On no account should you open this door.||Está bien: on no account provoca inversión.
+C1|order|So loud was the music that we couldn't talk.||Está bien: so + adjetivo al principio provoca inversión enfática.
+C1|order|Hardly had we left when it began to rain.||Está bien: hardly... when, con inversión.
+B1|tenses|[I have seen] her yesterday.|I saw|Con un momento terminado, como yesterday, se usa el pasado simple.
+B1|tenses|[I live] here since 2015.|I have lived/I have been living/I have been|Algo que empezó en el pasado y sigue hoy va en present perfect.
+B1|tenses|Sorry, I [am not knowing] the answer.|don't know/didn't know|Know es un verbo de estado: no va en continuo.
+B1|tenses|She [work] in a hospital.|works/worked/is working|En presente, he, she e it llevan -s.
+B1|tenses|My father [don't like] coffee.|doesn't like/didn't like|Con he, she e it el auxiliar es doesn't.
+B1|tenses|Did you [went] to the party?|go|Did ya marca el pasado: el verbo va en infinitivo.
+B1|tenses|We [was watching] TV when the lights went out.|were watching|Con we, you y they se usa «were».
+B1|tenses|I [didn't saw] anything strange.|didn't see|Tras didn't, el verbo va en infinitivo.
+B1|tenses|Wait, [I help you] with those bags.|I'll help you/let me help you/I can help you/I'm going to help you|Lo que decides al momento va con «will».
+B1|tenses|It's the first time [I eat] sushi.|I have eaten/I have had/I have tried/I have ever eaten/I have ever had/I have ever tried|Tras «it's the first time» se usa el present perfect.
+B1|tenses|I've had this phone for three years.||Está bien: lo compré hace tres años y todavía lo tengo.
+B1|tenses|The train leaves at six tomorrow morning.||Está bien: los horarios van en presente aunque sean futuros.
+B2|tenses|[How long do you work] here? You seem to know everyone.|How long have you worked/How long have you been working|«¿Cuánto llevas...?» va en present perfect.
+B2|tenses|By the time we arrived, the film [has already finished].|had already finished/had finished/was already over|Lo que pasó antes de otro momento del pasado va en past perfect.
+B2|tenses|I'll call you when [I will get] home.|I get/I have got/I am/I arrive/I am back|Tras when con sentido futuro se usa el presente.
+B2|tenses|He [is used to smoke], but he gave up last year.|used to smoke/smoked|«Solía» es used to + infinitivo; be used to es «estar acostumbrado a».
+B2|tenses|[We are friends] since we were at school.|We have been friends|Con since se usa el present perfect.
+B2|tenses|The treaty [has been signed] in 1992.|was signed|Con una fecha pasada se usa el pasado simple.
+B2|tenses|She [is looking] for a job since January.|has been looking/has looked|Una acción que empezó en enero y sigue: present perfect continuous.
+B2|tenses|We can't decide until [we don't see] the results.|we see/we have seen|Until no lleva negación: until we see.
+B2|tenses|This time tomorrow [we will fly] over the Atlantic.|we will be flying|Una acción en marcha en un momento futuro: will be + -ing.
+B2|tenses|This time next week I'll be lying on a beach.||Está bien: el futuro continuo describe algo en marcha en ese momento.
+B2|tenses|She's always losing her keys.||Está bien: always + continuo expresa una costumbre que molesta o sorprende.
+B2|tenses|I'd been waiting for an hour when the bus came.||Está bien: past perfect continuous para lo que duraba hasta ese momento.
+C1|tenses|By next June she [will work] here for thirty years.|will have worked/will have been working/will have been|Duración hasta un punto futuro: will have worked o will have been working.
+C1|tenses|Once you [will have finished] the report, send it to me.|have finished/finish/'ve finished|Tras once con sentido futuro no se usa «will».
+C1|tenses|It was the third time she [has changed] jobs that year.|had changed|Con «it was the third time» se usa el past perfect.
+C1|tenses|When I was a child, we [would live] in a small village.|used to live/lived|Would no sirve para estados pasados como live: used to live.
+C1|tenses|This is the best meal [I ever eat].|I have ever eaten/I've ever had/I've eaten/I've had/I ever ate/I ever had/I have ever tasted/I have ever tried|Superlativo + present perfect: the best I've ever eaten.
+C1|tenses|It's years since [I don't see] him.|I saw/I last saw/I have seen|Since no lleva negación: it's years since I saw him.
+C1|tenses|They were to meet again many years later.||Está bien: was/were to expresa lo que el destino tenía preparado.
+C1|tenses|I've been meaning to call you for weeks.||Está bien: «llevo semanas queriendo llamarte».
+B1|patterns|I want [that you come] to my party.|you to come|Want + persona + to + infinitivo: want you to come.
+B1|patterns|I enjoy [to cook] for my friends.|cooking|Tras enjoy, el verbo va en -ing.
+B1|patterns|She's good at [draw] animals.|drawing|Tras una preposición, el verbo va en -ing.
+B1|patterns|You [must to wear] a helmet.|must wear/have to wear/need to wear/should wear/ought to wear|Must va seguido de infinitivo sin «to»; have sí lo lleva: have to wear.
+B1|patterns|I went to the shop [for buy] bread.|to buy/to get/for/in order to buy|El propósito se expresa con to + infinitivo.
+B1|patterns|He went out without [to say] a word.|saying|Without es una preposición: detrás va -ing.
+B1|patterns|My parents don't [let me to stay] out late.|let me stay/allow me to stay|Let + persona + infinitivo sin «to»; allow sí lleva «to».
+B1|patterns|Would you like [going] for a walk?|to go|Would like va con to + infinitivo.
+B1|patterns|[Swim] every day is good for you.|Swimming/To swim|Cuando el verbo es el sujeto, lo normal es la forma en -ing.
+B1|patterns|I'm too tired to cook.||Está bien: too + adjetivo + to + infinitivo.
+B1|patterns|Thank you for coming.||Está bien: tras la preposición for va -ing.
+B2|patterns|Don't worry, you'll soon get used to [get] up early.|getting/waking|Get used to (acostumbrarse a) va con -ing.
+B2|patterns|I look forward to [meet] you next week.|meeting/seeing|El «to» de look forward to es preposición: detrás va -ing.
+B2|patterns|She suggested [to go] by train.|going/that we go/that we should go/we go/we should go/travelling|Suggest va con -ing o con that, nunca con to + infinitivo.
+B2|patterns|He [made me to wait] for an hour.|made me wait/forced me to wait/kept me waiting|Make + persona + infinitivo sin «to».
+B2|patterns|Would you mind [to open] the window?|opening|Mind va seguido de -ing.
+B2|patterns|It's not worth [to repair] this laptop.|repairing/fixing/mending|Worth va seguido de -ing.
+B2|patterns|The doctor advised her [not drink] coffee.|not to drink/against drinking/to stop drinking/to avoid/to avoid drinking|Advise + persona + (not) to + infinitivo.
+B2|patterns|I avoid [to drive] at night.|driving|Avoid va seguido de -ing.
+B2|patterns|We'd like [that they help] us with the project.|them to help|Would like + persona + to + infinitivo.
+B2|patterns|I'm looking forward to hearing from you.||Está bien: el «to» de look forward to es una preposición y pide -ing.
+B2|patterns|I stopped to buy some milk on the way home.||Está bien: stop to buy es «parar para comprar»; stop buying es «dejar de comprar».
+B2|patterns|We saw him cross the street.||Está bien: tras see + persona vale el infinitivo sin «to» para la acción completa.
+C1|patterns|Nothing could [prevent them to leave].|prevent them from leaving/prevent them leaving/stop them leaving/stop them from leaving|Prevent someone from doing something.
+C1|patterns|I regret [to tell] him my secret: now everyone knows.|telling/having told|Regret + -ing es arrepentirse; regret to tell es «lamento comunicarle».
+C1|patterns|We were about [leaving] when it started to rain.|to leave|Be about to + infinitivo: estar a punto de.
+C1|patterns|I object to [be treated] like a child.|being treated|El «to» de object to es preposición: pide -ing.
+C1|patterns|She denied [to have seen] the letter.|having seen/seeing/that she had seen/she had seen|Deny va seguido de -ing o de that.
+C1|patterns|He was made [sign] the document.|to sign|En pasiva, make recupera el «to»: was made to sign.
+C1|patterns|They were the first [in arriving].|to arrive|The first, the last, the only... + to + infinitivo.
+C1|patterns|It goes without [to say] that safety comes first.|saying|La expresión fija es it goes without saying.
+C1|patterns|He is [capable to do] much better.|capable of doing/able to do|Capable of + -ing; able to + infinitivo.
+C1|patterns|I'd appreciate [that you replied] soon.|it if you replied/it if you could reply/it if you would reply/it if you can reply/you replying/your replying/a reply|La estructura es I'd appreciate it if you...
+C1|patterns|He was seen to leave the building at nine.||Está bien: en pasiva, see lleva «to»: was seen to leave.
+C1|patterns|Having finished the exam, she went home.||Está bien: having + participio equivale a «tras haber terminado».
+C1|patterns|I'd love to have been there.||Está bien: infinitivo de perfecto para algo que no ocurrió.
+B1|words|I need to [do a phone call].|make a phone call/make a call/call someone/phone someone|Las llamadas se «hacen» con make.
+B1|words|Can you [make me a favour]?|do me a favour/do me a favor|Los favores se «hacen» con do.
+B1|words|He [said me] the truth.|told me/told|Tell the truth y tell someone; say no lleva persona sin «to».
+B1|words|I [lost the bus] this morning.|missed the bus|Perder un transporte es miss; perder un objeto es lose.
+B1|words|She always [wins me] at chess.|beats me/wins/wins against me/defeats me|A una persona se la gana con beat; win es para partidos y premios.
+B1|words|Can I [do you a question]?|ask you a question/ask a question/ask you something|Las preguntas se «hacen» con ask.
+B1|words|My brother [has twelve years].|is twelve/is twelve years old/is 12/is 12 years old|La edad va con el verbo be.
+B1|words|Let's [make a photo] here.|take a photo/take a picture|Las fotos se «hacen» con take.
+B1|words|My parents [knew each other] at a wedding in 1985.|met each other/met|Conocer a alguien por primera vez es meet.
+B1|words|Could you [borrow me] some money?|lend me/loan me/give me|Lend es prestar; borrow es pedir o tomar prestado.
+B1|words|She was [carrying] a long red dress at the wedding.|wearing/in|La ropa se «lleva» puesta con wear.
+B1|words|I did the shopping this morning.||Está bien: las tareas de casa suelen ir con do.
+B1|words|Can I borrow your pen?||Está bien: borrow es tomar prestado, y lo toma quien habla.
+B2|words|I'll [assist to] the meeting tomorrow.|attend/go to/be at/come to|«Asistir a» es attend; assist es ayudar.
+B2|words|He's very [sensible]: he cries at every film.|sensitive/emotional|Sensible en inglés es «sensato»; «sensible» es sensitive.
+B2|words|We [realised a survey] about eating habits.|carried out a survey/did a survey/conducted a survey/ran a survey|Realise es «darse cuenta»; una encuesta se hace con carry out o do.
+B2|words|She's [embarrassed] and the baby is due in May.|pregnant/expecting|Embarrassed es «avergonzada»; «embarazada» es pregnant.
+B2|words|I've got a cold and I'm very [constipated]: I can't breathe through my nose.|congested/blocked up/bunged up/stuffed up/stuffy|Constipated es «estreñido». Con la nariz tapada estás congested o blocked up.
+B2|words|I [pass a lot of time] with my grandparents.|spend a lot of time/spend lots of time/spend much time|«Pasar» un tiempo con alguien es spend time.
+B2|words|They've [risen the prices] again.|raised the prices/put up the prices/put the prices up/increased the prices/raised their prices/raised prices/increased prices/increased their prices/put up prices/put up their prices/put their prices up|Raise lleva complemento; rise no: prices rise, shops raise prices.
+B2|words|You need to [do an effort] to understand her.|make an effort|«Hacer un esfuerzo» es make an effort.
+B2|words|The storm [made] serious damage to the roof.|did/caused|El daño se «hace» con do o cause.
+B2|words|He finally [achieved to convince] his boss.|managed to convince/succeeded in convincing/convinced/managed to persuade/was able to convince/succeeded in persuading|«Conseguir hacer algo» es manage to do o succeed in doing.
+B2|words|[Remember me] to call the dentist.|Remind me|Hacer que otro recuerde es remind; acordarse uno mismo es remember.
+B2|words|She has a sensible approach to money.||Está bien: sensible significa «sensato».
+B2|words|It doesn't make any difference.||Está bien: make a difference es «importar, cambiar algo».
+B2|words|He raised his hand to ask a question.||Está bien: raise lleva complemento directo (his hand).
+C1|words|The change will [suppose] higher costs for everyone.|mean/involve/entail/bring/lead to/result in|«Suponer» con el sentido de implicar es mean o involve; suppose es creer.
+C1|words|The council must [do measures] to cut pollution.|take measures/take action/take steps/adopt measures/introduce measures/implement measures|«Tomar medidas» es take measures.
+C1|words|She gave a [conference] on Goya to three hundred students.|lecture/talk/presentation|Una charla es a lecture o a talk; a conference es un congreso.
+C1|words|I'd like to [put a complaint] about the service.|make a complaint/file a complaint/lodge a complaint/submit a complaint/complain/put in a complaint/register a complaint|«Poner una queja» es make, file o lodge a complaint.
+C1|words|Let's make the most of the good weather.||Está bien: make the most of es «aprovechar al máximo».
+C1|words|I could do with a coffee.||Está bien: could do with significa «me vendría bien».
+C1|words|His argument doesn't hold water.||Está bien: hold water, dicho de un argumento, es «sostenerse».
+B1|nouns|[People is] very friendly in this town.|People are|People es plural en inglés.
+B1|nouns|I need some [informations] about the course.|information|Information es incontable: no tiene plural.
+B1|nouns|[There is] three cafés in my street.|There are/There were|Con un plural se usa there are.
+B1|nouns|She has long dark [hairs].|hair|El pelo de la cabeza es incontable: hair.
+B1|nouns|I haven't got [much friends] in Madrid.|many friends/a lot of friends/lots of friends/any friends|Much va con incontables; con plurales, many.
+B1|nouns|Can you give me [an advice]?|some advice/advice/a piece of advice/any advice|Advice es incontable: some advice, a piece of advice.
+B1|nouns|There were twenty [childrens] at the party.|children|Children ya es el plural de child.
+B1|nouns|I've had three [differents] jobs.|different|Los adjetivos no tienen plural en inglés.
+B1|nouns|[This trousers are] too long for me.|These trousers are/These trousers were/This pair of trousers is|Trousers siempre es plural: these trousers.
+B1|nouns|[Every students have] a locker.|Every student has/All students have/All the students have/All of the students have/Each student has|Every va con singular: every student has.
+B1|nouns|[One of my cousin] lives in Berlin.|One of my cousins/A cousin of mine/My cousin|Uno entre varios: one of my + plural.
+B1|nouns|The news is on at nine.||Está bien: news parece plural, pero lleva verbo en singular.
+B1|nouns|Everybody knows her.||Está bien: everybody lleva el verbo en singular.
+B1|nouns|My jeans are dirty.||Está bien: jeans siempre es plural.
+B2|nouns|[Everybody know] that he's lying.|Everybody knows/Everyone knows|Everybody lleva el verbo en singular.
+B2|nouns|The police [has arrested] two men.|have arrested/arrested|Police lleva el verbo en plural.
+B2|nouns|We bought [a new furniture] for the living room.|some new furniture/new furniture/a new piece of furniture/a piece of new furniture|Furniture es incontable: some furniture, a piece of furniture.
+B2|nouns|[A friend of me] lives in Dublin.|A friend of mine/One of my friends/My friend|«Un amigo mío» es a friend of mine.
+B2|nouns|I've been there [a lot of time], maybe ten.|a lot of times/many times/lots of times|Time con el sentido de «vez» es contable: many times.
+B2|nouns|They stayed in a [five-stars hotel].|five-star hotel/5-star hotel|Un número + sustantivo que hace de adjetivo va en singular.
+B2|nouns|We have very [few money] left.|little money|Few va con plurales; con incontables, little.
+B2|nouns|He always travels with [a lot of luggages].|a lot of luggage/lots of luggage|Luggage es incontable: no tiene plural.
+B2|nouns|Ten euros is a lot for a coffee.||Está bien: una cantidad de dinero se trata como singular.
+B2|nouns|Each of the rooms has its own bathroom.||Está bien: each of lleva el verbo en singular.
+C1|nouns|The number of tourists [have doubled] since 2010.|has doubled|The number of... lleva singular; a number of... lleva plural.
+C1|nouns|[This phenomena is] difficult to explain.|This phenomenon is/These phenomena are|Phenomena es plural; el singular es phenomenon.
+C1|nouns|We had [such a terrible weather] that we stayed in.|such terrible weather|Weather es incontable: such + adjetivo, sin «a».
+C1|nouns|More than one person [have complained].|has complained/complained|More than one lleva el verbo en singular.
+C1|nouns|[The unemployeds] need more support.|The unemployed/Unemployed people|The + adjetivo nombra al grupo, pero nunca lleva -s.
+C1|nouns|A number of people have complained.||Está bien: a number of significa «varios» y lleva plural.
+C1|nouns|Politics is a dirty business.||Está bien: politics lleva verbo en singular al hablar de la actividad.
+C1|nouns|The staff are unhappy with the new rota.||Está bien: en inglés británico staff puede llevar plural.
+B1|conditionals|If it [will rain], we'll stay at home.|rains/is raining|Tras if no va will: if it rains.
+B1|conditionals|If I [would have] more money, I'd travel more.|had|La parte con if va en pasado: if I had.
+B1|conditionals|You [don't must smoke] here.|mustn't smoke/can't smoke/must not smoke/cannot smoke/shouldn't smoke/aren't allowed to smoke|Must se niega sin auxiliar: mustn't.
+B1|conditionals|He [cans swim] very well.|can swim/swims|Los modales no llevan -s.
+B1|conditionals|Yesterday I [must work] until ten.|had to work/worked|El pasado de must (obligación) es had to.
+B1|conditionals|We'll miss the train if we [won't hurry].|don't hurry|Tras if se usa el presente, no will.
+B1|conditionals|You [should to see] a doctor.|should see/ought to see/have to see/need to see|Should va seguido de infinitivo sin «to».
+B1|conditionals|I [didn't can open] the door.|couldn't open/could not open/wasn't able to open/didn't open/didn't manage to open|El pasado negativo de can es couldn't.
+B1|conditionals|You don't have to come if you're busy.||Está bien: don't have to significa «no hace falta».
+B1|conditionals|If you heat ice, it melts.||Está bien: para lo que siempre se cumple, presente en las dos partes.
+B1|conditionals|I wouldn't do that if I were you.||Está bien: «yo que tú» es if I were you.
+B2|conditionals|If I had known, I [would come] earlier.|would have come/could have come/might have come|Condición pasada irreal: would have + participio.
+B2|conditionals|If I [would have known], I'd have told you.|had known|La parte con if va en past perfect: if I had known.
+B2|conditionals|I wish I [can speak] German.|could speak/spoke/was able to speak/were able to speak|Wish sobre el presente va con pasado: I wish I could.
+B2|conditionals|You should [had told] me before.|have told|Should have + participio: «deberías haberme dicho».
+B2|conditionals|[Unless you don't study], you'll fail.|Unless you study/If you don't study|Unless ya significa «si no»: el verbo va en afirmativa.
+B2|conditionals|That [mustn't be] Ana: she's in Paris this week.|can't be/couldn't be/isn't|La deducción negativa es can't be; mustn't es prohibición.
+B2|conditionals|I'd [rather to stay] at home tonight.|rather stay/prefer to stay/like to stay|Would rather va seguido de infinitivo sin «to»; would prefer sí lleva «to».
+B2|conditionals|[You have better go] now, or you'll be late.|You had better go/You should go/You had better leave|La expresión es had better ('d better) + infinitivo sin «to».
+B2|conditionals|I'd rather you didn't smoke in here.||Está bien: would rather + otra persona va con pasado.
+B2|conditionals|If only I'd listened to you!||Está bien: if only + past perfect lamenta algo pasado.
+B2|conditionals|You needn't have bought flowers.||Está bien: «no hacía falta que compraras flores», pero las compraste.
+C1|conditionals|It's high time [you find] a job.|you found/you got/for you to find/you looked for|It's (high) time + sujeto + pasado, aunque hable del presente.
+C1|conditionals|I'd rather you [don't tell] anyone.|didn't tell/not tell|Would rather + otra persona + pasado: I'd rather you didn't.
+C1|conditionals|If it [hadn't be] for you, I'd be lost.|hadn't been/weren't/wasn't|La expresión es if it hadn't been for.
+C1|conditionals|Should you [needed] any help, call me.|need/require/want|Should you + infinitivo es una forma formal de if you need.
+C1|conditionals|I wish [you told] me before the meeting, not after it.|you had told|Wish sobre el pasado va con past perfect.
+C1|conditionals|Provided that you [will pay] on time, there'll be no problem.|pay|Provided that funciona como if: va en presente.
+C1|conditionals|She [needn't to worry] about the money.|needn't worry/doesn't need to worry/need not worry/doesn't have to worry/shouldn't worry|Needn't + infinitivo sin «to», o doesn't need to.
+C1|conditionals|Had I known, I would have stayed at home.||Está bien: inversión formal que sustituye a if I had known.
+C1|conditionals|But for her help, I would have failed.||Está bien: but for significa «de no ser por».
+C1|conditionals|Were it not for the rain, we'd be outside.||Está bien: es la versión formal de if it weren't for.
+B1|clauses|He asked me where [did I live].|I lived/I live/I was living|En estilo indirecto no hay auxiliar ni inversión.
+B1|clauses|She [said me] that she was tired.|told me/said to me/said|Say no lleva persona sin «to»: tell me o say that.
+B1|clauses|The man [which] lives next door is a vet.|who/that|Para personas se usa who o that.
+B1|clauses|This house [was build] in 1920.|was built|La pasiva es be + participio: built.
+B1|clauses|My bike [has stolen].|has been stolen/was stolen/has been taken/got stolen|La bici no roba: hace falta la pasiva, has been stolen.
+B1|clauses|That's the girl [who her brother] plays in a band.|whose brother|«Cuyo» es whose.
+B1|clauses|English [is speaking] in many countries.|is spoken|El inglés no habla, es hablado: is spoken.
+B1|clauses|The teacher told us [don't talk].|not to talk/to stop talking/to be quiet/not to speak|Una orden negativa indirecta: tell + persona + not to.
+B1|clauses|[The book what] I'm reading is great.|The book that/The book/The book which|What no sirve de relativo tras un sustantivo: that, which o nada.
+B1|clauses|The film I saw last night was awful.||Está bien: el relativo se puede omitir cuando no es el sujeto.
+B1|clauses|That's the restaurant where we met.||Está bien: where funciona como relativo de lugar.
+B2|clauses|She asked me [if had I seen] her keys.|if I had seen/whether I had seen/if I saw|Tras if no hay inversión en estilo indirecto.
+B2|clauses|I went to the hairdresser's to [cut my hair].|have my hair cut/get my hair cut/get a haircut/have a haircut|Si te lo hace otro: have o get something done.
+B2|clauses|[Is said] that the house is haunted.|It is said/People say/They say|La pasiva impersonal necesita «it»: it is said that.
+B2|clauses|Lisbon, [that] is the capital of Portugal, is very hilly.|which|Entre comas no se puede usar that: which.
+B2|clauses|The flat [where I live in] is tiny.|where I live/I live in/that I live in/which I live in/in which I live|Where ya incluye la preposición: sobra «in».
+B2|clauses|The accident [was happened] at midnight.|happened/occurred/took place|Happen no tiene pasiva.
+B2|clauses|He [told that] he was busy.|said that/said/told me that/told me/told us that/told us/told them that/told them/told her that/told him that|Tell necesita una persona: told me that; si no, said that.
+B2|clauses|The problem [has being solved].|has been solved/is being solved/was solved|Has been + participio («se ha resuelto») o is being + participio («se está resolviendo»).
+B2|clauses|She [was stolen her phone] on the metro.|had her phone stolen/got her phone stolen|«Le robaron el móvil» es she had her phone stolen.
+B2|clauses|[The reason because] I left was the salary.|The reason why/The reason/The reason that|«La razón por la que» es the reason (why).
+B2|clauses|She's having her car repaired.||Está bien: have something done, se lo arregla otra persona.
+B2|clauses|The woman whose dog bit me has apologised.||Está bien: whose es «cuyo».
+B2|clauses|He's being interviewed at the moment.||Está bien: pasiva en presente continuo.
+C1|clauses|[All what] he said was true.|All that/All/Everything/Everything that/What|«Todo lo que» es all (that) o everything (that), nunca «all what».
+C1|clauses|She was late again, [what] annoyed everyone.|which/and it/and that/and this|«Lo cual», referido a toda la frase, es which.
+C1|clauses|When I joined, [I was explained the rules].|the rules were explained to me/I had the rules explained to me/they explained the rules to me/someone explained the rules to me/the rules were explained/I was told the rules|Explain no admite a la persona como sujeto de la pasiva.
+C1|clauses|We met thirty candidates, [most of them were] very young.|most of whom were/most of them/and most of them were|Una coma no une dos oraciones: hace falta un relativo (most of whom were) o «and».
+C1|clauses|The fire is believed [to has started] in the kitchen.|to have started|Infinitivo de perfecto: to have + participio.
+C1|clauses|He is said [being] very rich.|to be|Be said to + infinitivo: he is said to be.
+C1|clauses|He [suggested me] a different approach.|suggested/suggested to me|Suggest no lleva persona sin «to».
+C1|clauses|The man to whom I spoke was very helpful.||Está bien: tras preposición se usa whom, en registro formal.
+C1|clauses|Seen from above, the city looks like a star.||Está bien: el participio seen tiene sentido pasivo, «vista desde arriba».
+C1|clauses|Whoever told you that was wrong.||Está bien: whoever es «quienquiera que».

@@ -1,0 +1,4412 @@
+[
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My brother is ___ nurse in a big hospital.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las profesiones en singular llevan «a/an»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "She's ___ architect and her husband is a cook.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las profesiones llevan «a/an»; architect empieza por vocal."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I don't like ___ coffee, but I love tea.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Hablamos del café en general, así que no lleva «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Generally speaking, ___ children need more sleep than adults.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los niños en general: plural sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Could you turn off ___ light in the kitchen, please?",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los dos sabemos de qué luz se trata: la de la cocina."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "The doctor told me to drink ___ water instead of cola.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Water es incontable y se habla en general: sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "We have English classes twice ___ week.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "La frecuencia se expresa con «a»: twice a week."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "There's ___ old man at the door. Do you know him?",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Se menciona por primera vez y old empieza por vocal."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "___ sun was shining when we got up.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Solo hay un sol: the sun."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I usually go to ___ bed at about eleven.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Go to bed (acostarse) va sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "What time do you have ___ breakfast on Sundays?",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las comidas del día van sin artículo: have breakfast."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I bought a shirt and a jacket, but ___ jacket was too small.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "La chaqueta ya se ha mencionado: the jacket."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "He goes to ___ work by train.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Ir al trabajo» es go to work, sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My flat is on ___ third floor.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los ordinales llevan «the»: the third floor."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "That was ___ best meal of my life.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los superlativos llevan «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "It takes me half ___ hour to get home.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Media hora» es half an hour; la «h» de hour es muda."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Have you ever lived in ___ small village?",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Un pueblo cualquiera, sin identificar: a small village."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My cousin plays ___ football every Saturday.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los deportes van sin artículo: play football."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I need to buy ___ umbrella because I've lost mine.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Contable en singular y empieza por vocal: an umbrella."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I've got ___ headache, so I'm going home.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Dolor de cabeza» es contable: a headache."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "___ Spain has borders with France and Portugal.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Casi todos los países van sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "He works in ___ United Kingdom.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los países con Kingdom, States o Republic llevan «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "See you ___ next Monday!",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«El lunes que viene» es next Monday, sin «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "What ___ beautiful day!",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "En las exclamaciones con contable singular: What a...!"
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My grandmother listens to ___ radio every morning.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Se dice listen to the radio, pero watch TV sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My favourite subject at school was ___ history.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las asignaturas van sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "He speaks ___ Italian very well.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los idiomas van sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Is there ___ university in your town?",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "University empieza por el sonido /j/ («yu»), que es consonante: a university."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "She dreams of opening ___ restaurant of her own.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Un restaurante cualquiera, todavía sin identificar: a restaurant."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Is there ___ chemist's near here?",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Preguntas por una farmacia cualquiera: a chemist's."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I'm looking for ___ job in Valencia.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Job es contable y singular: a job. Work, en cambio, es incontable."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Can you pass me ___ salt, please?",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "La sal que está en la mesa: los dos sabemos cuál."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Paris is ___ capital of France.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Solo hay una capital: the capital of France."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I'll never forget ___ summer of 2019.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Un verano concreto, el de 2019: the summer of 2019."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Barcelona is ___ exciting city.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Contable en singular; exciting empieza por vocal."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "What's for ___ dinner tonight?",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las comidas del día van sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "We stayed at ___ home all weekend.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«En casa» es at home, sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "In general, ___ jeans are more comfortable than suits.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Jeans es plural y se habla en general: ni «a» ni «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My parents are on ___ holiday this week.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«De vacaciones» es on holiday, sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Do you believe in ___ love at first sight?",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los conceptos abstractos en general van sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "She was born on ___ first of May.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "La fecha con ordinal lleva «the»: the first of May."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Who's ___ girl in this photo?",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Una chica concreta, la de la foto: the girl."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "He was driving at 120 kilometres ___ hour.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Por hora» es an hour; la «h» es muda."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My dad is a vegetarian, so he doesn't eat ___ meat.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "La carne en general: sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "We've never had ___ car, so we walk everywhere.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Contable en singular: necesita artículo, aunque en español digamos «no tenemos coche»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I've got ___ idea! Let's order a pizza.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Idea empieza por vocal: an idea."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "___ Lake Garda is in the north of Italy.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los lagos con Lake delante van sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "They crossed ___ Atlantic in a small boat.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los mares y océanos llevan «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "In Spain, most children start ___ school at the age of three.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Empezar el colegio» es start school, sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I went to the dentist ___ last Tuesday.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«El martes pasado» es last Tuesday, sin «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Is this your first time in ___ Asia?",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los continentes van sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "He's ___ honest man: he always tells the truth.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "La «h» de honest es muda: an honest man."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My parents got married in ___ 1985.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los años van sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "That's ___ same shirt you wore yesterday!",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Same lleva normalmente «the»: the same."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "The Earth goes round ___ Sun.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Solo hay un sol: the Sun."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ pollution is a growing problem in big cities.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Un concepto en general: sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "The charity helps ___ homeless find somewhere to live.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«The» + adjetivo nombra a todo un grupo: the homeless."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ French are very proud of their cheese.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los franceses, como pueblo: the French."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "If you rob a bank, you'll go to ___ prison.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Como preso se dice go to prison o be sent to prison, sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "There's a prison in our town, and a plumber went to ___ prison yesterday to mend the showers.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Va al edificio ya mencionado, no a cumplir condena: the prison."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "She gave me ___ useful piece of advice.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Useful empieza por el sonido /j/ («yu»), que es consonante: a useful."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "It was such ___ awful film that we left.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Such + a/an + adjetivo + sustantivo; awful empieza por vocal."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "Only ___ few people came, but we had a great time.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Después de only se dice a few."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "There was ___ little milk left, so we could make pancakes.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "A little significa «algo de»; little sin «a» significa «poco, casi nada»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "We climbed ___ Mount Teide at night.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las montañas sueltas van sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "They spent a week walking in ___ Pyrenees.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las cordilleras llevan «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ Thames flows through London.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los ríos llevan «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "The robbery was reported on ___ BBC.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "BBC lleva «the»: es la British Broadcasting Corporation."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "He was elected ___ president in May.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Un cargo único después de elected va sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "The more I read, ___ less I understand.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Cuanto más..., menos...» lleva «the» en las dos partes."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "She's one of ___ funniest people I know.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los superlativos llevan «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "Most of ___ students in my class passed the exam.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Con of se habla de un grupo concreto: most of the students."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "Most ___ students find the listening difficult.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«La mayoría de los estudiantes» en general es most students."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "I'd rather travel by ___ train than drive.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los medios de transporte con by van sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "What ___ terrible weather we're having!",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Weather es incontable: no admite «a»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "That's ___ excellent news!",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "News es incontable: no admite «an»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ patience is essential when you work with small children.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Patience es incontable y se habla en general."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "The baby was asleep, so we spoke in ___ whisper.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«En voz baja, susurrando» es in a whisper."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "I'm in ___ hurry. Can we talk later?",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Tener prisa» es be in a hurry."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "I'm sure he did it on ___ purpose.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«A propósito» es on purpose, sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "There was a storm and, as ___ result, the airport closed.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Como resultado» es as a result."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "My sister and I have a lot in ___ common.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Tener mucho en común» es have a lot in common, sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "We talked about going out, but in ___ end we stayed at home.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Al final» es in the end."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "She took ___ advantage of the sales to buy a coat.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Aprovechar» es take advantage of, sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "All of ___ sudden, the lights went out.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«De repente» es all of a sudden."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ more exercise you do, the better you feel.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Cuanto más..., mejor...» lleva «the» en las dos partes."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "My flatmate has ___ MA in history.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "MA se lee «em-ei» y empieza por sonido de vocal: an MA."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "The company was founded by ___ European businesswoman.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "European empieza por el sonido /j/ («yu»): a European."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ dogs that live next door bark all night.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Son unos perros concretos, los de al lado: the dogs."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "She's studying ___ economics at university.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las carreras y asignaturas van sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "He's always in ___ good mood on Fridays.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Estar de buen humor» es be in a good mood."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "It's ___ pity you can't come.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Es una pena» es it's a pity."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "The government wants to raise taxes on ___ rich.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«The» + adjetivo nombra a todo un grupo: the rich."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ Netherlands is famous for its tulips.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los países con nombre plural llevan «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "How much ___ homework do you have tonight?",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Después de how much el sustantivo va sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "I've never been to ___ Canary Islands.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Los archipiélagos llevan «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "He left without saying ___ word.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Sin decir palabra» es without saying a word: word es contable."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "She was ___ only person who remembered my birthday.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«La única persona» es the only person."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ life in the 1950s was very different.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "La vida en general, aunque sea en una época: sin artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "___ life of a nurse is not easy.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Una vida concretada con of: the life of a nurse."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "Let's have ___ look at your essay.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Echar un vistazo» es have a look."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "Someone touched me on ___ shoulder.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Con verbo + persona + preposición, la parte del cuerpo lleva «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "There's no ___ point in waiting.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«No tiene sentido» es there's no point in: no ya ocupa el lugar del artículo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "My son wants to be ___ astronaut.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Las profesiones llevan «a/an»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "I loved ___ music they played at your wedding.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Una música concreta, la de la boda: the music."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "We need to find ___ accommodation for two nights.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Accommodation es incontable: no admite «an»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "He had ___ unusual reason for being late.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Unusual empieza por sonido de vocal: an unusual."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "She bought ___ one-way ticket to Lima.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "One empieza por el sonido /w/, que es consonante: a one-way ticket."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "By ___ time we arrived, the film had started.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Para cuando» es by the time."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "In big cities, ___ elderly often feel isolated.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«The» + adjetivo nombra a todo un grupo: the elderly."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The general rose to ___ power after the war.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Llegar al poder» es rise to power, sin artículo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "Under ___ circumstances, the council had no choice.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Dadas las circunstancias» es under the circumstances."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The negotiations came to ___ standstill.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Quedar paralizado» es come to a standstill."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "She has ___ good ear for languages.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Tener buen oído para» es have a good ear for."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The tradition is still alive in ___ rural Galicia.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Lugar con adjetivo delante: sin artículo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "___ Spain of my childhood no longer exists.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Un país concretado con of lleva «the»: the Spain of my childhood."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "It would take ___ second Einstein to solve this problem.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Con un nombre propio, «a/an» significa «alguien como»: a second Einstein, «otro Einstein»."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "There was ___ uneasy atmosphere in the room after his speech.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Atmosphere es contable aquí y uneasy empieza por vocal: an uneasy atmosphere."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The report was, on ___ whole, positive.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«En general» es on the whole."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The proposal is, in ___ effect, a pay cut.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«En la práctica» es in effect, sin artículo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The firm is on ___ verge of bankruptcy.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Al borde de» es on the verge of."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "Prices have increased by ___ third since 2020.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Un tercio» es a third."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "Technology plays ___ crucial role in modern medicine.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Desempeñar un papel» es play a role."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The minister is under ___ pressure to resign.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Bajo presión» es under pressure, sin artículo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "He took ___ offence at my comment.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Ofenderse» es take offence, sin artículo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "To ___ extent, I agree with you.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Hasta cierto punto» es to an extent."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "I had ___ hunch that something was wrong.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Tener una corazonada» es have a hunch."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "It's only ___ matter of time before prices rise again.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Es cuestión de tiempo» es it's a matter of time."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The painting is now on ___ display in Madrid.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Expuesto» es on display, sin artículo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The law comes into ___ force in January.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Entrar en vigor» es come into force, sin artículo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "He has ___ heavy workload this term.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Workload es contable: a heavy workload."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "Not ___ single person complained.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Ni una sola persona» es not a single person."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "___ Iberian lynx is no longer on the brink of extinction.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Una especie se puede nombrar con «the» + singular."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "___ invention of the printing press changed Europe.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Concretado con of: the invention of."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "We made ___ considerable progress during the talks.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Progress es incontable: no admite «a»."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "Her question caught me by ___ surprise.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Pillar por sorpresa» es catch somebody by surprise."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "His resignation came as ___ surprise to everyone.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Fue una sorpresa» es it came as a surprise."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The room was in ___ total darkness.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Darkness es incontable: in total darkness."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "There has been ___ unprecedented rise in prices.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "Rise es contable y unprecedented empieza por vocal: an unprecedented rise."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "She works as ___ UN interpreter.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "UN se lee «yu-en» y empieza por sonido de consonante: a UN interpreter."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "We received ___ SOS from an unknown ship.",
+  "right": [
+   "an"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "SOS se lee «es-ou-es» y empieza por sonido de vocal: an SOS."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "On ___ spur of the moment, we booked a flight to Rome.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Sin pensarlo, en un impulso» es on the spur of the moment."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "She spoke at ___ length about her travels.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Largo y tendido» es at length, sin artículo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "For ___ time being, we'll work from home.",
+  "right": [
+   "the"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Por ahora» es for the time being."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "I'd like to make ___ complaint about the noise.",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Poner una queja» es make a complaint."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "There's ___ Mr Harris on the phone. Do you know him?",
+  "right": [
+   "a"
+  ],
+  "options": [
+   "a",
+   "an",
+   "the",
+   "–"
+  ],
+  "note": "«Un tal señor Harris» es a Mr Harris."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I'll see you ___ Monday morning.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "note": "Con los días se usa on, también en on Monday morning."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "The shops open ___ nine o'clock.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "in",
+   "on",
+   "of"
+  ],
+  "note": "Con las horas se usa at."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "My birthday is ___ August.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "of"
+  ],
+  "note": "Con los meses se usa in."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We arrived ___ the station just before eight.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "to",
+   "on",
+   "–"
+  ],
+  "note": "Arrive at (un lugar), nunca «to»."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "They arrived ___ London late last night.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "to",
+   "at",
+   "on"
+  ],
+  "note": "Arrive in (una ciudad o un país), nunca «to»."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "She listens ___ podcasts on the bus.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "–",
+   "at",
+   "for"
+  ],
+  "note": "Listen siempre lleva to antes de lo que escuchas."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I'm waiting ___ the bus.",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "to",
+   "–",
+   "of"
+  ],
+  "note": "«Esperar algo» es wait for something."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He asked his boss ___ a day off.",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "–",
+   "of",
+   "to"
+  ],
+  "note": "«Pedir algo» es ask for something."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We discussed ___ the problem for hours.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "about",
+   "of",
+   "on"
+  ],
+  "note": "Discuss no lleva preposición: discuss something."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "She entered ___ the room without knocking.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "in",
+   "to",
+   "at"
+  ],
+  "note": "Enter no lleva preposición: enter a room."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "It depends ___ the weather.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "of",
+   "from",
+   "to"
+  ],
+  "note": "«Depender de» es depend on."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "My aunt is very good ___ cooking.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "in",
+   "on",
+   "of"
+  ],
+  "note": "«Ser bueno en algo» es be good at."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I'm interested ___ learning Japanese.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "for",
+   "at"
+  ],
+  "note": "«Interesado en» es interested in."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "She married ___ a doctor from Dublin.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "with",
+   "to",
+   "of"
+  ],
+  "note": "Marry no lleva preposición: marry somebody."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "She's married ___ an Irishman.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "with",
+   "of",
+   "at"
+  ],
+  "note": "«Estar casado con» es be married to."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He's afraid ___ spiders.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "to",
+   "from",
+   "at"
+  ],
+  "note": "«Tener miedo de» es be afraid of."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Your keys are ___ the table, next to the lamp.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "of",
+   "to"
+  ],
+  "note": "Encima de una superficie: on."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We went ___ Rome for the weekend.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "at",
+   "in",
+   "–"
+  ],
+  "note": "Con movimiento hacia un sitio: go to."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I go to school ___ foot.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "by",
+   "in",
+   "with"
+  ],
+  "note": "«A pie» es on foot."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He came here ___ car.",
+  "right": [
+   "by"
+  ],
+  "options": [
+   "by",
+   "in",
+   "on",
+   "with"
+  ],
+  "note": "Los medios de transporte van con by: by car."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "There's a good film ___ TV tonight.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "for"
+  ],
+  "note": "«En la tele» es on TV."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I haven't seen her ___ ages.",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "since",
+   "during",
+   "from"
+  ],
+  "note": "For + un periodo de tiempo: for ages, for two years."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I've lived here ___ 2015.",
+  "right": [
+   "since"
+  ],
+  "options": [
+   "since",
+   "for",
+   "from",
+   "during"
+  ],
+  "note": "Since + el momento en que empezó: since 2015."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He fell asleep ___ the film.",
+  "right": [
+   "during"
+  ],
+  "options": [
+   "during",
+   "while",
+   "for",
+   "since"
+  ],
+  "note": "During + sustantivo; while necesita una frase: while we were watching."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I'm looking ___ my glasses. Have you seen them?",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "at",
+   "after",
+   "–"
+  ],
+  "note": "«Buscar» es look for."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Look ___ that bird! It's enormous.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "to",
+   "–",
+   "of"
+  ],
+  "note": "«Mirar algo» es look at something."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "This book was written ___ a friend of mine.",
+  "right": [
+   "by"
+  ],
+  "options": [
+   "by",
+   "from",
+   "of",
+   "at"
+  ],
+  "note": "En la pasiva, quien hace la acción va con by."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He's the tallest boy ___ the class.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "from",
+   "at",
+   "on"
+  ],
+  "note": "Después de un superlativo, los grupos y lugares van con in."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I spend a lot of money ___ clothes.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "with"
+  ],
+  "note": "«Gastar en» es spend on."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "What are you doing ___ the weekend?",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "in",
+   "of",
+   "to"
+  ],
+  "note": "«El fin de semana» es at the weekend (on the weekend en inglés americano)."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We live ___ a quiet street near the park.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "at",
+   "to",
+   "of"
+  ],
+  "note": "En inglés británico se vive in a street."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Thank you ___ your help.",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "by",
+   "of",
+   "to"
+  ],
+  "note": "«Gracias por» es thank you for."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He told ___ her the truth.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "to",
+   "at",
+   "with"
+  ],
+  "note": "Tell va seguido de la persona, sin to."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "She said hello ___ everyone in the room.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "at",
+   "–",
+   "for"
+  ],
+  "note": "Say something to somebody."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Can you explain this ___ me, please?",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "–",
+   "at",
+   "with"
+  ],
+  "note": "Explain something to somebody."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I phoned ___ my mother yesterday.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "to",
+   "at",
+   "with"
+  ],
+  "note": "Phone y call no llevan preposición: phone somebody."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Hurry up! The film starts ___ ten minutes.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "since"
+  ],
+  "note": "In + un periodo: dentro de diez minutos."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He goes swimming ___ the morning.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "at",
+   "on",
+   "by"
+  ],
+  "note": "Las partes del día van con in: in the morning (pero at night)."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "It gets very cold here ___ night.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "in",
+   "on",
+   "of"
+  ],
+  "note": "«Por la noche» es at night."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "My sister was born ___ 1990.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "–"
+  ],
+  "note": "Con los años se usa in."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Where are you ___? I'm Irish.",
+  "right": [
+   "from"
+  ],
+  "options": [
+   "from",
+   "of",
+   "–",
+   "by"
+  ],
+  "note": "Al preguntar por el origen, from va al final."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We walked ___ home after the party.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "to",
+   "at",
+   "for"
+  ],
+  "note": "«Ir a casa» es go home o walk home, sin to."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I'm tired ___ hearing the same song every day.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "for",
+   "to",
+   "at"
+  ],
+  "note": "«Harto de» es tired of."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "The baby smiled ___ me.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "to",
+   "–",
+   "of"
+  ],
+  "note": "«Sonreír a» es smile at."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He's very different ___ his brother.",
+  "right": [
+   "from"
+  ],
+  "options": [
+   "from",
+   "of",
+   "with",
+   "at"
+  ],
+  "note": "«Diferente de» es different from."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Who's going to pay ___ the drinks?",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "–",
+   "by",
+   "of"
+  ],
+  "note": "Pay for lo que compras; pay the bill va sin for."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Nobody laughed ___ his joke.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "of",
+   "–",
+   "to"
+  ],
+  "note": "«Reírse de» es laugh at."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We had a great time ___ Anna's party.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "note": "Con eventos se usa at: at a party."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I'm worried ___ the exam.",
+  "right": [
+   "about"
+  ],
+  "options": [
+   "about",
+   "of",
+   "with",
+   "at"
+  ],
+  "note": "«Preocupado por» es worried about."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Your phone is very similar ___ mine.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "at",
+   "with",
+   "than"
+  ],
+  "note": "«Parecido a» es similar to."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Don't shout ___ me! It wasn't my fault.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "–",
+   "of",
+   "for"
+  ],
+  "note": "«Gritar a alguien» (enfadado) es shout at."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "What do you think ___ this song?",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "in",
+   "for",
+   "at"
+  ],
+  "note": "Al pedir una opinión: think of (o about)."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "My house is close ___ the beach.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "from",
+   "at"
+  ],
+  "note": "«Cerca de» es close to."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We always have lunch together ___ Christmas Day.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "note": "Con un día concreto se usa on: on Christmas Day (pero at Christmas)."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Take your shoes ___ before you come in.",
+  "right": [
+   "off"
+  ],
+  "options": [
+   "off",
+   "out",
+   "up",
+   "down"
+  ],
+  "note": "«Quitarse» ropa o zapatos es take off."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "The plane was full ___ tourists.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "with",
+   "by",
+   "from"
+  ],
+  "note": "«Lleno de» es full of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She congratulated me ___ passing the exam.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "by",
+   "with",
+   "of"
+  ],
+  "note": "«Felicitar por» es congratulate on."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He apologised ___ being late.",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "of",
+   "by",
+   "to"
+  ],
+  "note": "«Disculparse por» es apologise for."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She insisted ___ paying for dinner.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "for",
+   "to"
+  ],
+  "note": "«Insistir en» es insist on + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He was accused ___ stealing the money.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "for",
+   "with",
+   "by"
+  ],
+  "note": "«Acusar de» es accuse of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The police charged him ___ murder.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "of",
+   "by",
+   "on"
+  ],
+  "note": "Charge with, pero accuse of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "This song reminds me ___ my childhood.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "to",
+   "with",
+   "from"
+  ],
+  "note": "«Recordar a» es remind somebody of something."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I'm thinking ___ changing jobs.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "in",
+   "to",
+   "on"
+  ],
+  "note": "«Pensar en hacer algo» es think of (o about) + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She's responsible ___ the whole project.",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "of",
+   "to",
+   "with"
+  ],
+  "note": "«Responsable de» es responsible for."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "We've run out ___ milk.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "–",
+   "from",
+   "with"
+  ],
+  "note": "«Quedarse sin» es run out of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I'm looking forward ___ hearing from you.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "for",
+   "at",
+   "–"
+  ],
+  "note": "Look forward to + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He finally succeeded ___ convincing them.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "to",
+   "on",
+   "at"
+  ],
+  "note": "«Conseguir hacer algo» es succeed in + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "Who does this jacket belong ___?",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "–",
+   "for"
+  ],
+  "note": "Belong to; en la pregunta, to va al final."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I can't concentrate ___ my work with this noise.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "note": "«Concentrarse en» es concentrate on."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The guards prevented us ___ entering the building.",
+  "right": [
+   "from"
+  ],
+  "options": [
+   "from",
+   "to",
+   "of",
+   "for"
+  ],
+  "note": "«Impedir» es prevent somebody from + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I'm not used ___ getting up so early.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "for",
+   "at",
+   "–"
+  ],
+  "note": "«Estar acostumbrado a» es be used to + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "There has been a sharp rise ___ food prices.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "of",
+   "on",
+   "at"
+  ],
+  "note": "Las subidas y bajadas van con in: a rise in prices."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "What was the reason ___ the delay?",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "of",
+   "to",
+   "by"
+  ],
+  "note": "«El motivo de» es the reason for."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "Do you know the answer ___ question five?",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "at",
+   "in"
+  ],
+  "note": "«La respuesta a» es the answer to."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He has a good relationship ___ his boss.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "to",
+   "of",
+   "at"
+  ],
+  "note": "«Relación con» es relationship with."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I prefer tea ___ coffee.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "than",
+   "that",
+   "from"
+  ],
+  "note": "Prefer something to something, nunca «than»."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She's very keen ___ climbing.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "of",
+   "in",
+   "for"
+  ],
+  "note": "«Aficionado a» es keen on."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "His grandfather died ___ a heart attack.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "by",
+   "for",
+   "at"
+  ],
+  "note": "«Morir de» es die of (o from)."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I'm fed up ___ this weather.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "from",
+   "for",
+   "by"
+  ],
+  "note": "«Harto de» es fed up with."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The lecture was attended ___ over two hundred people.",
+  "right": [
+   "by"
+  ],
+  "options": [
+   "by",
+   "from",
+   "to",
+   "for"
+  ],
+  "note": "En la pasiva, quien hace la acción va con by."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "We need to deal ___ this problem now.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "of",
+   "–",
+   "about"
+  ],
+  "note": "«Ocuparse de» es deal with."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He's a good player, but he lacks ___ confidence.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "of",
+   "with",
+   "on"
+  ],
+  "note": "El verbo lack no lleva preposición (el sustantivo sí: a lack of)."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She approached ___ the dog very slowly.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "to",
+   "at",
+   "in"
+  ],
+  "note": "Approach no lleva preposición: approach something."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "They answered ___ all my questions.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "to",
+   "at",
+   "for"
+  ],
+  "note": "El verbo answer no lleva preposición (el sustantivo sí: the answer to)."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He resembles ___ his grandfather.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "to",
+   "with",
+   "at"
+  ],
+  "note": "Resemble no lleva preposición: resemble somebody."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He contacted ___ the embassy at once.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "with",
+   "to",
+   "at"
+  ],
+  "note": "El verbo contact no lleva preposición: contact somebody."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "They blamed me ___ the mistake.",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "of",
+   "with",
+   "by"
+  ],
+  "note": "«Culpar de» es blame somebody for something."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I'm allergic ___ nuts.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "with",
+   "at"
+  ],
+  "note": "«Alérgico a» es allergic to."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The concert began exactly ___ time, at nine o'clock.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  "note": "«Puntual» es on time; in time es «con tiempo suficiente»."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "We got to the airport just ___ time to catch our flight.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "with"
+  ],
+  "note": "«A tiempo para» es in time to; on time es «puntual»."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She built the whole website ___ her own.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "by",
+   "for",
+   "with"
+  ],
+  "note": "On her own o by herself: «ella sola»."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I had to learn the poem ___ heart.",
+  "right": [
+   "by"
+  ],
+  "options": [
+   "by",
+   "of",
+   "with",
+   "from"
+  ],
+  "note": "«De memoria» es by heart."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "___ my opinion, the film is too long.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "note": "«En mi opinión» es in my opinion."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "Let's take the bus instead ___ driving.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "to",
+   "from",
+   "for"
+  ],
+  "note": "«En vez de» es instead of + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The lift is out ___ order again.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "from",
+   "in",
+   "to"
+  ],
+  "note": "«Averiado» es out of order."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He borrowed some money ___ his sister.",
+  "right": [
+   "from"
+  ],
+  "options": [
+   "from",
+   "to",
+   "at",
+   "on"
+  ],
+  "note": "Borrow from (tomar prestado de); lend to (prestar a)."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She aimed ___ the target but missed.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "to",
+   "on",
+   "in"
+  ],
+  "note": "«Apuntar a» es aim at."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The flat consists ___ two rooms and a kitchen.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "in",
+   "on",
+   "by"
+  ],
+  "note": "«Constar de, estar formado por» es consist of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "This bag is made ___ leather.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "by",
+   "on",
+   "to"
+  ],
+  "note": "«Hecho de» un material es made of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The drivers are ___ strike for better pay.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "note": "«En huelga» es on strike."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I bumped ___ an old friend yesterday.",
+  "right": [
+   "into"
+  ],
+  "options": [
+   "into",
+   "with",
+   "to",
+   "on"
+  ],
+  "note": "«Encontrarse por casualidad» es bump into."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I can't put up ___ this noise any longer.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "to",
+   "–",
+   "of"
+  ],
+  "note": "«Soportar» es put up with."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The bill came ___ forty euros.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "on",
+   "from"
+  ],
+  "note": "«Ascender a» una cantidad es come to."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He's very proud ___ his daughter.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "by",
+   "with",
+   "at"
+  ],
+  "note": "«Orgulloso de» es proud of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "Scientists are looking for a cure ___ the disease.",
+  "right": [
+   "for"
+  ],
+  "options": [
+   "for",
+   "of",
+   "at",
+   "in"
+  ],
+  "note": "«Cura para» es a cure for."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She took part ___ the race.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "of"
+  ],
+  "note": "«Participar en» es take part in."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The essay must be handed in ___ Friday at the latest.",
+  "right": [
+   "by"
+  ],
+  "options": [
+   "by",
+   "until",
+   "in",
+   "at"
+  ],
+  "note": "By marca el plazo límite: «el viernes como tarde»."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "There's no hurry: the shop is open ___ ten o'clock at night.",
+  "right": [
+   "until"
+  ],
+  "options": [
+   "until",
+   "by",
+   "in",
+   "since"
+  ],
+  "note": "Until marca hasta cuándo dura algo; by, un plazo límite."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He works ___ a waiter in the summer.",
+  "right": [
+   "as"
+  ],
+  "options": [
+   "as",
+   "like",
+   "of",
+   "to"
+  ],
+  "note": "As para un trabajo real; like para comparar."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I met Laura ___ the way home.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  "note": "«De camino a» es on the way."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "You can rely ___ me.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "of",
+   "with"
+  ],
+  "note": "«Contar con, fiarse de» es rely on."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "Sorry, I took your coat ___ mistake.",
+  "right": [
+   "by"
+  ],
+  "options": [
+   "by",
+   "for",
+   "on",
+   "with"
+  ],
+  "note": "«Por error» es by mistake."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "He seemed oblivious ___ the danger.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "from",
+   "with",
+   "at"
+  ],
+  "note": "«Ajeno a» es oblivious to (o of)."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The plan is subject ___ approval by the council.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "for",
+   "with"
+  ],
+  "note": "«Sujeto a» es subject to."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "He's prone ___ making hasty decisions.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "for",
+   "in"
+  ],
+  "note": "«Propenso a» es prone to + -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The house was completely devoid ___ charm.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "from",
+   "in",
+   "with"
+  ],
+  "note": "«Carente de» es devoid of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The results are consistent ___ our theory.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "to",
+   "of",
+   "on"
+  ],
+  "note": "«Coherente con» es consistent with."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "She was acquitted ___ all charges.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "for",
+   "by",
+   "with"
+  ],
+  "note": "«Absolver de» un delito es acquit of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "All members must abide ___ the rules.",
+  "right": [
+   "by"
+  ],
+  "options": [
+   "by",
+   "to",
+   "with",
+   "for"
+  ],
+  "note": "«Acatar» es abide by."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The minister refrained ___ commenting.",
+  "right": [
+   "from"
+  ],
+  "options": [
+   "from",
+   "of",
+   "to",
+   "for"
+  ],
+  "note": "«Abstenerse de» es refrain from + -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The prisoners were deprived ___ sleep.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "from",
+   "for",
+   "with"
+  ],
+  "note": "«Privar de» es deprive of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "His version is at odds ___ the facts.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "to",
+   "of",
+   "from"
+  ],
+  "note": "«En contradicción con» es at odds with."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "He was found guilty ___ fraud.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "for",
+   "with",
+   "by"
+  ],
+  "note": "«Culpable de» es guilty of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "I'm not averse ___ taking a few risks.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "at",
+   "with",
+   "for"
+  ],
+  "note": "«Reacio a» es averse to + -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "My holiday coincides ___ the local festival.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "to",
+   "–",
+   "in"
+  ],
+  "note": "«Coincidir con» es coincide with."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "He has a tendency ___ exaggeration.",
+  "right": [
+   "towards"
+  ],
+  "options": [
+   "towards",
+   "of",
+   "on",
+   "at"
+  ],
+  "note": "«Tendencia a» + sustantivo es a tendency towards (o to)."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The factory was closed ___ the grounds of safety.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "for",
+   "by"
+  ],
+  "note": "«Por motivos de» es on the grounds of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The cost will be ___ the region of ten thousand euros.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "by"
+  ],
+  "note": "«Alrededor de» es in the region of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "___ behalf of the whole team, thank you.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "by",
+   "at",
+   "for"
+  ],
+  "note": "«En nombre de» es on behalf of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "I was ___ a loss for words.",
+  "right": [
+   "at"
+  ],
+  "options": [
+   "at",
+   "in",
+   "on",
+   "with"
+  ],
+  "note": "«Quedarse sin palabras» es be at a loss for words."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The proposal met ___ fierce opposition.",
+  "right": [
+   "with"
+  ],
+  "options": [
+   "with",
+   "to",
+   "of",
+   "by"
+  ],
+  "note": "«Encontrarse con» una reacción es meet with."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "She resigned ___ protest at the cuts.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "by",
+   "on",
+   "for"
+  ],
+  "note": "«Como protesta» es in protest."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "They have embarked ___ an ambitious project.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "to",
+   "at"
+  ],
+  "note": "«Embarcarse en» un proyecto es embark on."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "I was ___ the impression that it was free.",
+  "right": [
+   "under"
+  ],
+  "options": [
+   "under",
+   "in",
+   "at",
+   "by"
+  ],
+  "note": "«Tener entendido» es be under the impression."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The city has no shortage ___ good restaurants.",
+  "right": [
+   "of"
+  ],
+  "options": [
+   "of",
+   "in",
+   "on",
+   "from"
+  ],
+  "note": "«Escasez de» es a shortage of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The film is loosely based ___ a true story.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "in",
+   "at",
+   "from"
+  ],
+  "note": "«Basado en» es based on."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The scandal cost him ___ his career.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "to",
+   "of",
+   "for"
+  ],
+  "note": "Cost somebody something: sin preposición."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "Stress contributed ___ his illness.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "in",
+   "for",
+   "at"
+  ],
+  "note": "«Contribuir a» es contribute to."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The new tax has had a huge impact ___ small businesses.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "of",
+   "at",
+   "from"
+  ],
+  "note": "«Impacto en» es impact on."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "She's a leading authority ___ Roman history.",
+  "right": [
+   "on"
+  ],
+  "options": [
+   "on",
+   "of",
+   "for",
+   "to"
+  ],
+  "note": "«Autoridad en» una materia es an authority on."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "There may be no alternative ___ surgery.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "at",
+   "with"
+  ],
+  "note": "«Alternativa a» es an alternative to."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "I'm ___ two minds about accepting the offer.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "with"
+  ],
+  "note": "«Estar indeciso» es be in two minds."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "I'm deeply indebted ___ my teachers.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "with",
+   "for",
+   "of"
+  ],
+  "note": "«En deuda con» es indebted to."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "We regard him ___ a friend.",
+  "right": [
+   "as"
+  ],
+  "options": [
+   "as",
+   "like",
+   "for",
+   "to"
+  ],
+  "note": "«Considerar» es regard somebody as."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "___ the light of the new evidence, the case was reopened.",
+  "right": [
+   "in"
+  ],
+  "options": [
+   "in",
+   "on",
+   "at",
+   "by"
+  ],
+  "note": "«A la luz de» es in the light of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "After years in politics, she's immune ___ criticism.",
+  "right": [
+   "to"
+  ],
+  "options": [
+   "to",
+   "of",
+   "for",
+   "with"
+  ],
+  "note": "«Inmune a» es immune to."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The castle dates ___ the twelfth century.",
+  "right": [
+   "from"
+  ],
+  "options": [
+   "from",
+   "of",
+   "since",
+   "at"
+  ],
+  "note": "«Datar de» es date from (o date back to)."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The report emphasises ___ the need for change.",
+  "right": [
+   "–"
+  ],
+  "options": [
+   "–",
+   "in",
+   "on",
+   "to"
+  ],
+  "note": "El verbo emphasise no lleva preposición (el sustantivo sí: emphasis on)."
+ }
+]

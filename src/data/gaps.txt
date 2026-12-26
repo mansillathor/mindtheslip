@@ -1,0 +1,296 @@
+# level|topic|sentence with a gap ___|right answers separated by /|wrong options separated by / (empty for articles: a, an, the, –)|explanation
+# "–" means that nothing goes in the gap.
+B1|articles|My brother is ___ nurse in a big hospital.|a||Las profesiones en singular llevan «a/an».
+B1|articles|She's ___ architect and her husband is a cook.|an||Las profesiones llevan «a/an»; architect empieza por vocal.
+B1|articles|I don't like ___ coffee, but I love tea.|–||Hablamos del café en general, así que no lleva «the».
+B1|articles|Generally speaking, ___ children need more sleep than adults.|–||Los niños en general: plural sin artículo.
+B1|articles|Could you turn off ___ light in the kitchen, please?|the||Los dos sabemos de qué luz se trata: la de la cocina.
+B1|articles|The doctor told me to drink ___ water instead of cola.|–||Water es incontable y se habla en general: sin artículo.
+B1|articles|We have English classes twice ___ week.|a||La frecuencia se expresa con «a»: twice a week.
+B1|articles|There's ___ old man at the door. Do you know him?|an||Se menciona por primera vez y old empieza por vocal.
+B1|articles|___ sun was shining when we got up.|the||Solo hay un sol: the sun.
+B1|articles|I usually go to ___ bed at about eleven.|–||Go to bed (acostarse) va sin artículo.
+B1|articles|What time do you have ___ breakfast on Sundays?|–||Las comidas del día van sin artículo: have breakfast.
+B1|articles|I bought a shirt and a jacket, but ___ jacket was too small.|the||La chaqueta ya se ha mencionado: the jacket.
+B1|articles|He goes to ___ work by train.|–||«Ir al trabajo» es go to work, sin artículo.
+B1|articles|My flat is on ___ third floor.|the||Los ordinales llevan «the»: the third floor.
+B1|articles|That was ___ best meal of my life.|the||Los superlativos llevan «the».
+B1|articles|It takes me half ___ hour to get home.|an||«Media hora» es half an hour; la «h» de hour es muda.
+B1|articles|Have you ever lived in ___ small village?|a||Un pueblo cualquiera, sin identificar: a small village.
+B1|articles|My cousin plays ___ football every Saturday.|–||Los deportes van sin artículo: play football.
+B1|articles|I need to buy ___ umbrella because I've lost mine.|an||Contable en singular y empieza por vocal: an umbrella.
+B1|articles|I've got ___ headache, so I'm going home.|a||«Dolor de cabeza» es contable: a headache.
+B1|articles|___ Spain has borders with France and Portugal.|–||Casi todos los países van sin artículo.
+B1|articles|He works in ___ United Kingdom.|the||Los países con Kingdom, States o Republic llevan «the».
+B1|articles|See you ___ next Monday!|–||«El lunes que viene» es next Monday, sin «the».
+B1|articles|What ___ beautiful day!|a||En las exclamaciones con contable singular: What a...!
+B1|articles|My grandmother listens to ___ radio every morning.|the||Se dice listen to the radio, pero watch TV sin artículo.
+B1|articles|My favourite subject at school was ___ history.|–||Las asignaturas van sin artículo.
+B1|articles|He speaks ___ Italian very well.|–||Los idiomas van sin artículo.
+B1|articles|Is there ___ university in your town?|a||University empieza por el sonido /j/ («yu»), que es consonante: a university.
+B1|articles|She dreams of opening ___ restaurant of her own.|a||Un restaurante cualquiera, todavía sin identificar: a restaurant.
+B1|articles|Is there ___ chemist's near here?|a||Preguntas por una farmacia cualquiera: a chemist's.
+B1|articles|I'm looking for ___ job in Valencia.|a||Job es contable y singular: a job. Work, en cambio, es incontable.
+B1|articles|Can you pass me ___ salt, please?|the||La sal que está en la mesa: los dos sabemos cuál.
+B1|articles|Paris is ___ capital of France.|the||Solo hay una capital: the capital of France.
+B1|articles|I'll never forget ___ summer of 2019.|the||Un verano concreto, el de 2019: the summer of 2019.
+B1|articles|Barcelona is ___ exciting city.|an||Contable en singular; exciting empieza por vocal.
+B1|articles|What's for ___ dinner tonight?|–||Las comidas del día van sin artículo.
+B1|articles|We stayed at ___ home all weekend.|–||«En casa» es at home, sin artículo.
+B1|articles|In general, ___ jeans are more comfortable than suits.|–||Jeans es plural y se habla en general: ni «a» ni «the».
+B1|articles|My parents are on ___ holiday this week.|–||«De vacaciones» es on holiday, sin artículo.
+B1|articles|Do you believe in ___ love at first sight?|–||Los conceptos abstractos en general van sin artículo.
+B1|articles|She was born on ___ first of May.|the||La fecha con ordinal lleva «the»: the first of May.
+B1|articles|Who's ___ girl in this photo?|the||Una chica concreta, la de la foto: the girl.
+B1|articles|He was driving at 120 kilometres ___ hour.|an||«Por hora» es an hour; la «h» es muda.
+B1|articles|My dad is a vegetarian, so he doesn't eat ___ meat.|–||La carne en general: sin artículo.
+B1|articles|We've never had ___ car, so we walk everywhere.|a||Contable en singular: necesita artículo, aunque en español digamos «no tenemos coche».
+B1|articles|I've got ___ idea! Let's order a pizza.|an||Idea empieza por vocal: an idea.
+B1|articles|___ Lake Garda is in the north of Italy.|–||Los lagos con Lake delante van sin artículo.
+B1|articles|They crossed ___ Atlantic in a small boat.|the||Los mares y océanos llevan «the».
+B1|articles|In Spain, most children start ___ school at the age of three.|–||«Empezar el colegio» es start school, sin artículo.
+B1|articles|I went to the dentist ___ last Tuesday.|–||«El martes pasado» es last Tuesday, sin «the».
+B1|articles|Is this your first time in ___ Asia?|–||Los continentes van sin artículo.
+B1|articles|He's ___ honest man: he always tells the truth.|an||La «h» de honest es muda: an honest man.
+B1|articles|My parents got married in ___ 1985.|–||Los años van sin artículo.
+B1|articles|That's ___ same shirt you wore yesterday!|the||Same lleva normalmente «the»: the same.
+B1|articles|The Earth goes round ___ Sun.|the||Solo hay un sol: the Sun.
+B2|articles|___ pollution is a growing problem in big cities.|–||Un concepto en general: sin artículo.
+B2|articles|The charity helps ___ homeless find somewhere to live.|the||«The» + adjetivo nombra a todo un grupo: the homeless.
+B2|articles|___ French are very proud of their cheese.|the||Los franceses, como pueblo: the French.
+B2|articles|If you rob a bank, you'll go to ___ prison.|–||Como preso se dice go to prison o be sent to prison, sin artículo.
+B2|articles|There's a prison in our town, and a plumber went to ___ prison yesterday to mend the showers.|the||Va al edificio ya mencionado, no a cumplir condena: the prison.
+B2|articles|She gave me ___ useful piece of advice.|a||Useful empieza por el sonido /j/ («yu»), que es consonante: a useful.
+B2|articles|It was such ___ awful film that we left.|an||Such + a/an + adjetivo + sustantivo; awful empieza por vocal.
+B2|articles|Only ___ few people came, but we had a great time.|a||Después de only se dice a few.
+B2|articles|There was ___ little milk left, so we could make pancakes.|a||A little significa «algo de»; little sin «a» significa «poco, casi nada».
+B2|articles|We climbed ___ Mount Teide at night.|–||Las montañas sueltas van sin artículo.
+B2|articles|They spent a week walking in ___ Pyrenees.|the||Las cordilleras llevan «the».
+B2|articles|___ Thames flows through London.|the||Los ríos llevan «the».
+B2|articles|The robbery was reported on ___ BBC.|the||BBC lleva «the»: es la British Broadcasting Corporation.
+B2|articles|He was elected ___ president in May.|–||Un cargo único después de elected va sin artículo.
+B2|articles|The more I read, ___ less I understand.|the||«Cuanto más..., menos...» lleva «the» en las dos partes.
+B2|articles|She's one of ___ funniest people I know.|the||Los superlativos llevan «the».
+B2|articles|Most of ___ students in my class passed the exam.|the||Con of se habla de un grupo concreto: most of the students.
+B2|articles|Most ___ students find the listening difficult.|–||«La mayoría de los estudiantes» en general es most students.
+B2|articles|I'd rather travel by ___ train than drive.|–||Los medios de transporte con by van sin artículo.
+B2|articles|What ___ terrible weather we're having!|–||Weather es incontable: no admite «a».
+B2|articles|That's ___ excellent news!|–||News es incontable: no admite «an».
+B2|articles|___ patience is essential when you work with small children.|–||Patience es incontable y se habla en general.
+B2|articles|The baby was asleep, so we spoke in ___ whisper.|a||«En voz baja, susurrando» es in a whisper.
+B2|articles|I'm in ___ hurry. Can we talk later?|a||«Tener prisa» es be in a hurry.
+B2|articles|I'm sure he did it on ___ purpose.|–||«A propósito» es on purpose, sin artículo.
+B2|articles|There was a storm and, as ___ result, the airport closed.|a||«Como resultado» es as a result.
+B2|articles|My sister and I have a lot in ___ common.|–||«Tener mucho en común» es have a lot in common, sin artículo.
+B2|articles|We talked about going out, but in ___ end we stayed at home.|the||«Al final» es in the end.
+B2|articles|She took ___ advantage of the sales to buy a coat.|–||«Aprovechar» es take advantage of, sin artículo.
+B2|articles|All of ___ sudden, the lights went out.|a||«De repente» es all of a sudden.
+B2|articles|___ more exercise you do, the better you feel.|the||«Cuanto más..., mejor...» lleva «the» en las dos partes.
+B2|articles|My flatmate has ___ MA in history.|an||MA se lee «em-ei» y empieza por sonido de vocal: an MA.
+B2|articles|The company was founded by ___ European businesswoman.|a||European empieza por el sonido /j/ («yu»): a European.
+B2|articles|___ dogs that live next door bark all night.|the||Son unos perros concretos, los de al lado: the dogs.
+B2|articles|She's studying ___ economics at university.|–||Las carreras y asignaturas van sin artículo.
+B2|articles|He's always in ___ good mood on Fridays.|a||«Estar de buen humor» es be in a good mood.
+B2|articles|It's ___ pity you can't come.|a||«Es una pena» es it's a pity.
+B2|articles|The government wants to raise taxes on ___ rich.|the||«The» + adjetivo nombra a todo un grupo: the rich.
+B2|articles|___ Netherlands is famous for its tulips.|the||Los países con nombre plural llevan «the».
+B2|articles|How much ___ homework do you have tonight?|–||Después de how much el sustantivo va sin artículo.
+B2|articles|I've never been to ___ Canary Islands.|the||Los archipiélagos llevan «the».
+B2|articles|He left without saying ___ word.|a||«Sin decir palabra» es without saying a word: word es contable.
+B2|articles|She was ___ only person who remembered my birthday.|the||«La única persona» es the only person.
+B2|articles|___ life in the 1950s was very different.|–||La vida en general, aunque sea en una época: sin artículo.
+B2|articles|___ life of a nurse is not easy.|the||Una vida concretada con of: the life of a nurse.
+B2|articles|Let's have ___ look at your essay.|a||«Echar un vistazo» es have a look.
+B2|articles|Someone touched me on ___ shoulder.|the||Con verbo + persona + preposición, la parte del cuerpo lleva «the».
+B2|articles|There's no ___ point in waiting.|–||«No tiene sentido» es there's no point in: no ya ocupa el lugar del artículo.
+B2|articles|My son wants to be ___ astronaut.|an||Las profesiones llevan «a/an».
+B2|articles|I loved ___ music they played at your wedding.|the||Una música concreta, la de la boda: the music.
+B2|articles|We need to find ___ accommodation for two nights.|–||Accommodation es incontable: no admite «an».
+B2|articles|He had ___ unusual reason for being late.|an||Unusual empieza por sonido de vocal: an unusual.
+B2|articles|She bought ___ one-way ticket to Lima.|a||One empieza por el sonido /w/, que es consonante: a one-way ticket.
+B2|articles|By ___ time we arrived, the film had started.|the||«Para cuando» es by the time.
+C1|articles|In big cities, ___ elderly often feel isolated.|the||«The» + adjetivo nombra a todo un grupo: the elderly.
+C1|articles|The general rose to ___ power after the war.|–||«Llegar al poder» es rise to power, sin artículo.
+C1|articles|Under ___ circumstances, the council had no choice.|the||«Dadas las circunstancias» es under the circumstances.
+C1|articles|The negotiations came to ___ standstill.|a||«Quedar paralizado» es come to a standstill.
+C1|articles|She has ___ good ear for languages.|a||«Tener buen oído para» es have a good ear for.
+C1|articles|The tradition is still alive in ___ rural Galicia.|–||Lugar con adjetivo delante: sin artículo.
+C1|articles|___ Spain of my childhood no longer exists.|the||Un país concretado con of lleva «the»: the Spain of my childhood.
+C1|articles|It would take ___ second Einstein to solve this problem.|a||Con un nombre propio, «a/an» significa «alguien como»: a second Einstein, «otro Einstein».
+C1|articles|There was ___ uneasy atmosphere in the room after his speech.|an||Atmosphere es contable aquí y uneasy empieza por vocal: an uneasy atmosphere.
+C1|articles|The report was, on ___ whole, positive.|the||«En general» es on the whole.
+C1|articles|The proposal is, in ___ effect, a pay cut.|–||«En la práctica» es in effect, sin artículo.
+C1|articles|The firm is on ___ verge of bankruptcy.|the||«Al borde de» es on the verge of.
+C1|articles|Prices have increased by ___ third since 2020.|a||«Un tercio» es a third.
+C1|articles|Technology plays ___ crucial role in modern medicine.|a||«Desempeñar un papel» es play a role.
+C1|articles|The minister is under ___ pressure to resign.|–||«Bajo presión» es under pressure, sin artículo.
+C1|articles|He took ___ offence at my comment.|–||«Ofenderse» es take offence, sin artículo.
+C1|articles|To ___ extent, I agree with you.|an||«Hasta cierto punto» es to an extent.
+C1|articles|I had ___ hunch that something was wrong.|a||«Tener una corazonada» es have a hunch.
+C1|articles|It's only ___ matter of time before prices rise again.|a||«Es cuestión de tiempo» es it's a matter of time.
+C1|articles|The painting is now on ___ display in Madrid.|–||«Expuesto» es on display, sin artículo.
+C1|articles|The law comes into ___ force in January.|–||«Entrar en vigor» es come into force, sin artículo.
+C1|articles|He has ___ heavy workload this term.|a||Workload es contable: a heavy workload.
+C1|articles|Not ___ single person complained.|a||«Ni una sola persona» es not a single person.
+C1|articles|___ Iberian lynx is no longer on the brink of extinction.|the||Una especie se puede nombrar con «the» + singular.
+C1|articles|___ invention of the printing press changed Europe.|the||Concretado con of: the invention of.
+C1|articles|We made ___ considerable progress during the talks.|–||Progress es incontable: no admite «a».
+C1|articles|Her question caught me by ___ surprise.|–||«Pillar por sorpresa» es catch somebody by surprise.
+C1|articles|His resignation came as ___ surprise to everyone.|a||«Fue una sorpresa» es it came as a surprise.
+C1|articles|The room was in ___ total darkness.|–||Darkness es incontable: in total darkness.
+C1|articles|There has been ___ unprecedented rise in prices.|an||Rise es contable y unprecedented empieza por vocal: an unprecedented rise.
+C1|articles|She works as ___ UN interpreter.|a||UN se lee «yu-en» y empieza por sonido de consonante: a UN interpreter.
+C1|articles|We received ___ SOS from an unknown ship.|an||SOS se lee «es-ou-es» y empieza por sonido de vocal: an SOS.
+C1|articles|On ___ spur of the moment, we booked a flight to Rome.|the||«Sin pensarlo, en un impulso» es on the spur of the moment.
+C1|articles|She spoke at ___ length about her travels.|–||«Largo y tendido» es at length, sin artículo.
+C1|articles|For ___ time being, we'll work from home.|the||«Por ahora» es for the time being.
+C1|articles|I'd like to make ___ complaint about the noise.|a||«Poner una queja» es make a complaint.
+C1|articles|There's ___ Mr Harris on the phone. Do you know him?|a||«Un tal señor Harris» es a Mr Harris.
+B1|prepositions|I'll see you ___ Monday morning.|on|in/at/to|Con los días se usa on, también en on Monday morning.
+B1|prepositions|The shops open ___ nine o'clock.|at|in/on/of|Con las horas se usa at.
+B1|prepositions|My birthday is ___ August.|in|on/at/of|Con los meses se usa in.
+B1|prepositions|We arrived ___ the station just before eight.|at|to/on/–|Arrive at (un lugar), nunca «to».
+B1|prepositions|They arrived ___ London late last night.|in|to/at/on|Arrive in (una ciudad o un país), nunca «to».
+B1|prepositions|She listens ___ podcasts on the bus.|to|–/at/for|Listen siempre lleva to antes de lo que escuchas.
+B1|prepositions|I'm waiting ___ the bus.|for|to/–/of|«Esperar algo» es wait for something.
+B1|prepositions|He asked his boss ___ a day off.|for|–/of/to|«Pedir algo» es ask for something.
+B1|prepositions|We discussed ___ the problem for hours.|–|about/of/on|Discuss no lleva preposición: discuss something.
+B1|prepositions|She entered ___ the room without knocking.|–|in/to/at|Enter no lleva preposición: enter a room.
+B1|prepositions|It depends ___ the weather.|on|of/from/to|«Depender de» es depend on.
+B1|prepositions|My aunt is very good ___ cooking.|at|in/on/of|«Ser bueno en algo» es be good at.
+B1|prepositions|I'm interested ___ learning Japanese.|in|on/for/at|«Interesado en» es interested in.
+B1|prepositions|She married ___ a doctor from Dublin.|–|with/to/of|Marry no lleva preposición: marry somebody.
+B1|prepositions|She's married ___ an Irishman.|to|with/of/at|«Estar casado con» es be married to.
+B1|prepositions|He's afraid ___ spiders.|of|to/from/at|«Tener miedo de» es be afraid of.
+B1|prepositions|Your keys are ___ the table, next to the lamp.|on|in/of/to|Encima de una superficie: on.
+B1|prepositions|We went ___ Rome for the weekend.|to|at/in/–|Con movimiento hacia un sitio: go to.
+B1|prepositions|I go to school ___ foot.|on|by/in/with|«A pie» es on foot.
+B1|prepositions|He came here ___ car.|by|in/on/with|Los medios de transporte van con by: by car.
+B1|prepositions|There's a good film ___ TV tonight.|on|in/at/for|«En la tele» es on TV.
+B1|prepositions|I haven't seen her ___ ages.|for|since/during/from|For + un periodo de tiempo: for ages, for two years.
+B1|prepositions|I've lived here ___ 2015.|since|for/from/during|Since + el momento en que empezó: since 2015.
+B1|prepositions|He fell asleep ___ the film.|during|while/for/since|During + sustantivo; while necesita una frase: while we were watching.
+B1|prepositions|I'm looking ___ my glasses. Have you seen them?|for|at/after/–|«Buscar» es look for.
+B1|prepositions|Look ___ that bird! It's enormous.|at|to/–/of|«Mirar algo» es look at something.
+B1|prepositions|This book was written ___ a friend of mine.|by|from/of/at|En la pasiva, quien hace la acción va con by.
+B1|prepositions|He's the tallest boy ___ the class.|in|from/at/on|Después de un superlativo, los grupos y lugares van con in.
+B1|prepositions|I spend a lot of money ___ clothes.|on|in/at/with|«Gastar en» es spend on.
+B1|prepositions|What are you doing ___ the weekend?|at|in/of/to|«El fin de semana» es at the weekend (on the weekend en inglés americano).
+B1|prepositions|We live ___ a quiet street near the park.|in|at/to/of|En inglés británico se vive in a street.
+B1|prepositions|Thank you ___ your help.|for|by/of/to|«Gracias por» es thank you for.
+B1|prepositions|He told ___ her the truth.|–|to/at/with|Tell va seguido de la persona, sin to.
+B1|prepositions|She said hello ___ everyone in the room.|to|at/–/for|Say something to somebody.
+B1|prepositions|Can you explain this ___ me, please?|to|–/at/with|Explain something to somebody.
+B1|prepositions|I phoned ___ my mother yesterday.|–|to/at/with|Phone y call no llevan preposición: phone somebody.
+B1|prepositions|Hurry up! The film starts ___ ten minutes.|in|on/at/since|In + un periodo: dentro de diez minutos.
+B1|prepositions|He goes swimming ___ the morning.|in|at/on/by|Las partes del día van con in: in the morning (pero at night).
+B1|prepositions|It gets very cold here ___ night.|at|in/on/of|«Por la noche» es at night.
+B1|prepositions|My sister was born ___ 1990.|in|on/at/–|Con los años se usa in.
+B1|prepositions|Where are you ___? I'm Irish.|from|of/–/by|Al preguntar por el origen, from va al final.
+B1|prepositions|We walked ___ home after the party.|–|to/at/for|«Ir a casa» es go home o walk home, sin to.
+B1|prepositions|I'm tired ___ hearing the same song every day.|of|for/to/at|«Harto de» es tired of.
+B1|prepositions|The baby smiled ___ me.|at|to/–/of|«Sonreír a» es smile at.
+B1|prepositions|He's very different ___ his brother.|from|of/with/at|«Diferente de» es different from.
+B1|prepositions|Who's going to pay ___ the drinks?|for|–/by/of|Pay for lo que compras; pay the bill va sin for.
+B1|prepositions|Nobody laughed ___ his joke.|at|of/–/to|«Reírse de» es laugh at.
+B1|prepositions|We had a great time ___ Anna's party.|at|in/on/to|Con eventos se usa at: at a party.
+B1|prepositions|I'm worried ___ the exam.|about|of/with/at|«Preocupado por» es worried about.
+B1|prepositions|Your phone is very similar ___ mine.|to|at/with/than|«Parecido a» es similar to.
+B1|prepositions|Don't shout ___ me! It wasn't my fault.|at|–/of/for|«Gritar a alguien» (enfadado) es shout at.
+B1|prepositions|What do you think ___ this song?|of|in/for/at|Al pedir una opinión: think of (o about).
+B1|prepositions|My house is close ___ the beach.|to|of/from/at|«Cerca de» es close to.
+B1|prepositions|We always have lunch together ___ Christmas Day.|on|in/at/of|Con un día concreto se usa on: on Christmas Day (pero at Christmas).
+B1|prepositions|Take your shoes ___ before you come in.|off|out/up/down|«Quitarse» ropa o zapatos es take off.
+B1|prepositions|The plane was full ___ tourists.|of|with/by/from|«Lleno de» es full of.
+B2|prepositions|She congratulated me ___ passing the exam.|on|by/with/of|«Felicitar por» es congratulate on.
+B2|prepositions|He apologised ___ being late.|for|of/by/to|«Disculparse por» es apologise for.
+B2|prepositions|She insisted ___ paying for dinner.|on|in/for/to|«Insistir en» es insist on + -ing.
+B2|prepositions|He was accused ___ stealing the money.|of|for/with/by|«Acusar de» es accuse of.
+B2|prepositions|The police charged him ___ murder.|with|of/by/on|Charge with, pero accuse of.
+B2|prepositions|This song reminds me ___ my childhood.|of|to/with/from|«Recordar a» es remind somebody of something.
+B2|prepositions|I'm thinking ___ changing jobs.|of|in/to/on|«Pensar en hacer algo» es think of (o about) + -ing.
+B2|prepositions|She's responsible ___ the whole project.|for|of/to/with|«Responsable de» es responsible for.
+B2|prepositions|We've run out ___ milk.|of|–/from/with|«Quedarse sin» es run out of.
+B2|prepositions|I'm looking forward ___ hearing from you.|to|for/at/–|Look forward to + -ing.
+B2|prepositions|He finally succeeded ___ convincing them.|in|to/on/at|«Conseguir hacer algo» es succeed in + -ing.
+B2|prepositions|Who does this jacket belong ___?|to|of/–/for|Belong to; en la pregunta, to va al final.
+B2|prepositions|I can't concentrate ___ my work with this noise.|on|in/at/to|«Concentrarse en» es concentrate on.
+B2|prepositions|The guards prevented us ___ entering the building.|from|to/of/for|«Impedir» es prevent somebody from + -ing.
+B2|prepositions|I'm not used ___ getting up so early.|to|for/at/–|«Estar acostumbrado a» es be used to + -ing.
+B2|prepositions|There has been a sharp rise ___ food prices.|in|of/on/at|Las subidas y bajadas van con in: a rise in prices.
+B2|prepositions|What was the reason ___ the delay?|for|of/to/by|«El motivo de» es the reason for.
+B2|prepositions|Do you know the answer ___ question five?|to|of/at/in|«La respuesta a» es the answer to.
+B2|prepositions|He has a good relationship ___ his boss.|with|to/of/at|«Relación con» es relationship with.
+B2|prepositions|I prefer tea ___ coffee.|to|than/that/from|Prefer something to something, nunca «than».
+B2|prepositions|She's very keen ___ climbing.|on|of/in/for|«Aficionado a» es keen on.
+B2|prepositions|His grandfather died ___ a heart attack.|of|by/for/at|«Morir de» es die of (o from).
+B2|prepositions|I'm fed up ___ this weather.|with|from/for/by|«Harto de» es fed up with.
+B2|prepositions|The lecture was attended ___ over two hundred people.|by|from/to/for|En la pasiva, quien hace la acción va con by.
+B2|prepositions|We need to deal ___ this problem now.|with|of/–/about|«Ocuparse de» es deal with.
+B2|prepositions|He's a good player, but he lacks ___ confidence.|–|of/with/on|El verbo lack no lleva preposición (el sustantivo sí: a lack of).
+B2|prepositions|She approached ___ the dog very slowly.|–|to/at/in|Approach no lleva preposición: approach something.
+B2|prepositions|They answered ___ all my questions.|–|to/at/for|El verbo answer no lleva preposición (el sustantivo sí: the answer to).
+B2|prepositions|He resembles ___ his grandfather.|–|to/with/at|Resemble no lleva preposición: resemble somebody.
+B2|prepositions|He contacted ___ the embassy at once.|–|with/to/at|El verbo contact no lleva preposición: contact somebody.
+B2|prepositions|They blamed me ___ the mistake.|for|of/with/by|«Culpar de» es blame somebody for something.
+B2|prepositions|I'm allergic ___ nuts.|to|of/with/at|«Alérgico a» es allergic to.
+B2|prepositions|The concert began exactly ___ time, at nine o'clock.|on|in/at/by|«Puntual» es on time; in time es «con tiempo suficiente».
+B2|prepositions|We got to the airport just ___ time to catch our flight.|in|on/at/with|«A tiempo para» es in time to; on time es «puntual».
+B2|prepositions|She built the whole website ___ her own.|on|by/for/with|On her own o by herself: «ella sola».
+B2|prepositions|I had to learn the poem ___ heart.|by|of/with/from|«De memoria» es by heart.
+B2|prepositions|___ my opinion, the film is too long.|in|on/at/for|«En mi opinión» es in my opinion.
+B2|prepositions|Let's take the bus instead ___ driving.|of|to/from/for|«En vez de» es instead of + -ing.
+B2|prepositions|The lift is out ___ order again.|of|from/in/to|«Averiado» es out of order.
+B2|prepositions|He borrowed some money ___ his sister.|from|to/at/on|Borrow from (tomar prestado de); lend to (prestar a).
+B2|prepositions|She aimed ___ the target but missed.|at|to/on/in|«Apuntar a» es aim at.
+B2|prepositions|The flat consists ___ two rooms and a kitchen.|of|in/on/by|«Constar de, estar formado por» es consist of.
+B2|prepositions|This bag is made ___ leather.|of|by/on/to|«Hecho de» un material es made of.
+B2|prepositions|The drivers are ___ strike for better pay.|on|in/at/of|«En huelga» es on strike.
+B2|prepositions|I bumped ___ an old friend yesterday.|into|with/to/on|«Encontrarse por casualidad» es bump into.
+B2|prepositions|I can't put up ___ this noise any longer.|with|to/–/of|«Soportar» es put up with.
+B2|prepositions|The bill came ___ forty euros.|to|of/on/from|«Ascender a» una cantidad es come to.
+B2|prepositions|He's very proud ___ his daughter.|of|by/with/at|«Orgulloso de» es proud of.
+B2|prepositions|Scientists are looking for a cure ___ the disease.|for|of/at/in|«Cura para» es a cure for.
+B2|prepositions|She took part ___ the race.|in|on/at/of|«Participar en» es take part in.
+B2|prepositions|The essay must be handed in ___ Friday at the latest.|by|until/in/at|By marca el plazo límite: «el viernes como tarde».
+B2|prepositions|There's no hurry: the shop is open ___ ten o'clock at night.|until|by/in/since|Until marca hasta cuándo dura algo; by, un plazo límite.
+B2|prepositions|He works ___ a waiter in the summer.|as|like/of/to|As para un trabajo real; like para comparar.
+B2|prepositions|I met Laura ___ the way home.|on|in/at/by|«De camino a» es on the way.
+B2|prepositions|You can rely ___ me.|on|in/of/with|«Contar con, fiarse de» es rely on.
+B2|prepositions|Sorry, I took your coat ___ mistake.|by|for/on/with|«Por error» es by mistake.
+C1|prepositions|He seemed oblivious ___ the danger.|to|from/with/at|«Ajeno a» es oblivious to (o of).
+C1|prepositions|The plan is subject ___ approval by the council.|to|of/for/with|«Sujeto a» es subject to.
+C1|prepositions|He's prone ___ making hasty decisions.|to|of/for/in|«Propenso a» es prone to + -ing.
+C1|prepositions|The house was completely devoid ___ charm.|of|from/in/with|«Carente de» es devoid of.
+C1|prepositions|The results are consistent ___ our theory.|with|to/of/on|«Coherente con» es consistent with.
+C1|prepositions|She was acquitted ___ all charges.|of|for/by/with|«Absolver de» un delito es acquit of.
+C1|prepositions|All members must abide ___ the rules.|by|to/with/for|«Acatar» es abide by.
+C1|prepositions|The minister refrained ___ commenting.|from|of/to/for|«Abstenerse de» es refrain from + -ing.
+C1|prepositions|The prisoners were deprived ___ sleep.|of|from/for/with|«Privar de» es deprive of.
+C1|prepositions|His version is at odds ___ the facts.|with|to/of/from|«En contradicción con» es at odds with.
+C1|prepositions|He was found guilty ___ fraud.|of|for/with/by|«Culpable de» es guilty of.
+C1|prepositions|I'm not averse ___ taking a few risks.|to|at/with/for|«Reacio a» es averse to + -ing.
+C1|prepositions|My holiday coincides ___ the local festival.|with|to/–/in|«Coincidir con» es coincide with.
+C1|prepositions|He has a tendency ___ exaggeration.|towards|of/on/at|«Tendencia a» + sustantivo es a tendency towards (o to).
+C1|prepositions|The factory was closed ___ the grounds of safety.|on|in/for/by|«Por motivos de» es on the grounds of.
+C1|prepositions|The cost will be ___ the region of ten thousand euros.|in|on/at/by|«Alrededor de» es in the region of.
+C1|prepositions|___ behalf of the whole team, thank you.|on|by/at/for|«En nombre de» es on behalf of.
+C1|prepositions|I was ___ a loss for words.|at|in/on/with|«Quedarse sin palabras» es be at a loss for words.
+C1|prepositions|The proposal met ___ fierce opposition.|with|to/of/by|«Encontrarse con» una reacción es meet with.
+C1|prepositions|She resigned ___ protest at the cuts.|in|by/on/for|«Como protesta» es in protest.
+C1|prepositions|They have embarked ___ an ambitious project.|on|in/to/at|«Embarcarse en» un proyecto es embark on.
+C1|prepositions|I was ___ the impression that it was free.|under|in/at/by|«Tener entendido» es be under the impression.
+C1|prepositions|The city has no shortage ___ good restaurants.|of|in/on/from|«Escasez de» es a shortage of.
+C1|prepositions|The film is loosely based ___ a true story.|on|in/at/from|«Basado en» es based on.
+C1|prepositions|The scandal cost him ___ his career.|–|to/of/for|Cost somebody something: sin preposición.
+C1|prepositions|Stress contributed ___ his illness.|to|in/for/at|«Contribuir a» es contribute to.
+C1|prepositions|The new tax has had a huge impact ___ small businesses.|on|of/at/from|«Impacto en» es impact on.
+C1|prepositions|She's a leading authority ___ Roman history.|on|of/for/to|«Autoridad en» una materia es an authority on.
+C1|prepositions|There may be no alternative ___ surgery.|to|of/at/with|«Alternativa a» es an alternative to.
+C1|prepositions|I'm ___ two minds about accepting the offer.|in|on/at/with|«Estar indeciso» es be in two minds.
+C1|prepositions|I'm deeply indebted ___ my teachers.|to|with/for/of|«En deuda con» es indebted to.
+C1|prepositions|We regard him ___ a friend.|as|like/for/to|«Considerar» es regard somebody as.
+C1|prepositions|___ the light of the new evidence, the case was reopened.|in|on/at/by|«A la luz de» es in the light of.
+C1|prepositions|After years in politics, she's immune ___ criticism.|to|of/for/with|«Inmune a» es immune to.
+C1|prepositions|The castle dates ___ the twelfth century.|from|of/since/at|«Datar de» es date from (o date back to).
+C1|prepositions|The report emphasises ___ the need for change.|–|in/on/to|El verbo emphasise no lleva preposición (el sustantivo sí: emphasis on).

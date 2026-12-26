@@ -1,0 +1,2867 @@
+[
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "[The life] is more expensive in London than here.",
+  "fixes": [
+   "Life"
+  ],
+  "note": "Hablamos de la vida en general, así que va sin «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "My sister is [engineer] and she works in Bilbao.",
+  "fixes": [
+   "an engineer"
+  ],
+  "note": "Las profesiones en singular llevan «a/an»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I love [the animals], especially dogs and horses.",
+  "fixes": [
+   "animals"
+  ],
+  "note": "Los animales en general van sin «the»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "We usually have [the dinner] at nine o'clock.",
+  "fixes": [
+   "dinner"
+  ],
+  "note": "Las comidas del día van sin artículo: have breakfast, have lunch, have dinner."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "She goes to [the work] by bus.",
+  "fixes": [
+   "work"
+  ],
+  "note": "«Ir al trabajo» es go to work, sin artículo."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "We go to the cinema twice [the month].",
+  "fixes": [
+   "a month",
+   "each month",
+   "every month",
+   "per month"
+  ],
+  "note": "La frecuencia se expresa con «a»: once a week, twice a month."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "I haven't got [car], so I take the bus.",
+  "fixes": [
+   "a car"
+  ],
+  "note": "Un sustantivo contable en singular casi nunca va solo: necesita «a», «the», «my»..."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "We waited for [a hour] outside the museum.",
+  "fixes": [
+   "an hour",
+   "one hour"
+  ],
+  "note": "La «h» de hour es muda: la palabra empieza por sonido de vocal."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "What a lovely day!",
+  "fixes": [],
+  "note": "Está bien: en las exclamaciones con contable singular se dice «what a...»."
+ },
+ {
+  "level": "B1",
+  "topic": "articles",
+  "text": "Dogs are more sociable than cats.",
+  "fixes": [],
+  "note": "Está bien: hablamos de perros y gatos en general, sin «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "[The most people] in my class want to pass the exam.",
+  "fixes": [
+   "Most people",
+   "Most of the people",
+   "Most",
+   "The majority of people",
+   "The majority of the people"
+  ],
+  "note": "«La mayoría de la gente» es most people, sin «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "[The unemployment] is falling in most of Europe.",
+  "fixes": [
+   "Unemployment"
+  ],
+  "note": "Los conceptos abstractos en general van sin «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "She broke [the arm] while she was skiing.",
+  "fixes": [
+   "her arm",
+   "an arm"
+  ],
+  "note": "Con las partes del cuerpo el inglés usa el posesivo."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "About [the sixty per cent] of the students failed.",
+  "fixes": [
+   "sixty per cent",
+   "sixty percent",
+   "60%",
+   "60 per cent",
+   "60 percent"
+  ],
+  "note": "Los porcentajes no llevan artículo delante."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "[The next week] I'm starting a new job.",
+  "fixes": [
+   "Next week"
+  ],
+  "note": "«La semana que viene» es next week, sin «the»."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "The report gives [an useful] overview of the problem.",
+  "fixes": [
+   "a useful"
+  ],
+  "note": "Useful empieza por el sonido /j/, que es consonante: a useful, a university."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "It was [a so good film] that we saw it twice.",
+  "fixes": [
+   "such a good film",
+   "so good a film"
+  ],
+  "note": "Con adjetivo + sustantivo se usa «such a»: such a good film."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "[The half of the class] was ill last week.",
+  "fixes": [
+   "Half of the class",
+   "Half the class"
+  ],
+  "note": "«La mitad de» es half (of), sin «the» delante."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "The rich should pay more tax than the poor.",
+  "fixes": [],
+  "note": "Está bien: «the» + adjetivo nombra a un grupo de personas."
+ },
+ {
+  "level": "B2",
+  "topic": "articles",
+  "text": "He's been in hospital for a week.",
+  "fixes": [],
+  "note": "Está bien: como paciente se dice «in hospital» en inglés británico."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "[The nature] can be cruel as well as beautiful.",
+  "fixes": [
+   "Nature"
+  ],
+  "note": "Nature, con el sentido de medio natural, va sin «the»."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "What we need is [a better access] to public services.",
+  "fixes": [
+   "better access"
+  ],
+  "note": "Access es incontable: no admite «a»."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "[Bigger the city], the higher the rents.",
+  "fixes": [
+   "The bigger the city"
+  ],
+  "note": "En «cuanto más..., más...» las dos partes llevan «the»."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "[The both] solutions have their drawbacks.",
+  "fixes": [
+   "Both",
+   "Both of the",
+   "Both the",
+   "Both of these",
+   "The two",
+   "Both these"
+  ],
+  "note": "«Ambas» es both, sin «the» delante."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "He has had [such successful career] that he can retire at fifty.",
+  "fixes": [
+   "such a successful career",
+   "so successful a career"
+  ],
+  "note": "Career es contable y singular: such a + adjetivo + sustantivo."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "She's doing [a research] into sleep disorders.",
+  "fixes": [
+   "research",
+   "some research",
+   "a piece of research",
+   "a research project"
+  ],
+  "note": "Research es incontable: research, some research, a piece of research."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "The more you practise, the easier it gets.",
+  "fixes": [],
+  "note": "Está bien: «cuanto más..., más...» lleva «the» en las dos partes."
+ },
+ {
+  "level": "C1",
+  "topic": "articles",
+  "text": "It was so good a film that we watched it twice.",
+  "fixes": [],
+  "note": "Está bien: so + adjetivo + a + sustantivo es una alternativa formal a «such a good film»."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We [arrived to] the airport two hours early.",
+  "fixes": [
+   "arrived at",
+   "got to",
+   "reached",
+   "came to"
+  ],
+  "note": "Arrive at (un lugar) o arrive in (una ciudad o país), nunca «to»."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I often [listen music] on the bus.",
+  "fixes": [
+   "listen to music"
+  ],
+  "note": "Listen necesita «to» delante de lo que escuchas."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "The meeting is [in Monday] at ten.",
+  "fixes": [
+   "on Monday",
+   "Monday",
+   "this Monday",
+   "next Monday",
+   "on Mondays",
+   "on a Monday"
+  ],
+  "note": "Los días de la semana llevan «on»."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "It [depends of] the weather.",
+  "fixes": [
+   "depends on"
+  ],
+  "note": "«Depender de» es depend on."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "I'm [waiting my sister] outside the bank.",
+  "fixes": [
+   "waiting for my sister"
+  ],
+  "note": "«Esperar a alguien» es wait for someone."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "She's very [good in] playing chess.",
+  "fixes": [
+   "good at"
+  ],
+  "note": "«Ser bueno en algo» es be good at."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "He's been [married with] a French woman for years.",
+  "fixes": [
+   "married to"
+  ],
+  "note": "«Casado con» es married to."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "Don't [ask to the teacher] every time you don't know a word.",
+  "fixes": [
+   "ask the teacher"
+  ],
+  "note": "Ask va sin «to» delante de la persona."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We [entered in the shop] to get out of the rain.",
+  "fixes": [
+   "entered the shop",
+   "went into the shop",
+   "came into the shop"
+  ],
+  "note": "Enter no lleva preposición: enter the shop, o go into the shop."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "The film is [based in] a true story.",
+  "fixes": [
+   "based on"
+  ],
+  "note": "«Basado en» es based on."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "We got home at midnight.",
+  "fixes": [],
+  "note": "Está bien: home va sin preposición tras verbos como go, get o come."
+ },
+ {
+  "level": "B1",
+  "topic": "prepositions",
+  "text": "What are you looking at?",
+  "fixes": [],
+  "note": "Está bien: en las preguntas la preposición suele ir al final."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I'm [thinking in] changing jobs.",
+  "fixes": [
+   "thinking of",
+   "thinking about",
+   "considering"
+  ],
+  "note": "«Pensar en» es think of o think about."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She [insisted in] paying for dinner.",
+  "fixes": [
+   "insisted on"
+  ],
+  "note": "«Insistir en» es insist on."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "The course [consists in] three short modules.",
+  "fixes": [
+   "consists of",
+   "is made up of",
+   "comprises",
+   "includes",
+   "has"
+  ],
+  "note": "«Constar de» es consist of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "He was [accused for] stealing a phone.",
+  "fixes": [
+   "accused of",
+   "charged with",
+   "arrested for"
+  ],
+  "note": "«Acusar de» es accuse of."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "Who's [responsible of] this project?",
+  "fixes": [
+   "responsible for",
+   "in charge of"
+  ],
+  "note": "«Responsable de» es responsible for."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "We [discussed about] the problem for hours.",
+  "fixes": [
+   "discussed",
+   "talked about",
+   "spoke about",
+   "argued about"
+  ],
+  "note": "Discuss no lleva «about»: discuss the problem."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I [spend a lot of money in] clothes.",
+  "fixes": [
+   "spend a lot of money on"
+  ],
+  "note": "«Gastar en» es spend on."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "They [blamed me of] the delay.",
+  "fixes": [
+   "blamed me for"
+  ],
+  "note": "«Culpar a alguien de algo» es blame someone for something."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "There has been a sharp [increase of] house prices.",
+  "fixes": [
+   "increase in",
+   "rise in"
+  ],
+  "note": "Una subida «de» algo es an increase in something."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "She reminds me of my aunt.",
+  "fixes": [],
+  "note": "Está bien: remind someone of es «recordarle a alguien a otra persona»."
+ },
+ {
+  "level": "B2",
+  "topic": "prepositions",
+  "text": "I need somebody to talk to.",
+  "fixes": [],
+  "note": "Está bien: talk to conserva su preposición al final."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The new law will [benefit to] small businesses.",
+  "fixes": [
+   "benefit",
+   "be good for",
+   "be of benefit to",
+   "be beneficial to"
+  ],
+  "note": "Benefit lleva complemento directo, sin «to»."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "The report [emphasises on] the need for change.",
+  "fixes": [
+   "emphasises",
+   "emphasizes",
+   "stresses",
+   "places emphasis on",
+   "puts emphasis on",
+   "highlights",
+   "underlines",
+   "focuses on"
+  ],
+  "note": "Emphasise va sin preposición; con el sustantivo sí: put emphasis on."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "His speech [lacked of] substance.",
+  "fixes": [
+   "lacked",
+   "was lacking in"
+  ],
+  "note": "El verbo lack no lleva «of». Con el sustantivo sí: a lack of substance."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "All staff must [comply to] the new rules.",
+  "fixes": [
+   "comply with",
+   "follow",
+   "obey",
+   "abide by",
+   "adhere to",
+   "stick to"
+  ],
+  "note": "«Cumplir una norma» es comply with a rule."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "I'm fully [aware about] the risks.",
+  "fixes": [
+   "aware of",
+   "conscious of"
+  ],
+  "note": "«Consciente de» es aware of."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "Let's not [jump into] conclusions.",
+  "fixes": [
+   "jump to",
+   "rush to",
+   "leap to"
+  ],
+  "note": "La expresión fija es jump to conclusions."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "He was charged with fraud.",
+  "fixes": [],
+  "note": "Está bien: es accuse of, pero charge with."
+ },
+ {
+  "level": "C1",
+  "topic": "prepositions",
+  "text": "We ended up staying in on account of the storm.",
+  "fixes": [],
+  "note": "Está bien: on account of significa «a causa de»."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "[Is important] to sleep well before an exam.",
+  "fixes": [
+   "It is important",
+   "It is very important",
+   "It is really important"
+  ],
+  "note": "En inglés la frase necesita sujeto: «it»."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "I liked the film because [was very funny].",
+  "fixes": [
+   "it was very funny",
+   "it was funny",
+   "it was really funny",
+   "it is very funny"
+  ],
+  "note": "No se puede omitir el sujeto: «it was»."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "I [like very much football].",
+  "fixes": [
+   "like football very much",
+   "really like football",
+   "love football",
+   "very much like football",
+   "like football a lot"
+  ],
+  "note": "No se separa el verbo de su complemento: like football very much."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "We [go always] to the beach in summer.",
+  "fixes": [
+   "always go"
+  ],
+  "note": "El adverbio de frecuencia va delante del verbo principal."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "She [is late always] for class.",
+  "fixes": [
+   "is always late",
+   "always arrives late",
+   "always comes late"
+  ],
+  "note": "Con el verbo be, el adverbio de frecuencia va justo detrás."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "Do you know where [is the station]?",
+  "fixes": [
+   "the station is"
+  ],
+  "note": "En las preguntas indirectas el orden es el de una afirmación."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "[Rains a lot] in Galicia.",
+  "fixes": [
+   "It rains a lot",
+   "It often rains"
+  ],
+  "note": "El tiempo atmosférico necesita el sujeto «it»."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "They live in a [house very big] near the sea.",
+  "fixes": [
+   "very big house"
+  ],
+  "note": "El adjetivo va delante del sustantivo."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "What time [you get up] on Sundays?",
+  "fixes": [
+   "do you get up"
+  ],
+  "note": "La pregunta en presente necesita el auxiliar «do»."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "He isn't [enough old] to drive.",
+  "fixes": [
+   "old enough"
+  ],
+  "note": "Enough va detrás del adjetivo."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "[My parents they live] in a small village.",
+  "fixes": [
+   "My parents live",
+   "They live"
+  ],
+  "note": "El sujeto no se repite con un pronombre."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "There are four of us in my family.",
+  "fixes": [],
+  "note": "Está bien: es la forma natural de decir «somos cuatro»."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "Who broke the window?",
+  "fixes": [],
+  "note": "Está bien: cuando who es el sujeto, no se usa «did»."
+ },
+ {
+  "level": "B1",
+  "topic": "order",
+  "text": "Do you know what this word means?",
+  "fixes": [],
+  "note": "Está bien: tras «do you know» el orden es el de una afirmación."
+ },
+ {
+  "level": "B2",
+  "topic": "order",
+  "text": "Can you tell me what time [does the shop close]?",
+  "fixes": [
+   "the shop closes"
+  ],
+  "note": "En una pregunta indirecta desaparece el auxiliar «does»."
+ },
+ {
+  "level": "B2",
+  "topic": "order",
+  "text": "He [speaks very well English].",
+  "fixes": [
+   "speaks English very well",
+   "speaks very good English",
+   "speaks English really well"
+  ],
+  "note": "El complemento va pegado al verbo: speak English very well."
+ },
+ {
+  "level": "B2",
+  "topic": "order",
+  "text": "She [explained me the problem] twice.",
+  "fixes": [
+   "explained the problem to me",
+   "explained the problem"
+  ],
+  "note": "Es explain something to someone, nunca «explain me»."
+ },
+ {
+  "level": "B2",
+  "topic": "order",
+  "text": "I think [is a good idea] to leave now.",
+  "fixes": [
+   "it is a good idea",
+   "it would be a good idea"
+  ],
+  "note": "También en la subordinada hace falta sujeto: «it»."
+ },
+ {
+  "level": "B2",
+  "topic": "order",
+  "text": "He [gave to me] a strange look.",
+  "fixes": [
+   "gave me"
+  ],
+  "note": "Si la persona va primero, no lleva «to»: give me something."
+ },
+ {
+  "level": "B2",
+  "topic": "order",
+  "text": "Suddenly [appeared a man] at the door.",
+  "fixes": [
+   "a man appeared",
+   "there appeared a man",
+   "there was a man"
+  ],
+  "note": "En inglés normal el sujeto va delante del verbo."
+ },
+ {
+  "level": "B2",
+  "topic": "order",
+  "text": "Hardly anyone came to the party.",
+  "fixes": [],
+  "note": "Está bien: hardly anyone significa «casi nadie» y el verbo va en afirmativa."
+ },
+ {
+  "level": "B2",
+  "topic": "order",
+  "text": "I love sushi and so does my brother.",
+  "fixes": [],
+  "note": "Está bien: «y mi hermano también» es so + auxiliar + sujeto."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "Never [I have seen] such a mess.",
+  "fixes": [
+   "have I seen",
+   "had I seen"
+  ],
+  "note": "Tras un adverbio negativo al principio hay inversión: never have I seen."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "Not until midnight [we got] home.",
+  "fixes": [
+   "did we get"
+  ],
+  "note": "Not until al principio obliga a invertir en la oración principal."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "Only when I got home [I realised] my mistake.",
+  "fixes": [
+   "did I realise",
+   "did I realize"
+  ],
+  "note": "Con only when, la inversión va en la oración principal."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "Under no circumstances [you should sign] that contract.",
+  "fixes": [
+   "should you sign",
+   "must you sign"
+  ],
+  "note": "Una expresión negativa al principio provoca inversión."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "Not only [he sings], but he also plays the guitar.",
+  "fixes": [
+   "does he sing"
+  ],
+  "note": "Not only al principio lleva inversión: not only does he sing."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "[What worries me it is] the cost.",
+  "fixes": [
+   "What worries me is"
+  ],
+  "note": "«What worries me» ya es el sujeto: sobra «it»."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "I [find difficult] to believe that he knew nothing.",
+  "fixes": [
+   "find it difficult",
+   "find it hard"
+  ],
+  "note": "Find + it + adjetivo + infinitivo: el «it» es obligatorio."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "In August [would be advisable] to book in advance.",
+  "fixes": [
+   "it would be advisable",
+   "it is advisable"
+  ],
+  "note": "Falta el sujeto «it», aunque la frase empiece por otra cosa."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "No sooner had we sat down [that] the phone rang.",
+  "fixes": [
+   "than"
+  ],
+  "note": "No sooner va con than; hardly va con when."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "Little [they knew] that the house had been sold.",
+  "fixes": [
+   "did they know"
+  ],
+  "note": "Little con sentido negativo al principio lleva inversión."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "On no account should you open this door.",
+  "fixes": [],
+  "note": "Está bien: on no account provoca inversión."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "So loud was the music that we couldn't talk.",
+  "fixes": [],
+  "note": "Está bien: so + adjetivo al principio provoca inversión enfática."
+ },
+ {
+  "level": "C1",
+  "topic": "order",
+  "text": "Hardly had we left when it began to rain.",
+  "fixes": [],
+  "note": "Está bien: hardly... when, con inversión."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "[I have seen] her yesterday.",
+  "fixes": [
+   "I saw"
+  ],
+  "note": "Con un momento terminado, como yesterday, se usa el pasado simple."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "[I live] here since 2015.",
+  "fixes": [
+   "I have lived",
+   "I have been living",
+   "I have been"
+  ],
+  "note": "Algo que empezó en el pasado y sigue hoy va en present perfect."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "Sorry, I [am not knowing] the answer.",
+  "fixes": [
+   "don't know",
+   "didn't know"
+  ],
+  "note": "Know es un verbo de estado: no va en continuo."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "She [work] in a hospital.",
+  "fixes": [
+   "works",
+   "worked",
+   "is working"
+  ],
+  "note": "En presente, he, she e it llevan -s."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "My father [don't like] coffee.",
+  "fixes": [
+   "doesn't like",
+   "didn't like"
+  ],
+  "note": "Con he, she e it el auxiliar es doesn't."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "Did you [went] to the party?",
+  "fixes": [
+   "go"
+  ],
+  "note": "Did ya marca el pasado: el verbo va en infinitivo."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "We [was watching] TV when the lights went out.",
+  "fixes": [
+   "were watching"
+  ],
+  "note": "Con we, you y they se usa «were»."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "I [didn't saw] anything strange.",
+  "fixes": [
+   "didn't see"
+  ],
+  "note": "Tras didn't, el verbo va en infinitivo."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "Wait, [I help you] with those bags.",
+  "fixes": [
+   "I'll help you",
+   "let me help you",
+   "I can help you",
+   "I'm going to help you"
+  ],
+  "note": "Lo que decides al momento va con «will»."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "It's the first time [I eat] sushi.",
+  "fixes": [
+   "I have eaten",
+   "I have had",
+   "I have tried",
+   "I have ever eaten",
+   "I have ever had",
+   "I have ever tried"
+  ],
+  "note": "Tras «it's the first time» se usa el present perfect."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "I've had this phone for three years.",
+  "fixes": [],
+  "note": "Está bien: lo compré hace tres años y todavía lo tengo."
+ },
+ {
+  "level": "B1",
+  "topic": "tenses",
+  "text": "The train leaves at six tomorrow morning.",
+  "fixes": [],
+  "note": "Está bien: los horarios van en presente aunque sean futuros."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "[How long do you work] here? You seem to know everyone.",
+  "fixes": [
+   "How long have you worked",
+   "How long have you been working"
+  ],
+  "note": "«¿Cuánto llevas...?» va en present perfect."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "By the time we arrived, the film [has already finished].",
+  "fixes": [
+   "had already finished",
+   "had finished",
+   "was already over"
+  ],
+  "note": "Lo que pasó antes de otro momento del pasado va en past perfect."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "I'll call you when [I will get] home.",
+  "fixes": [
+   "I get",
+   "I have got",
+   "I am",
+   "I arrive",
+   "I am back"
+  ],
+  "note": "Tras when con sentido futuro se usa el presente."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "He [is used to smoke], but he gave up last year.",
+  "fixes": [
+   "used to smoke",
+   "smoked"
+  ],
+  "note": "«Solía» es used to + infinitivo; be used to es «estar acostumbrado a»."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "[We are friends] since we were at school.",
+  "fixes": [
+   "We have been friends"
+  ],
+  "note": "Con since se usa el present perfect."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "The treaty [has been signed] in 1992.",
+  "fixes": [
+   "was signed"
+  ],
+  "note": "Con una fecha pasada se usa el pasado simple."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "She [is looking] for a job since January.",
+  "fixes": [
+   "has been looking",
+   "has looked"
+  ],
+  "note": "Una acción que empezó en enero y sigue: present perfect continuous."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "We can't decide until [we don't see] the results.",
+  "fixes": [
+   "we see",
+   "we have seen"
+  ],
+  "note": "Until no lleva negación: until we see."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "This time tomorrow [we will fly] over the Atlantic.",
+  "fixes": [
+   "we will be flying"
+  ],
+  "note": "Una acción en marcha en un momento futuro: will be + -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "This time next week I'll be lying on a beach.",
+  "fixes": [],
+  "note": "Está bien: el futuro continuo describe algo en marcha en ese momento."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "She's always losing her keys.",
+  "fixes": [],
+  "note": "Está bien: always + continuo expresa una costumbre que molesta o sorprende."
+ },
+ {
+  "level": "B2",
+  "topic": "tenses",
+  "text": "I'd been waiting for an hour when the bus came.",
+  "fixes": [],
+  "note": "Está bien: past perfect continuous para lo que duraba hasta ese momento."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "By next June she [will work] here for thirty years.",
+  "fixes": [
+   "will have worked",
+   "will have been working",
+   "will have been"
+  ],
+  "note": "Duración hasta un punto futuro: will have worked o will have been working."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "Once you [will have finished] the report, send it to me.",
+  "fixes": [
+   "have finished",
+   "finish",
+   "'ve finished"
+  ],
+  "note": "Tras once con sentido futuro no se usa «will»."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "It was the third time she [has changed] jobs that year.",
+  "fixes": [
+   "had changed"
+  ],
+  "note": "Con «it was the third time» se usa el past perfect."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "When I was a child, we [would live] in a small village.",
+  "fixes": [
+   "used to live",
+   "lived"
+  ],
+  "note": "Would no sirve para estados pasados como live: used to live."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "This is the best meal [I ever eat].",
+  "fixes": [
+   "I have ever eaten",
+   "I've ever had",
+   "I've eaten",
+   "I've had",
+   "I ever ate",
+   "I ever had",
+   "I have ever tasted",
+   "I have ever tried"
+  ],
+  "note": "Superlativo + present perfect: the best I've ever eaten."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "It's years since [I don't see] him.",
+  "fixes": [
+   "I saw",
+   "I last saw",
+   "I have seen"
+  ],
+  "note": "Since no lleva negación: it's years since I saw him."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "They were to meet again many years later.",
+  "fixes": [],
+  "note": "Está bien: was/were to expresa lo que el destino tenía preparado."
+ },
+ {
+  "level": "C1",
+  "topic": "tenses",
+  "text": "I've been meaning to call you for weeks.",
+  "fixes": [],
+  "note": "Está bien: «llevo semanas queriendo llamarte»."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "I want [that you come] to my party.",
+  "fixes": [
+   "you to come"
+  ],
+  "note": "Want + persona + to + infinitivo: want you to come."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "I enjoy [to cook] for my friends.",
+  "fixes": [
+   "cooking"
+  ],
+  "note": "Tras enjoy, el verbo va en -ing."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "She's good at [draw] animals.",
+  "fixes": [
+   "drawing"
+  ],
+  "note": "Tras una preposición, el verbo va en -ing."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "You [must to wear] a helmet.",
+  "fixes": [
+   "must wear",
+   "have to wear",
+   "need to wear",
+   "should wear",
+   "ought to wear"
+  ],
+  "note": "Must va seguido de infinitivo sin «to»; have sí lo lleva: have to wear."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "I went to the shop [for buy] bread.",
+  "fixes": [
+   "to buy",
+   "to get",
+   "for",
+   "in order to buy"
+  ],
+  "note": "El propósito se expresa con to + infinitivo."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "He went out without [to say] a word.",
+  "fixes": [
+   "saying"
+  ],
+  "note": "Without es una preposición: detrás va -ing."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "My parents don't [let me to stay] out late.",
+  "fixes": [
+   "let me stay",
+   "allow me to stay"
+  ],
+  "note": "Let + persona + infinitivo sin «to»; allow sí lleva «to»."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "Would you like [going] for a walk?",
+  "fixes": [
+   "to go"
+  ],
+  "note": "Would like va con to + infinitivo."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "[Swim] every day is good for you.",
+  "fixes": [
+   "Swimming",
+   "To swim"
+  ],
+  "note": "Cuando el verbo es el sujeto, lo normal es la forma en -ing."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "I'm too tired to cook.",
+  "fixes": [],
+  "note": "Está bien: too + adjetivo + to + infinitivo."
+ },
+ {
+  "level": "B1",
+  "topic": "patterns",
+  "text": "Thank you for coming.",
+  "fixes": [],
+  "note": "Está bien: tras la preposición for va -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "Don't worry, you'll soon get used to [get] up early.",
+  "fixes": [
+   "getting",
+   "waking"
+  ],
+  "note": "Get used to (acostumbrarse a) va con -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "I look forward to [meet] you next week.",
+  "fixes": [
+   "meeting",
+   "seeing"
+  ],
+  "note": "El «to» de look forward to es preposición: detrás va -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "She suggested [to go] by train.",
+  "fixes": [
+   "going",
+   "that we go",
+   "that we should go",
+   "we go",
+   "we should go",
+   "travelling"
+  ],
+  "note": "Suggest va con -ing o con that, nunca con to + infinitivo."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "He [made me to wait] for an hour.",
+  "fixes": [
+   "made me wait",
+   "forced me to wait",
+   "kept me waiting"
+  ],
+  "note": "Make + persona + infinitivo sin «to»."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "Would you mind [to open] the window?",
+  "fixes": [
+   "opening"
+  ],
+  "note": "Mind va seguido de -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "It's not worth [to repair] this laptop.",
+  "fixes": [
+   "repairing",
+   "fixing",
+   "mending"
+  ],
+  "note": "Worth va seguido de -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "The doctor advised her [not drink] coffee.",
+  "fixes": [
+   "not to drink",
+   "against drinking",
+   "to stop drinking",
+   "to avoid",
+   "to avoid drinking"
+  ],
+  "note": "Advise + persona + (not) to + infinitivo."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "I avoid [to drive] at night.",
+  "fixes": [
+   "driving"
+  ],
+  "note": "Avoid va seguido de -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "We'd like [that they help] us with the project.",
+  "fixes": [
+   "them to help"
+  ],
+  "note": "Would like + persona + to + infinitivo."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "I'm looking forward to hearing from you.",
+  "fixes": [],
+  "note": "Está bien: el «to» de look forward to es una preposición y pide -ing."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "I stopped to buy some milk on the way home.",
+  "fixes": [],
+  "note": "Está bien: stop to buy es «parar para comprar»; stop buying es «dejar de comprar»."
+ },
+ {
+  "level": "B2",
+  "topic": "patterns",
+  "text": "We saw him cross the street.",
+  "fixes": [],
+  "note": "Está bien: tras see + persona vale el infinitivo sin «to» para la acción completa."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "Nothing could [prevent them to leave].",
+  "fixes": [
+   "prevent them from leaving",
+   "prevent them leaving",
+   "stop them leaving",
+   "stop them from leaving"
+  ],
+  "note": "Prevent someone from doing something."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "I regret [to tell] him my secret: now everyone knows.",
+  "fixes": [
+   "telling",
+   "having told"
+  ],
+  "note": "Regret + -ing es arrepentirse; regret to tell es «lamento comunicarle»."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "We were about [leaving] when it started to rain.",
+  "fixes": [
+   "to leave"
+  ],
+  "note": "Be about to + infinitivo: estar a punto de."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "I object to [be treated] like a child.",
+  "fixes": [
+   "being treated"
+  ],
+  "note": "El «to» de object to es preposición: pide -ing."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "She denied [to have seen] the letter.",
+  "fixes": [
+   "having seen",
+   "seeing",
+   "that she had seen",
+   "she had seen"
+  ],
+  "note": "Deny va seguido de -ing o de that."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "He was made [sign] the document.",
+  "fixes": [
+   "to sign"
+  ],
+  "note": "En pasiva, make recupera el «to»: was made to sign."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "They were the first [in arriving].",
+  "fixes": [
+   "to arrive"
+  ],
+  "note": "The first, the last, the only... + to + infinitivo."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "It goes without [to say] that safety comes first.",
+  "fixes": [
+   "saying"
+  ],
+  "note": "La expresión fija es it goes without saying."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "He is [capable to do] much better.",
+  "fixes": [
+   "capable of doing",
+   "able to do"
+  ],
+  "note": "Capable of + -ing; able to + infinitivo."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "I'd appreciate [that you replied] soon.",
+  "fixes": [
+   "it if you replied",
+   "it if you could reply",
+   "it if you would reply",
+   "it if you can reply",
+   "you replying",
+   "your replying",
+   "a reply"
+  ],
+  "note": "La estructura es I'd appreciate it if you..."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "He was seen to leave the building at nine.",
+  "fixes": [],
+  "note": "Está bien: en pasiva, see lleva «to»: was seen to leave."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "Having finished the exam, she went home.",
+  "fixes": [],
+  "note": "Está bien: having + participio equivale a «tras haber terminado»."
+ },
+ {
+  "level": "C1",
+  "topic": "patterns",
+  "text": "I'd love to have been there.",
+  "fixes": [],
+  "note": "Está bien: infinitivo de perfecto para algo que no ocurrió."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "I need to [do a phone call].",
+  "fixes": [
+   "make a phone call",
+   "make a call",
+   "call someone",
+   "phone someone"
+  ],
+  "note": "Las llamadas se «hacen» con make."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "Can you [make me a favour]?",
+  "fixes": [
+   "do me a favour",
+   "do me a favor"
+  ],
+  "note": "Los favores se «hacen» con do."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "He [said me] the truth.",
+  "fixes": [
+   "told me",
+   "told"
+  ],
+  "note": "Tell the truth y tell someone; say no lleva persona sin «to»."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "I [lost the bus] this morning.",
+  "fixes": [
+   "missed the bus"
+  ],
+  "note": "Perder un transporte es miss; perder un objeto es lose."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "She always [wins me] at chess.",
+  "fixes": [
+   "beats me",
+   "wins",
+   "wins against me",
+   "defeats me"
+  ],
+  "note": "A una persona se la gana con beat; win es para partidos y premios."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "Can I [do you a question]?",
+  "fixes": [
+   "ask you a question",
+   "ask a question",
+   "ask you something"
+  ],
+  "note": "Las preguntas se «hacen» con ask."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "My brother [has twelve years].",
+  "fixes": [
+   "is twelve",
+   "is twelve years old",
+   "is 12",
+   "is 12 years old"
+  ],
+  "note": "La edad va con el verbo be."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "Let's [make a photo] here.",
+  "fixes": [
+   "take a photo",
+   "take a picture"
+  ],
+  "note": "Las fotos se «hacen» con take."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "My parents [knew each other] at a wedding in 1985.",
+  "fixes": [
+   "met each other",
+   "met"
+  ],
+  "note": "Conocer a alguien por primera vez es meet."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "Could you [borrow me] some money?",
+  "fixes": [
+   "lend me",
+   "loan me",
+   "give me"
+  ],
+  "note": "Lend es prestar; borrow es pedir o tomar prestado."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "She was [carrying] a long red dress at the wedding.",
+  "fixes": [
+   "wearing",
+   "in"
+  ],
+  "note": "La ropa se «lleva» puesta con wear."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "I did the shopping this morning.",
+  "fixes": [],
+  "note": "Está bien: las tareas de casa suelen ir con do."
+ },
+ {
+  "level": "B1",
+  "topic": "words",
+  "text": "Can I borrow your pen?",
+  "fixes": [],
+  "note": "Está bien: borrow es tomar prestado, y lo toma quien habla."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "I'll [assist to] the meeting tomorrow.",
+  "fixes": [
+   "attend",
+   "go to",
+   "be at",
+   "come to"
+  ],
+  "note": "«Asistir a» es attend; assist es ayudar."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "He's very [sensible]: he cries at every film.",
+  "fixes": [
+   "sensitive",
+   "emotional"
+  ],
+  "note": "Sensible en inglés es «sensato»; «sensible» es sensitive."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "We [realised a survey] about eating habits.",
+  "fixes": [
+   "carried out a survey",
+   "did a survey",
+   "conducted a survey",
+   "ran a survey"
+  ],
+  "note": "Realise es «darse cuenta»; una encuesta se hace con carry out o do."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "She's [embarrassed] and the baby is due in May.",
+  "fixes": [
+   "pregnant",
+   "expecting"
+  ],
+  "note": "Embarrassed es «avergonzada»; «embarazada» es pregnant."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "I've got a cold and I'm very [constipated]: I can't breathe through my nose.",
+  "fixes": [
+   "congested",
+   "blocked up",
+   "bunged up",
+   "stuffed up",
+   "stuffy"
+  ],
+  "note": "Constipated es «estreñido». Con la nariz tapada estás congested o blocked up."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "I [pass a lot of time] with my grandparents.",
+  "fixes": [
+   "spend a lot of time",
+   "spend lots of time",
+   "spend much time"
+  ],
+  "note": "«Pasar» un tiempo con alguien es spend time."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "They've [risen the prices] again.",
+  "fixes": [
+   "raised the prices",
+   "put up the prices",
+   "put the prices up",
+   "increased the prices",
+   "raised their prices",
+   "raised prices",
+   "increased prices",
+   "increased their prices",
+   "put up prices",
+   "put up their prices",
+   "put their prices up"
+  ],
+  "note": "Raise lleva complemento; rise no: prices rise, shops raise prices."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "You need to [do an effort] to understand her.",
+  "fixes": [
+   "make an effort"
+  ],
+  "note": "«Hacer un esfuerzo» es make an effort."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "The storm [made] serious damage to the roof.",
+  "fixes": [
+   "did",
+   "caused"
+  ],
+  "note": "El daño se «hace» con do o cause."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "He finally [achieved to convince] his boss.",
+  "fixes": [
+   "managed to convince",
+   "succeeded in convincing",
+   "convinced",
+   "managed to persuade",
+   "was able to convince",
+   "succeeded in persuading"
+  ],
+  "note": "«Conseguir hacer algo» es manage to do o succeed in doing."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "[Remember me] to call the dentist.",
+  "fixes": [
+   "Remind me"
+  ],
+  "note": "Hacer que otro recuerde es remind; acordarse uno mismo es remember."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "She has a sensible approach to money.",
+  "fixes": [],
+  "note": "Está bien: sensible significa «sensato»."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "It doesn't make any difference.",
+  "fixes": [],
+  "note": "Está bien: make a difference es «importar, cambiar algo»."
+ },
+ {
+  "level": "B2",
+  "topic": "words",
+  "text": "He raised his hand to ask a question.",
+  "fixes": [],
+  "note": "Está bien: raise lleva complemento directo (his hand)."
+ },
+ {
+  "level": "C1",
+  "topic": "words",
+  "text": "The change will [suppose] higher costs for everyone.",
+  "fixes": [
+   "mean",
+   "involve",
+   "entail",
+   "bring",
+   "lead to",
+   "result in"
+  ],
+  "note": "«Suponer» con el sentido de implicar es mean o involve; suppose es creer."
+ },
+ {
+  "level": "C1",
+  "topic": "words",
+  "text": "The council must [do measures] to cut pollution.",
+  "fixes": [
+   "take measures",
+   "take action",
+   "take steps",
+   "adopt measures",
+   "introduce measures",
+   "implement measures"
+  ],
+  "note": "«Tomar medidas» es take measures."
+ },
+ {
+  "level": "C1",
+  "topic": "words",
+  "text": "She gave a [conference] on Goya to three hundred students.",
+  "fixes": [
+   "lecture",
+   "talk",
+   "presentation"
+  ],
+  "note": "Una charla es a lecture o a talk; a conference es un congreso."
+ },
+ {
+  "level": "C1",
+  "topic": "words",
+  "text": "I'd like to [put a complaint] about the service.",
+  "fixes": [
+   "make a complaint",
+   "file a complaint",
+   "lodge a complaint",
+   "submit a complaint",
+   "complain",
+   "put in a complaint",
+   "register a complaint"
+  ],
+  "note": "«Poner una queja» es make, file o lodge a complaint."
+ },
+ {
+  "level": "C1",
+  "topic": "words",
+  "text": "Let's make the most of the good weather.",
+  "fixes": [],
+  "note": "Está bien: make the most of es «aprovechar al máximo»."
+ },
+ {
+  "level": "C1",
+  "topic": "words",
+  "text": "I could do with a coffee.",
+  "fixes": [],
+  "note": "Está bien: could do with significa «me vendría bien»."
+ },
+ {
+  "level": "C1",
+  "topic": "words",
+  "text": "His argument doesn't hold water.",
+  "fixes": [],
+  "note": "Está bien: hold water, dicho de un argumento, es «sostenerse»."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "[People is] very friendly in this town.",
+  "fixes": [
+   "People are"
+  ],
+  "note": "People es plural en inglés."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "I need some [informations] about the course.",
+  "fixes": [
+   "information"
+  ],
+  "note": "Information es incontable: no tiene plural."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "[There is] three cafés in my street.",
+  "fixes": [
+   "There are",
+   "There were"
+  ],
+  "note": "Con un plural se usa there are."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "She has long dark [hairs].",
+  "fixes": [
+   "hair"
+  ],
+  "note": "El pelo de la cabeza es incontable: hair."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "I haven't got [much friends] in Madrid.",
+  "fixes": [
+   "many friends",
+   "a lot of friends",
+   "lots of friends",
+   "any friends"
+  ],
+  "note": "Much va con incontables; con plurales, many."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "Can you give me [an advice]?",
+  "fixes": [
+   "some advice",
+   "advice",
+   "a piece of advice",
+   "any advice"
+  ],
+  "note": "Advice es incontable: some advice, a piece of advice."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "There were twenty [childrens] at the party.",
+  "fixes": [
+   "children"
+  ],
+  "note": "Children ya es el plural de child."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "I've had three [differents] jobs.",
+  "fixes": [
+   "different"
+  ],
+  "note": "Los adjetivos no tienen plural en inglés."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "[This trousers are] too long for me.",
+  "fixes": [
+   "These trousers are",
+   "These trousers were",
+   "This pair of trousers is"
+  ],
+  "note": "Trousers siempre es plural: these trousers."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "[Every students have] a locker.",
+  "fixes": [
+   "Every student has",
+   "All students have",
+   "All the students have",
+   "All of the students have",
+   "Each student has"
+  ],
+  "note": "Every va con singular: every student has."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "[One of my cousin] lives in Berlin.",
+  "fixes": [
+   "One of my cousins",
+   "A cousin of mine",
+   "My cousin"
+  ],
+  "note": "Uno entre varios: one of my + plural."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "The news is on at nine.",
+  "fixes": [],
+  "note": "Está bien: news parece plural, pero lleva verbo en singular."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "Everybody knows her.",
+  "fixes": [],
+  "note": "Está bien: everybody lleva el verbo en singular."
+ },
+ {
+  "level": "B1",
+  "topic": "nouns",
+  "text": "My jeans are dirty.",
+  "fixes": [],
+  "note": "Está bien: jeans siempre es plural."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "[Everybody know] that he's lying.",
+  "fixes": [
+   "Everybody knows",
+   "Everyone knows"
+  ],
+  "note": "Everybody lleva el verbo en singular."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "The police [has arrested] two men.",
+  "fixes": [
+   "have arrested",
+   "arrested"
+  ],
+  "note": "Police lleva el verbo en plural."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "We bought [a new furniture] for the living room.",
+  "fixes": [
+   "some new furniture",
+   "new furniture",
+   "a new piece of furniture",
+   "a piece of new furniture"
+  ],
+  "note": "Furniture es incontable: some furniture, a piece of furniture."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "[A friend of me] lives in Dublin.",
+  "fixes": [
+   "A friend of mine",
+   "One of my friends",
+   "My friend"
+  ],
+  "note": "«Un amigo mío» es a friend of mine."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "I've been there [a lot of time], maybe ten.",
+  "fixes": [
+   "a lot of times",
+   "many times",
+   "lots of times"
+  ],
+  "note": "Time con el sentido de «vez» es contable: many times."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "They stayed in a [five-stars hotel].",
+  "fixes": [
+   "five-star hotel",
+   "5-star hotel"
+  ],
+  "note": "Un número + sustantivo que hace de adjetivo va en singular."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "We have very [few money] left.",
+  "fixes": [
+   "little money"
+  ],
+  "note": "Few va con plurales; con incontables, little."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "He always travels with [a lot of luggages].",
+  "fixes": [
+   "a lot of luggage",
+   "lots of luggage"
+  ],
+  "note": "Luggage es incontable: no tiene plural."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "Ten euros is a lot for a coffee.",
+  "fixes": [],
+  "note": "Está bien: una cantidad de dinero se trata como singular."
+ },
+ {
+  "level": "B2",
+  "topic": "nouns",
+  "text": "Each of the rooms has its own bathroom.",
+  "fixes": [],
+  "note": "Está bien: each of lleva el verbo en singular."
+ },
+ {
+  "level": "C1",
+  "topic": "nouns",
+  "text": "The number of tourists [have doubled] since 2010.",
+  "fixes": [
+   "has doubled"
+  ],
+  "note": "The number of... lleva singular; a number of... lleva plural."
+ },
+ {
+  "level": "C1",
+  "topic": "nouns",
+  "text": "[This phenomena is] difficult to explain.",
+  "fixes": [
+   "This phenomenon is",
+   "These phenomena are"
+  ],
+  "note": "Phenomena es plural; el singular es phenomenon."
+ },
+ {
+  "level": "C1",
+  "topic": "nouns",
+  "text": "We had [such a terrible weather] that we stayed in.",
+  "fixes": [
+   "such terrible weather"
+  ],
+  "note": "Weather es incontable: such + adjetivo, sin «a»."
+ },
+ {
+  "level": "C1",
+  "topic": "nouns",
+  "text": "More than one person [have complained].",
+  "fixes": [
+   "has complained",
+   "complained"
+  ],
+  "note": "More than one lleva el verbo en singular."
+ },
+ {
+  "level": "C1",
+  "topic": "nouns",
+  "text": "[The unemployeds] need more support.",
+  "fixes": [
+   "The unemployed",
+   "Unemployed people"
+  ],
+  "note": "The + adjetivo nombra al grupo, pero nunca lleva -s."
+ },
+ {
+  "level": "C1",
+  "topic": "nouns",
+  "text": "A number of people have complained.",
+  "fixes": [],
+  "note": "Está bien: a number of significa «varios» y lleva plural."
+ },
+ {
+  "level": "C1",
+  "topic": "nouns",
+  "text": "Politics is a dirty business.",
+  "fixes": [],
+  "note": "Está bien: politics lleva verbo en singular al hablar de la actividad."
+ },
+ {
+  "level": "C1",
+  "topic": "nouns",
+  "text": "The staff are unhappy with the new rota.",
+  "fixes": [],
+  "note": "Está bien: en inglés británico staff puede llevar plural."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "If it [will rain], we'll stay at home.",
+  "fixes": [
+   "rains",
+   "is raining"
+  ],
+  "note": "Tras if no va will: if it rains."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "If I [would have] more money, I'd travel more.",
+  "fixes": [
+   "had"
+  ],
+  "note": "La parte con if va en pasado: if I had."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "You [don't must smoke] here.",
+  "fixes": [
+   "mustn't smoke",
+   "can't smoke",
+   "must not smoke",
+   "cannot smoke",
+   "shouldn't smoke",
+   "aren't allowed to smoke"
+  ],
+  "note": "Must se niega sin auxiliar: mustn't."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "He [cans swim] very well.",
+  "fixes": [
+   "can swim",
+   "swims"
+  ],
+  "note": "Los modales no llevan -s."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "Yesterday I [must work] until ten.",
+  "fixes": [
+   "had to work",
+   "worked"
+  ],
+  "note": "El pasado de must (obligación) es had to."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "We'll miss the train if we [won't hurry].",
+  "fixes": [
+   "don't hurry"
+  ],
+  "note": "Tras if se usa el presente, no will."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "You [should to see] a doctor.",
+  "fixes": [
+   "should see",
+   "ought to see",
+   "have to see",
+   "need to see"
+  ],
+  "note": "Should va seguido de infinitivo sin «to»."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "I [didn't can open] the door.",
+  "fixes": [
+   "couldn't open",
+   "could not open",
+   "wasn't able to open",
+   "didn't open",
+   "didn't manage to open"
+  ],
+  "note": "El pasado negativo de can es couldn't."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "You don't have to come if you're busy.",
+  "fixes": [],
+  "note": "Está bien: don't have to significa «no hace falta»."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "If you heat ice, it melts.",
+  "fixes": [],
+  "note": "Está bien: para lo que siempre se cumple, presente en las dos partes."
+ },
+ {
+  "level": "B1",
+  "topic": "conditionals",
+  "text": "I wouldn't do that if I were you.",
+  "fixes": [],
+  "note": "Está bien: «yo que tú» es if I were you."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "If I had known, I [would come] earlier.",
+  "fixes": [
+   "would have come",
+   "could have come",
+   "might have come"
+  ],
+  "note": "Condición pasada irreal: would have + participio."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "If I [would have known], I'd have told you.",
+  "fixes": [
+   "had known"
+  ],
+  "note": "La parte con if va en past perfect: if I had known."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "I wish I [can speak] German.",
+  "fixes": [
+   "could speak",
+   "spoke",
+   "was able to speak",
+   "were able to speak"
+  ],
+  "note": "Wish sobre el presente va con pasado: I wish I could."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "You should [had told] me before.",
+  "fixes": [
+   "have told"
+  ],
+  "note": "Should have + participio: «deberías haberme dicho»."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "[Unless you don't study], you'll fail.",
+  "fixes": [
+   "Unless you study",
+   "If you don't study"
+  ],
+  "note": "Unless ya significa «si no»: el verbo va en afirmativa."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "That [mustn't be] Ana: she's in Paris this week.",
+  "fixes": [
+   "can't be",
+   "couldn't be",
+   "isn't"
+  ],
+  "note": "La deducción negativa es can't be; mustn't es prohibición."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "I'd [rather to stay] at home tonight.",
+  "fixes": [
+   "rather stay",
+   "prefer to stay",
+   "like to stay"
+  ],
+  "note": "Would rather va seguido de infinitivo sin «to»; would prefer sí lleva «to»."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "[You have better go] now, or you'll be late.",
+  "fixes": [
+   "You had better go",
+   "You should go",
+   "You had better leave"
+  ],
+  "note": "La expresión es had better ('d better) + infinitivo sin «to»."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "I'd rather you didn't smoke in here.",
+  "fixes": [],
+  "note": "Está bien: would rather + otra persona va con pasado."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "If only I'd listened to you!",
+  "fixes": [],
+  "note": "Está bien: if only + past perfect lamenta algo pasado."
+ },
+ {
+  "level": "B2",
+  "topic": "conditionals",
+  "text": "You needn't have bought flowers.",
+  "fixes": [],
+  "note": "Está bien: «no hacía falta que compraras flores», pero las compraste."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "It's high time [you find] a job.",
+  "fixes": [
+   "you found",
+   "you got",
+   "for you to find",
+   "you looked for"
+  ],
+  "note": "It's (high) time + sujeto + pasado, aunque hable del presente."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "I'd rather you [don't tell] anyone.",
+  "fixes": [
+   "didn't tell",
+   "not tell"
+  ],
+  "note": "Would rather + otra persona + pasado: I'd rather you didn't."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "If it [hadn't be] for you, I'd be lost.",
+  "fixes": [
+   "hadn't been",
+   "weren't",
+   "wasn't"
+  ],
+  "note": "La expresión es if it hadn't been for."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "Should you [needed] any help, call me.",
+  "fixes": [
+   "need",
+   "require",
+   "want"
+  ],
+  "note": "Should you + infinitivo es una forma formal de if you need."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "I wish [you told] me before the meeting, not after it.",
+  "fixes": [
+   "you had told"
+  ],
+  "note": "Wish sobre el pasado va con past perfect."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "Provided that you [will pay] on time, there'll be no problem.",
+  "fixes": [
+   "pay"
+  ],
+  "note": "Provided that funciona como if: va en presente."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "She [needn't to worry] about the money.",
+  "fixes": [
+   "needn't worry",
+   "doesn't need to worry",
+   "need not worry",
+   "doesn't have to worry",
+   "shouldn't worry"
+  ],
+  "note": "Needn't + infinitivo sin «to», o doesn't need to."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "Had I known, I would have stayed at home.",
+  "fixes": [],
+  "note": "Está bien: inversión formal que sustituye a if I had known."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "But for her help, I would have failed.",
+  "fixes": [],
+  "note": "Está bien: but for significa «de no ser por»."
+ },
+ {
+  "level": "C1",
+  "topic": "conditionals",
+  "text": "Were it not for the rain, we'd be outside.",
+  "fixes": [],
+  "note": "Está bien: es la versión formal de if it weren't for."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "He asked me where [did I live].",
+  "fixes": [
+   "I lived",
+   "I live",
+   "I was living"
+  ],
+  "note": "En estilo indirecto no hay auxiliar ni inversión."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "She [said me] that she was tired.",
+  "fixes": [
+   "told me",
+   "said to me",
+   "said"
+  ],
+  "note": "Say no lleva persona sin «to»: tell me o say that."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "The man [which] lives next door is a vet.",
+  "fixes": [
+   "who",
+   "that"
+  ],
+  "note": "Para personas se usa who o that."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "This house [was build] in 1920.",
+  "fixes": [
+   "was built"
+  ],
+  "note": "La pasiva es be + participio: built."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "My bike [has stolen].",
+  "fixes": [
+   "has been stolen",
+   "was stolen",
+   "has been taken",
+   "got stolen"
+  ],
+  "note": "La bici no roba: hace falta la pasiva, has been stolen."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "That's the girl [who her brother] plays in a band.",
+  "fixes": [
+   "whose brother"
+  ],
+  "note": "«Cuyo» es whose."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "English [is speaking] in many countries.",
+  "fixes": [
+   "is spoken"
+  ],
+  "note": "El inglés no habla, es hablado: is spoken."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "The teacher told us [don't talk].",
+  "fixes": [
+   "not to talk",
+   "to stop talking",
+   "to be quiet",
+   "not to speak"
+  ],
+  "note": "Una orden negativa indirecta: tell + persona + not to."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "[The book what] I'm reading is great.",
+  "fixes": [
+   "The book that",
+   "The book",
+   "The book which"
+  ],
+  "note": "What no sirve de relativo tras un sustantivo: that, which o nada."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "The film I saw last night was awful.",
+  "fixes": [],
+  "note": "Está bien: el relativo se puede omitir cuando no es el sujeto."
+ },
+ {
+  "level": "B1",
+  "topic": "clauses",
+  "text": "That's the restaurant where we met.",
+  "fixes": [],
+  "note": "Está bien: where funciona como relativo de lugar."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "She asked me [if had I seen] her keys.",
+  "fixes": [
+   "if I had seen",
+   "whether I had seen",
+   "if I saw"
+  ],
+  "note": "Tras if no hay inversión en estilo indirecto."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "I went to the hairdresser's to [cut my hair].",
+  "fixes": [
+   "have my hair cut",
+   "get my hair cut",
+   "get a haircut",
+   "have a haircut"
+  ],
+  "note": "Si te lo hace otro: have o get something done."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "[Is said] that the house is haunted.",
+  "fixes": [
+   "It is said",
+   "People say",
+   "They say"
+  ],
+  "note": "La pasiva impersonal necesita «it»: it is said that."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "Lisbon, [that] is the capital of Portugal, is very hilly.",
+  "fixes": [
+   "which"
+  ],
+  "note": "Entre comas no se puede usar that: which."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "The flat [where I live in] is tiny.",
+  "fixes": [
+   "where I live",
+   "I live in",
+   "that I live in",
+   "which I live in",
+   "in which I live"
+  ],
+  "note": "Where ya incluye la preposición: sobra «in»."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "The accident [was happened] at midnight.",
+  "fixes": [
+   "happened",
+   "occurred",
+   "took place"
+  ],
+  "note": "Happen no tiene pasiva."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "He [told that] he was busy.",
+  "fixes": [
+   "said that",
+   "said",
+   "told me that",
+   "told me",
+   "told us that",
+   "told us",
+   "told them that",
+   "told them",
+   "told her that",
+   "told him that"
+  ],
+  "note": "Tell necesita una persona: told me that; si no, said that."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "The problem [has being solved].",
+  "fixes": [
+   "has been solved",
+   "is being solved",
+   "was solved"
+  ],
+  "note": "Has been + participio («se ha resuelto») o is being + participio («se está resolviendo»)."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "She [was stolen her phone] on the metro.",
+  "fixes": [
+   "had her phone stolen",
+   "got her phone stolen"
+  ],
+  "note": "«Le robaron el móvil» es she had her phone stolen."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "[The reason because] I left was the salary.",
+  "fixes": [
+   "The reason why",
+   "The reason",
+   "The reason that"
+  ],
+  "note": "«La razón por la que» es the reason (why)."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "She's having her car repaired.",
+  "fixes": [],
+  "note": "Está bien: have something done, se lo arregla otra persona."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "The woman whose dog bit me has apologised.",
+  "fixes": [],
+  "note": "Está bien: whose es «cuyo»."
+ },
+ {
+  "level": "B2",
+  "topic": "clauses",
+  "text": "He's being interviewed at the moment.",
+  "fixes": [],
+  "note": "Está bien: pasiva en presente continuo."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "[All what] he said was true.",
+  "fixes": [
+   "All that",
+   "All",
+   "Everything",
+   "Everything that",
+   "What"
+  ],
+  "note": "«Todo lo que» es all (that) o everything (that), nunca «all what»."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "She was late again, [what] annoyed everyone.",
+  "fixes": [
+   "which",
+   "and it",
+   "and that",
+   "and this"
+  ],
+  "note": "«Lo cual», referido a toda la frase, es which."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "When I joined, [I was explained the rules].",
+  "fixes": [
+   "the rules were explained to me",
+   "I had the rules explained to me",
+   "they explained the rules to me",
+   "someone explained the rules to me",
+   "the rules were explained",
+   "I was told the rules"
+  ],
+  "note": "Explain no admite a la persona como sujeto de la pasiva."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "We met thirty candidates, [most of them were] very young.",
+  "fixes": [
+   "most of whom were",
+   "most of them",
+   "and most of them were"
+  ],
+  "note": "Una coma no une dos oraciones: hace falta un relativo (most of whom were) o «and»."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "The fire is believed [to has started] in the kitchen.",
+  "fixes": [
+   "to have started"
+  ],
+  "note": "Infinitivo de perfecto: to have + participio."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "He is said [being] very rich.",
+  "fixes": [
+   "to be"
+  ],
+  "note": "Be said to + infinitivo: he is said to be."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "He [suggested me] a different approach.",
+  "fixes": [
+   "suggested",
+   "suggested to me"
+  ],
+  "note": "Suggest no lleva persona sin «to»."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "The man to whom I spoke was very helpful.",
+  "fixes": [],
+  "note": "Está bien: tras preposición se usa whom, en registro formal."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "Seen from above, the city looks like a star.",
+  "fixes": [],
+  "note": "Está bien: el participio seen tiene sentido pasivo, «vista desde arriba»."
+ },
+ {
+  "level": "C1",
+  "topic": "clauses",
+  "text": "Whoever told you that was wrong.",
+  "fixes": [],
+  "note": "Está bien: whoever es «quienquiera que»."
+ }
+]

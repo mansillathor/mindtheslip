@@ -1,0 +1,479 @@
+# Two kinds of line:
+#   @base|nouns|adjectives|verbs|adverbs      a family; words separated by commas, a part may be empty
+#   level|topic|sentence with {answer/other accepted answer}|base|Spanish note
+# topic: nouns, adjectives, negatives (the answer has a prefix with a negative or "wrong" meaning), others (verbs and adverbs)
+# The other words of the family must not fit in the gap.
+
+@able|ability, inability, disability|able, unable, disabled|enable, disable|ably
+B2|nouns|Everyone loves her parties: she has a real {ability} to make people feel at home.|able|Able → ability, «capacidad». Se pierde la «e» y cambia la terminación.
+C1|others|The new software will {enable} us to work from anywhere.|able|Enable, «permitir, hacer posible»: el prefijo en- forma un verbo.
+
+@accurate|accuracy, inaccuracy|accurate, inaccurate||accurately, inaccurately
+C1|nouns|Nobody doubts the {accuracy} of these figures: they have been checked twice.|accurate|Muchos adjetivos en -ate forman el sustantivo en -acy: accurate → accuracy, «exactitud».
+C1|others|Please measure the window {accurately}, or the curtains won't fit.|accurate|Acompaña a un verbo (measure), así que hace falta un adverbio: -ly.
+
+@act|act, action, activity, actor, inaction|active, inactive|act, activate|actively
+B1|nouns|Swimming is my favourite outdoor {activity}.|act|Activity, «actividad». Action sería «acción».
+B1|adjectives|My grandmother is ninety, but she's still very {active}: she walks five miles a day.|act|-ive forma adjetivos a partir de verbos: active, «activo».
+
+@advantage|advantage, disadvantage|advantageous, disadvantaged||
+B1|negatives|The main {disadvantage} of living here is the noise.|advantage|Dis- da el sentido contrario: disadvantage, «inconveniente».
+
+@advise|advice, adviser, advisor|advisable, inadvisable|advise|
+B1|nouns|Can you give me some {advice} about which laptop to buy?|advise|El verbo es advise, con «s»; el sustantivo es advice, con «c», y es incontable.
+C1|adjectives|It would be {advisable} to book well in advance in summer.|advise|-able: «aconsejable».
+
+@agree|agreement, disagreement|agreeable, disagreeable|agree, disagree|
+B1|negatives|I'm sorry, but I completely {disagree} with you. You're wrong.|agree|El contrario de agree es disagree: «no estar de acuerdo».
+B2|nouns|After ten hours of talks, both sides finally reached an {agreement}.|agree|-ment forma sustantivos a partir de verbos: reach an agreement, «llegar a un acuerdo».
+
+@amaze|amazement|amazed, amazing|amaze|amazingly
+B1|adjectives|The view from the top was {amazing}. I took a hundred photos.|amaze|-ing describe lo que causa la sensación: amazing, «increíble». Amazed es cómo se siente la persona.
+
+@anger|anger|angry|anger|angrily
+B2|others|“Get out of my house!” she shouted {angrily}.|anger|Dice cómo gritó: adverbio. Angry → angrily, la «y» pasa a «i».
+
+@annoy|annoyance|annoyed, annoying|annoy|annoyingly
+B1|adjectives|My flatmate has an {annoying} habit of singing at six in the morning.|annoy|-ing describe lo que causa la sensación: annoying, «molesto».
+
+@appear|appearance, disappearance|apparent|appear, disappear, reappear|apparently
+B1|negatives|The magician waved his hand and the rabbit {disappeared}. Nobody ever saw it again.|appear|Disappear, «desaparecer»: una «s» y dos «p». En pasado, con -ed.
+B2|nouns|The new haircut has completely changed her {appearance}.|appear|-ance forma sustantivos: appearance, «aspecto, apariencia».
+
+@apply|application, applicant|applicable|apply|
+B2|nouns|I've filled in the {application} for the job, but I haven't sent it yet.|apply|Apply → application, «solicitud». La «y» se convierte en «ic».
+C1|nouns|Only one {applicant} turned up for the interview, so she got the job.|apply|-ant forma algunos nombres de persona: applicant, «solicitante, candidato».
+
+@approve|approval, disapproval|approving, disapproving|approve, disapprove|
+C1|nouns|We can't start building without the council's {approval}.|approve|Algunos verbos forman el sustantivo en -al: approval, arrival, refusal.
+
+@argue|argument|argumentative|argue|arguably
+B1|nouns|We had an {argument} about money and we haven't spoken since.|argue|Argument pierde la «e» de argue. Significa «discusión», además de «argumento».
+
+@arrive|arrival||arrive|
+B2|nouns|Our estimated time of {arrival} is 6.15.|arrive|Algunos verbos forman el sustantivo en -al: arrival, «llegada».
+
+@attract|attraction|attractive, unattractive|attract|attractively
+B1|nouns|The castle is the town's biggest tourist {attraction}.|attract|-ion forma sustantivos: tourist attraction, «atracción turística».
+B1|adjectives|The offer was so {attractive} that I couldn't say no.|attract|-ive forma adjetivos: attractive, «atractivo».
+
+@aware|awareness|aware, unaware||
+C1|nouns|The campaign aims to raise {awareness} of the dangers of smoking.|aware|-ness forma sustantivos a partir de adjetivos: raise awareness, «concienciar».
+
+@beauty|beauty, beautician|beautiful|beautify|beautifully
+B1|adjectives|What a {beautiful} garden! I love those roses.|beauty|-ful forma adjetivos: la «y» de beauty pasa a «i», y -ful lleva una sola «l».
+B2|others|She plays the piano {beautifully}.|beauty|Acompaña a un verbo (plays): adverbio. Beautiful + ly, con dos «l».
+
+@believe|belief, disbelief, believer|believable, unbelievable|believe, disbelieve|unbelievably
+B2|nouns|It is my {belief} that he is telling the truth.|believe|El verbo believe termina en -ve; el sustantivo belief, «creencia», en -f.
+B2|negatives|It's {unbelievable} that he's still alive after falling from the fifth floor.|believe|Dos piezas: un- (no) y -able (que se puede). «Increíble».
+
+@bore|boredom, bore|bored, boring|bore|
+B2|nouns|The children were half asleep out of sheer {boredom}.|bore|-dom forma unos pocos sustantivos: boredom, freedom, wisdom.
+B1|adjectives|I'm {bored}. There's nothing to do in this village.|bore|-ed dice cómo se siente la persona: «estoy aburrido». I'm boring sería «soy aburrido».
+
+@care|care, carer, carelessness|careful, careless, caring|care|carefully, carelessly
+B1|others|Drive {carefully}! The roads are icy.|care|Acompaña a un verbo (drive): adverbio. Careful + ly, con dos «l».
+B2|adjectives|It was {careless} of you to leave the door unlocked all night.|care|-less significa «sin»: careless, «descuidado». Careful sería lo contrario.
+
+@child|child, childhood|childish, childlike, childless||childishly
+B2|nouns|I spent most of my {childhood} in a small village with my grandparents.|child|-hood indica una etapa o condición: childhood, «infancia».
+B2|adjectives|Stop crying and don't be so {childish}! You're forty years old.|child|Childish, «infantil, inmaduro», es negativo. Childlike, «como de niño», no lo es.
+
+@choose|choice|choosy|choose|
+B1|nouns|You have no {choice}: the last bus has gone, so you'll have to walk.|choose|Choose es verbo; choice, «elección», es sustantivo.
+
+@comfort|comfort, discomfort|comfortable, uncomfortable, comfy|comfort|comfortably, uncomfortably
+B1|adjectives|This sofa is so {comfortable/comfy} that I fell asleep.|comfort|-able forma adjetivos: comfortable, «cómodo». Comfy es la forma coloquial.
+B1|negatives|I can't wear these shoes for long. They're really {uncomfortable}.|comfort|Un- + comfortable: «incómodo». Lleva prefijo y sufijo.
+
+@communicate|communication|communicative, uncommunicative|communicate|
+B2|nouns|Good {communication} is essential in any team.|communicate|Muchos verbos en -ate forman el sustantivo en -ation: communicate → communication.
+
+@compete|competition, competitor, competitiveness|competitive, uncompetitive|compete|competitively
+B1|nouns|She won first prize in a photography {competition}.|compete|Compete → competition, «concurso, competición». Competitor es la persona.
+B2|adjectives|He's so {competitive} that he can't even lose at cards.|compete|-itive forma el adjetivo: competitive, «competitivo».
+
+@complain|complaint, complainer||complain|
+B2|nouns|I'd like to make a {complaint} about the service in this restaurant.|complain|Complain es verbo; el sustantivo, complaint, añade una «t»: make a complaint, «poner una queja».
+
+@confident|confidence, overconfidence|confident, overconfident||confidently
+B1|nouns|I have complete {confidence} in my doctor: she has never been wrong.|confident|Muchos adjetivos en -ent forman el sustantivo en -ence: confidence, «confianza».
+
+@connect|connection, disconnection|connected|connect, disconnect, reconnect|
+B1|nouns|I have a very slow internet {connection} at home.|connect|-ion forma sustantivos a partir de verbos: connection, «conexión».
+
+@convenient|convenience, inconvenience|convenient, inconvenient|inconvenience|conveniently
+C1|negatives|We apologise for any {inconvenience} caused by the delay.|convenient|In- + convenience: es la fórmula habitual para pedir disculpas por las molestias.
+
+@create|creation, creator, creativity|creative, uncreative|create, recreate|creatively
+B1|adjectives|Artists are usually very {creative} people.|create|-ive forma adjetivos: creative, «creativo».
+B2|nouns|The school encourages {creativity} through music, painting and drama.|create|Creative + -ity: creativity, «creatividad». Creation sería «creación».
+
+@curious|curiosity|curious||curiously
+B2|nouns|She opened the letter out of {curiosity}, although it wasn't for her.|curious|Curious → curiosity: se pierde la «u» de -ous. «Por curiosidad».
+
+@danger|danger|dangerous, endangered|endanger|dangerously
+B1|adjectives|It's {dangerous} to swim here. There are sharks.|danger|-ous forma adjetivos: dangerous, «peligroso».
+C1|adjectives|The panda is no longer an {endangered} species, thanks to years of hard work.|danger|En- + danger + -ed: endangered species, «especie en peligro de extinción».
+
+@deaf|deafness|deaf, deafening|deafen|
+C1|adjectives|The noise of the engines was {deafening}: we had to shout.|deaf|Deafen es «ensordecer», y deafening, «ensordecedor»: -ing describe lo que causa el efecto.
+
+@decide|decision, indecision, decisiveness|decisive, indecisive, undecided|decide|decisively
+B1|nouns|I need more time to make a {decision}.|decide|La «d» de -de pasa a «s»: decide → decision, como conclude → conclusion.
+C1|negatives|He's so {indecisive} that it takes him an hour to order a pizza.|decide|In- + decisive: indecisive, «indeciso» por carácter.
+
+@deep|depth|deep|deepen|deeply
+B2|nouns|The {depth} of the pool is two metres.|deep|Algunos adjetivos de medida forman el sustantivo en -th: deep → depth, long → length, wide → width.
+B2|others|I was {deeply} moved by her speech.|deep|Acompaña a un adjetivo (moved): adverbio. «Profundamente conmovido».
+
+@depend|dependence, independence, dependant|dependent, independent, dependable|depend|independently
+B2|negatives|At eighteen I left home because I wanted to be {independent}.|depend|In- + dependent, con «e» en las dos últimas sílabas: «independiente».
+
+@destroy|destruction, destroyer|destructive|destroy|
+B2|nouns|The {destruction} of the rainforest affects us all.|destroy|Destroy cambia mucho: destruction, «destrucción».
+
+@develop|development, developer|developed, developing, undeveloped, underdeveloped|develop, redevelop|
+B1|nouns|The company spends millions on the {development} of new medicines.|develop|-ment forma sustantivos: development, «desarrollo», sin «e» después de la «p».
+
+@die|death|dead, deadly, dying|die|
+B1|nouns|He inherited the house after the {death} of his aunt.|die|El verbo es die, el adjetivo dead y el sustantivo death, «muerte».
+C1|adjectives|Don't touch that mushroom! It contains a {deadly} poison.|die|Deadly acaba en -ly, pero es adjetivo: «mortal, letal».
+
+@disappoint|disappointment|disappointed, disappointing|disappoint|disappointingly
+B1|adjectives|The film was {disappointing}. I expected something better.|disappoint|-ing describe lo que causa la sensación: «decepcionante». Disappointed es quien la siente.
+B2|nouns|To my great {disappointment}, the concert was cancelled.|disappoint|To my disappointment, «para mi decepción»: hace falta un sustantivo, con -ment.
+
+@discover|discovery, discoverer|undiscovered|discover|
+B2|nouns|The {discovery} of penicillin changed medicine forever.|discover|Discover + y: «descubrimiento». Pocas palabras siguen este modelo.
+
+@economy|economy, economics, economist|economic, economical|economise|economically
+C1|adjectives|A small car is much more {economical} than a big one: it uses half the petrol.|economy|Economical, «que gasta poco». Economic es «de la economía»: economic crisis.
+C1|nouns|She's a famous {economist} who advises the government on taxes.|economy|-ist forma nombres de persona: economist, «economista».
+
+@educate|education, educator|educational, educative, educated, uneducated|educate|educationally
+B1|nouns|Every child has the right to a good {education}.|educate|Muchos verbos en -ate forman el sustantivo en -ation: education, «educación» en el sentido de formación.
+B2|adjectives|This museum is fun, but also {educational/educative}: my son learnt a lot about dinosaurs.|educate|Education + -al: educational, «educativo». Educative existe, pero es muy poco frecuente. Educated es «culto».
+
+@employ|employment, unemployment, employer, employee|employed, unemployed, employable|employ|
+B1|nouns|She's the ideal {employee}: she's always on time and never complains to her boss.|employ|-ee es quien recibe la acción (empleado) y -er, quien la hace (employer, el que da empleo).
+B1|negatives|He lost his job in May and he's still {unemployed}.|employ|Un- + employed: «en paro».
+B2|negatives|The factory closed, and {unemployment} in the area doubled.|employ|Un- + employment: «desempleo, paro».
+
+@enjoy|enjoyment|enjoyable|enjoy|enjoyably
+B2|adjectives|Thank you for a very {enjoyable} evening. We had a great time.|enjoy|-able forma adjetivos: enjoyable, «agradable, ameno».
+
+@environment|environment, environmentalist|environmental||environmentally
+B2|adjectives|Plastic is one of our biggest {environmental} problems.|environment|-al forma adjetivos: environmental, «medioambiental».
+C1|others|We only sell {environmentally} friendly products.|environment|Acompaña a un adjetivo (friendly): adverbio. «Respetuoso con el medioambiente».
+
+@excite|excitement|excited, exciting, unexciting|excite|excitedly
+B1|adjectives|The children are really {excited} about the trip. They can't sleep!|excite|-ed dice cómo se siente la persona: excited, «ilusionado».
+B2|nouns|There was great {excitement} in the town when the film crew arrived.|excite|-ment forma sustantivos: excitement, «emoción, entusiasmo», y conserva la «e».
+
+@expect|expectation, expectancy|expected, unexpected|expect|unexpectedly
+B2|negatives|His visit was completely {unexpected}. Nobody knew he was coming.|expect|Un- + expected: «inesperado».
+B2|nouns|The hotel was perfect. It exceeded all our {expectations}.|expect|-ation forma sustantivos. Expectation es contable y aquí, con all our, va en plural: «expectativas».
+
+@expense|expense|expensive, inexpensive||
+B1|adjectives|I'd love that watch, but it's too {expensive} for me.|expense|-ive forma adjetivos: expensive, «caro».
+
+@explain|explanation|explanatory, unexplained|explain|
+B1|nouns|She left without giving us an {explanation}.|explain|Explain pierde la «i» en explanation, «explicación».
+
+@fail|failure, failing|unfailing|fail|
+B2|nouns|The project was a complete {failure}, and the company lost a fortune.|fail|Failure, «fracaso»: unos pocos sustantivos acaban en -ure, como pressure o pleasure.
+
+@fame|fame|famous, infamous||famously
+B1|adjectives|My daughter dreams of being a {famous} singer.|fame|-ous forma adjetivos: famous, «famoso».
+
+@fortune|fortune, misfortune|fortunate, unfortunate||fortunately, unfortunately
+B1|negatives|I'd love to come. {Unfortunately}, I have to work that day.|fortune|Va al principio y afecta a toda la frase: adverbio. Un- por el sentido: «por desgracia».
+
+@free|freedom|free|free|freely
+B2|nouns|After ten years in prison, he finally got his {freedom} back.|free|-dom forma unos pocos sustantivos: freedom, «libertad».
+
+@friend|friend, friendship, friendliness|friendly, unfriendly, friendless|befriend|
+B1|nouns|Their {friendship} started at school and has lasted fifty years.|friend|-ship indica una relación o condición: friendship, «amistad».
+B1|adjectives|Our neighbours are very {friendly}. They always stop and chat.|friend|Friendly acaba en -ly, pero es adjetivo: «simpático, amable».
+
+@generous|generosity|generous, ungenerous||generously
+B2|nouns|Thanks to the {generosity} of our members, we can buy a new ambulance.|generous|Generous → generosity: se pierde la «u» de -ous.
+
+@govern|government, governor|governmental|govern|
+B1|nouns|The prime minister formed a new {government} after the election.|govern|Govern + ment: ojo con la «n», que casi no se oye.
+
+@grow|growth, grower|growing, grown|grow, outgrow|
+B2|nouns|The country has enjoyed ten years of economic {growth}.|grow|Growth, «crecimiento»: -th suele añadirse a adjetivos (long → length), pero aquí se añade a un verbo.
+
+@happy|happiness, unhappiness|happy, unhappy||happily, unhappily
+B1|nouns|Money can't buy {happiness}.|happy|-ness forma sustantivos a partir de adjetivos: la «y» pasa a «i».
+B1|others|They got married and lived {happily} ever after.|happy|Acompaña a un verbo (lived): adverbio. La «y» pasa a «i».
+
+@harm|harm|harmful, harmless, unharmed|harm|harmlessly
+B2|adjectives|Too much sun is {harmful} to your skin.|harm|-ful, «que tiene»: harmful, «perjudicial». Harmless sería «inofensivo».
+B2|adjectives|Don't be afraid of that spider. It's completely {harmless}.|harm|-less, «sin»: harmless, «inofensivo».
+
+@health|health|healthy, unhealthy||healthily
+B1|adjectives|He eats well and does a lot of sport, so he's very {healthy}.|health|-y forma adjetivos: healthy, «sano, saludable».
+B1|negatives|Eating chips every day is very {unhealthy}.|health|Un- + healthy: «poco saludable».
+
+@help|help, helper, helpfulness|helpful, unhelpful, helpless|help|helpfully
+B1|adjectives|Thanks for your advice. It was really {helpful}.|help|-ful, «que tiene», con una sola «l»: helpful, «útil».
+
+@high|height|high|heighten|highly
+B2|nouns|What's the {height} of that mountain?|high|High → height, «altura». Ojo: no acaba en -th, sino en -ht.
+B2|others|This is a {highly} successful company with offices all over the world.|high|Highly, «muy, sumamente», acompaña a adjetivos: highly successful, highly recommended.
+
+@honest|honesty, dishonesty|honest, dishonest||honestly, dishonestly
+B2|negatives|It was {dishonest} of him to keep the wallet he had found.|honest|El contrario de honest es dishonest, con dis-: «deshonesto».
+B2|nouns|Thank you for your {honesty}. I prefer to know the truth.|honest|Honest + y: honesty, «sinceridad, honradez».
+
+@imagine|imagination|imaginary, imaginative, unimaginative, unimaginable|imagine|imaginatively
+B1|nouns|Children have a wonderful {imagination}.|imagine|Imagine → imagination, «imaginación».
+C1|adjectives|As a child I had an {imaginary} friend called Bruno.|imagine|Imaginary, «imaginario, que no existe». Imaginative es «con mucha imaginación».
+
+@important|importance, unimportance|important, unimportant||importantly
+B1|nouns|My teacher always stresses the {importance} of reading.|important|Muchos adjetivos en -ant forman el sustantivo en -ance: importance, «importancia».
+
+@impress|impression|impressive, unimpressive, impressed, unimpressed|impress|impressively
+B2|nouns|Wear a suit if you want to make a good {impression}.|impress|-ion forma sustantivos: make a good impression, «causar buena impresión».
+B2|adjectives|She speaks six languages, which is very {impressive}.|impress|-ive: impressive, «impresionante». Impressed es quien siente la admiración.
+
+@improve|improvement|improved|improve|
+B1|nouns|There has been a great {improvement} in your spelling. Well done!|improve|-ment forma sustantivos: improvement, «mejora», y conserva la «e».
+
+@inform|information, informant|informative, uninformative, informed|inform, misinform|
+B1|nouns|For more {information}, visit our website.|inform|Information es incontable: nunca lleva an ni plural.
+C1|adjectives|It was a very {informative} talk. I learnt a lot.|inform|Informative, «instructivo, que da mucha información».
+
+@invent|invention, inventor, inventiveness|inventive|invent, reinvent|inventively
+B1|nouns|The telephone was a brilliant {invention}.|invent|-ion es la cosa: invention, «invento». Inventor es la persona.
+
+@invite|invitation|inviting, uninvited|invite|
+B1|nouns|Thank you very much for your kind {invitation}, but I'm afraid I can't come.|invite|Invite → invitation, «invitación». Invite como sustantivo existe, pero es coloquial.
+
+@know|knowledge|knowledgeable, known, unknown|know|knowingly, unknowingly
+B2|nouns|He has a good {knowledge} of Spanish history.|know|Knowledge, «conocimiento», es incontable, aunque se dice a good knowledge of.
+B2|negatives|The painting is by an {unknown} artist. Nobody has ever found out who it was.|know|Un- + known: «desconocido».
+
+@legal|legality|legal, illegal|legalise|legally, illegally
+B1|negatives|It's {illegal} to drive without a licence.|legal|Delante de «l» el prefijo in- se convierte en il-: illegal, illogical.
+
+@like|likeness, liking, dislike, likelihood|likeable, alike, likely, unlikely|like, dislike|
+B2|negatives|Take an umbrella if you want, but it's {unlikely} to rain.|like|Likely es «probable», y unlikely, «improbable»: be unlikely to + infinitivo.
+
+@lonely|loneliness|lonely||
+B2|nouns|Many old people suffer from {loneliness}.|lonely|-ness forma sustantivos a partir de adjetivos: la «y» pasa a «i».
+
+@long|length|long, lengthy|lengthen|
+B2|nouns|The {length} of the course is ten weeks.|long|Adjetivos de medida: long → length, wide → width, deep → depth.
+C1|others|These trousers are too short. Can you {lengthen} them?|long|-en forma verbos: length + en, «alargar». El contrario es shorten.
+
+@lose|loss, loser|lost|lose|
+B2|nouns|Doctors were worried about his sudden weight {loss}.|lose|Lose es verbo; loss, «pérdida», es sustantivo y lleva dos «s».
+
+@luck|luck|lucky, unlucky||luckily, unluckily
+B1|others|I dropped my phone, but {luckily} it didn't break.|luck|Afecta a toda la frase: adverbio. Lucky → luckily, «por suerte».
+B1|negatives|In Spain, Tuesday the 13th is considered {unlucky}.|luck|Un- + lucky: «que trae mala suerte».
+
+@manage|management, manager|manageable, unmanageable, managerial|manage, mismanage|
+B2|nouns|Good {management} is what every business needs in difficult times.|manage|-ment forma sustantivos: management, «gestión». Manager es la persona.
+
+@marry|marriage|married, unmarried|marry, remarry|
+B2|nouns|They celebrated fifty years of {marriage} with a big party.|marry|Marry → marriage, «matrimonio»: la «y» pasa a «i» y se añade -age.
+
+@mature|maturity, immaturity|mature, immature|mature|maturely
+C1|negatives|He's thirty, but he's so {immature} that he still throws his toys when he loses.|mature|Delante de «m» el prefijo in- se convierte en im-: immature, con dos «m».
+
+@move|movement, move|moving, unmoved, movable|move, remove|
+B2|nouns|I heard a noise and saw a sudden {movement} behind the curtain.|move|-ment forma sustantivos: movement, «movimiento», y conserva la «e».
+
+@music|music, musician|musical, unmusical||musically
+B1|nouns|My uncle is a professional {musician}. He plays the cello.|music|-ian forma nombres de persona: musician, politician, electrician.
+
+@nation|nation, nationality, nationalism|national, international|nationalise|nationally, internationally
+B1|nouns|You must write your name, date of birth and {nationality} on this form.|nation|Nation + al + ity: nationality, «nacionalidad».
+B2|adjectives|Football players from twenty countries took part in the {international} tournament.|nation|Inter- significa «entre»: international, «internacional».
+
+@nature|nature|natural, unnatural, supernatural||naturally, unnaturally
+B1|adjectives|Earthquakes and floods are {natural} disasters.|nature|-al forma adjetivos: natural, «natural».
+
+@necessary|necessity|necessary, unnecessary|necessitate|necessarily, unnecessarily
+B1|negatives|Don't buy {unnecessary} things. Save your money.|necessary|Un- + necessary, con dos «n»: «innecesario».
+C1|others|Expensive restaurants aren't {necessarily} better than cheap ones.|necessary|Not necessarily, «no necesariamente»: la «y» pasa a «i».
+
+@obey|obedience, disobedience|obedient, disobedient|obey, disobey|obediently
+C1|negatives|The soldier was punished because he had {disobeyed} an order.|obey|El contrario de obey es disobey. Después de had va el participio, con -ed.
+
+@occasion|occasion|occasional||occasionally
+B2|others|I don't smoke much, just {occasionally} at parties.|occasion|Dice con qué frecuencia: adverbio. Occasional + ly, con dos «l».
+
+@patient|patience, impatience|patient, impatient||patiently, impatiently
+B2|nouns|You need a lot of {patience} to work with small children.|patient|Muchos adjetivos en -ent forman el sustantivo en -ence: patience, «paciencia».
+B1|negatives|Don't be so {impatient}! The bus will be here in a minute.|patient|Delante de «p» el prefijo in- se convierte en im-: «impaciente».
+
+@perform|performance, performer||perform|
+B2|nouns|The actors gave a wonderful {performance} last night.|perform|-ance: performance, «actuación». Performer es la persona.
+
+@person|person, personality|personal, impersonal|personalise|personally
+B1|nouns|She has a very strong {personality}.|person|Person + al + ity: personality, «personalidad».
+B2|others|{Personally}, I think it's a terrible idea.|person|Afecta a toda la frase: adverbio. «Personalmente», con dos «l».
+
+@please|pleasure, displeasure|pleasant, unpleasant, pleased, pleasing|please, displease|pleasantly, unpleasantly
+B2|nouns|It gives me great {pleasure} to welcome our next speaker.|please|Pleasure, «placer»: como pressure o failure, acaba en -ure.
+B2|negatives|There's an {unpleasant} smell coming from the kitchen. Is the fish off?|please|Un- + pleasant: «desagradable».
+
+@poison|poison, poisoning|poisonous|poison|
+B2|adjectives|Never eat wild mushrooms you don't recognise: many are {poisonous}.|poison|-ous forma adjetivos: poisonous, «venenoso».
+
+@polite|politeness|polite, impolite||politely, impolitely
+B1|others|“Would you mind waiting outside, please?” he asked {politely}.|polite|Acompaña a un verbo (asked): adverbio. Se conserva la «e»: politely.
+
+@politics|politics, politician|political, apolitical||politically
+B1|nouns|I don't trust that {politician}. He never keeps his promises.|politics|-ian forma nombres de persona: politician, «político».
+B2|adjectives|There are two main {political} parties in this country.|politics|El adjetivo es political. Politics, con «s», es «la política».
+
+@pollute|pollution, pollutant|polluted, unpolluted|pollute|
+B1|nouns|Air {pollution} is a serious problem in big cities.|pollute|Pollute → pollution, «contaminación», sin artículo cuando se habla en general.
+
+@poor|poverty|poor|impoverish|poorly
+B2|nouns|Millions of people still live in {poverty}.|poor|Poor cambia mucho: poverty, «pobreza».
+
+@popular|popularity|popular, unpopular|popularise|popularly
+B2|nouns|The {popularity} of online games has grown enormously.|popular|-ity forma sustantivos a partir de adjetivos: popularity.
+B2|negatives|The new tax is so {unpopular} that thousands have protested in the streets.|popular|Un- + popular: «impopular».
+
+@possible|possibility, impossibility|possible, impossible||possibly, impossibly
+B1|negatives|It's {impossible} to park here on Saturdays. I always go by bus.|possible|Delante de «p» el prefijo in- se convierte en im-: impossible.
+B2|nouns|There's a {possibility} that the match will be cancelled.|possible|Possible → possibility, «posibilidad».
+
+@predict|prediction, predictability|predictable, unpredictable|predict|predictably, unpredictably
+C1|negatives|The weather here is {unpredictable}: you can have four seasons in one day.|predict|Tres piezas: un- + predict + -able: «imprevisible».
+B2|nouns|His {prediction} was correct: it snowed on Christmas Day.|predict|-ion forma sustantivos: prediction, «predicción».
+
+@prefer|preference|preferable, preferential|prefer|preferably
+C1|nouns|Do you have a {preference}, or shall I choose the wine?|prefer|Prefer → preference, «preferencia», sin doblar la «r» (pero preferred, con doble «r»).
+
+@prepare|preparation|prepared, unprepared, preparatory|prepare|
+B2|nouns|Good {preparation} is the secret of a successful interview.|prepare|Prepare → preparation, «preparación».
+
+@produce|product, production, producer, productivity|productive, unproductive|produce, reproduce|productively
+B2|adjectives|It was a very {productive} meeting. We solved all our problems in an hour.|produce|Productive, «productivo». Product es la cosa, y producer, la persona o empresa.
+
+@prove|proof|proven, unproven|prove, disprove|
+B2|nouns|The police know he did it, but they have no {proof}.|prove|El verbo prove termina en -ve; el sustantivo proof, «prueba», en -f.
+
+@rational|rationality|rational, irrational|rationalise|rationally, irrationally
+C1|negatives|She has an {irrational} fear of butterflies.|rational|Delante de «r» el prefijo in- se convierte en ir-: irrational, irresponsible.
+
+@react|reaction|reactive|react, overreact|
+B2|nouns|What was her {reaction} when you told her the news?|react|-ion forma sustantivos: reaction, «reacción».
+C1|others|Calm down! It's only a scratch. Don't {overreact}.|react|Over- significa «demasiado»: overreact, «reaccionar de forma exagerada».
+
+@real|reality|real, unreal, realistic, unrealistic|realise|really, realistically
+B2|nouns|He looks confident, but in {reality} he's very shy.|real|-ity forma sustantivos: in reality, «en realidad».
+C1|negatives|It's {unrealistic} to expect to learn a language in a month.|real|Un- + realistic: «poco realista». Unreal sería «irreal».
+
+@refuse|refusal||refuse|
+C1|nouns|We asked for our money back, but all we got was a firm {refusal}.|refuse|Algunos verbos forman el sustantivo en -al: refusal, «negativa».
+
+@relate|relation, relationship, relative|related, unrelated, relative|relate|relatively
+B1|nouns|She has a very good {relationship} with her stepmother.|relate|-ship: relationship, «relación» entre personas.
+C1|others|The exam was {relatively} easy compared with last year's.|relate|Acompaña a un adjetivo (easy): adverbio. «Relativamente».
+
+@rely|reliability, reliance|reliable, unreliable, reliant|rely|reliably
+B2|adjectives|My car is twenty years old, but it's very {reliable}. It has never broken down.|rely|Rely → reliable, «fiable»: la «y» pasa a «i».
+
+@responsible|responsibility, irresponsibility|responsible, irresponsible||responsibly, irresponsibly
+B2|nouns|Looking after a dog is a big {responsibility}.|responsible|Responsible → responsibility: -ible pasa a -ibility.
+B2|negatives|It was {irresponsible} of them to leave a baby alone in the car.|responsible|Delante de «r» el prefijo in- se convierte en ir-: «irresponsable».
+
+@rude|rudeness|rude||rudely
+B2|nouns|I won't accept such {rudeness} from a customer.|rude|-ness forma sustantivos a partir de adjetivos: rudeness, «mala educación».
+
+@safe|safety|safe, unsafe||safely
+B1|nouns|For your own {safety}, please wear a helmet.|safe|Safe → safety, «seguridad» frente a accidentes. Security es frente a ataques o robos.
+B1|others|Despite the storm, the pilot landed the plane {safely}.|safe|Acompaña a un verbo (landed): adverbio. «Sin problemas, sin peligro».
+
+@satisfy|satisfaction, dissatisfaction|satisfied, dissatisfied, unsatisfied, satisfying, satisfactory, unsatisfactory|satisfy|satisfactorily
+C1|negatives|If you are {dissatisfied/unsatisfied} with our service, please fill in this complaint form.|satisfy|Dis- + satisfied, con doble «s» al unirse: «descontento». También se acepta unsatisfied, aunque es menos habitual aquí.
+
+@science|science, scientist|scientific, unscientific||scientifically
+B1|nouns|Marie Curie was a famous {scientist}.|science|-ist forma nombres de persona: scientist, «científico».
+B2|adjectives|There is no {scientific} evidence that this diet works.|science|El adjetivo es scientific. Scientist es la persona.
+
+@short|shortage, shortness|short|shorten|shortly
+C1|nouns|There's a serious {shortage} of nurses in this hospital.|short|Shortage, «escasez, falta». Shortness es «lo corto» o «lo bajo».
+C1|others|The plane will be landing {shortly}. Please fasten your seat belts.|short|Shortly significa «dentro de poco», no «cortamente».
+
+@sick|sickness|sick, sickly, sickening|sicken|
+B2|nouns|I can't read in the car because I suffer from travel {sickness}.|sick|-ness forma sustantivos: travel sickness, «mareo en los viajes».
+
+@sleep|sleep, sleeper, sleepiness|asleep, sleepy, sleepless|sleep, oversleep|sleepily
+B1|adjectives|Shh! The baby has finally fallen {asleep}.|sleep|Fall asleep, «quedarse dormido». Sleepy es «con sueño».
+B2|others|Sorry I'm late. I {overslept} because my alarm didn't go off.|sleep|Over- + slept: oversleep, «quedarse dormido más de la cuenta». Es irregular en pasado.
+
+@solve|solution, solver|solvable, unsolved|solve|
+B1|nouns|We must find a {solution} to this problem.|solve|Solve → solution, «solución»: a solution to a problem, con to.
+
+@strong|strength|strong|strengthen|strongly
+B2|nouns|I didn't have the {strength} to lift the box.|strong|Strong → strength, «fuerza», como long → length.
+C1|others|These exercises will {strengthen} your back.|strong|-en forma verbos, aquí a partir del sustantivo: strength → strengthen, «fortalecer».
+B2|others|I {strongly} recommend this book. It changed my life.|strong|Acompaña a un verbo (recommend): adverbio. «Recomiendo encarecidamente».
+
+@succeed|success, succession|successful, unsuccessful, successive|succeed|successfully, unsuccessfully
+B1|nouns|The party was a great {success}. Everyone had fun.|succeed|El verbo es succeed; el sustantivo, success, «éxito», con doble «c» y doble «s» final.
+B1|adjectives|She's a very {successful} businesswoman. She owns ten shops.|succeed|Success + ful: successful, «de éxito», con una sola «l» al final.
+
+@suggest|suggestion||suggest|
+B1|nouns|Can I make a {suggestion}? Let's go by train.|suggest|-ion forma sustantivos: make a suggestion, «hacer una sugerencia».
+
+@suit|suitability|suitable, unsuitable|suit|suitably
+B2|negatives|It was an {unsuitable} film for small children. It was far too violent.|suit|Un- + suitable: «no apto, inadecuado».
+
+@surprise|surprise|surprised, surprising, unsurprising|surprise|surprisingly, unsurprisingly
+B2|others|I was expecting a difficult exam, but it was {surprisingly} easy.|surprise|Acompaña a un adjetivo (easy): adverbio. «Sorprendentemente fácil».
+
+@terror|terror, terrorism, terrorist|terrified, terrifying|terrify|terrifyingly
+B2|adjectives|I'm {terrified} of snakes. I can't even look at a photo of one.|terror|-ed dice cómo se siente la persona: be terrified of, «tener pánico a».
+
+@think|thought, thinker, thoughtfulness|thoughtful, thoughtless, unthinkable|think, rethink|thoughtfully, thoughtlessly
+C1|adjectives|How {thoughtful} of you to remember my birthday! Thank you.|think|Thoughtful, «atento, considerado». Thoughtless sería lo contrario.
+
+@thirst|thirst|thirsty||thirstily
+B1|adjectives|I'm really {thirsty}. Can I have some water?|thirst|-y forma adjetivos: be thirsty, «tener sed», con be.
+
+@true|truth, untruth|true, untrue, truthful||truly, truthfully
+B1|nouns|Are you telling me the {truth}?|true|True → truth, sin «e»: tell the truth, «decir la verdad».
+
+@understand|understanding, misunderstanding|understandable, understanding, misunderstood|understand, misunderstand|understandably
+B2|negatives|There's been a {misunderstanding}: I said Tuesday, not Thursday.|understand|Mis- significa «mal»: misunderstanding, «malentendido».
+C1|adjectives|After such a long flight, it's {understandable} that you're tired.|understand|-able: «comprensible». Understanding, de una persona, es «comprensivo».
+
+@use|use, user, usefulness, misuse, usage|useful, useless, used, unused, usable, unusable, reusable|use, misuse, reuse|usefully
+B1|adjectives|This umbrella is {useless/unusable}. It has two big holes in it.|use|-less, «sin»: useless, «inútil, que no sirve». Useful sería «útil». También se acepta unusable, «inutilizable».
+B1|adjectives|My phone has a torch, which is really {useful} when I'm camping.|use|-ful, «que tiene», con una sola «l»: useful, «útil».
+
+@vary|variety, variation, variable|various, varied, variable|vary|variously
+B2|nouns|The market sells a wide {variety} of cheeses.|vary|Vary → variety: a wide variety of, «una gran variedad de».
+
+@violent|violence, non-violence|violent, non-violent||violently
+B2|nouns|There's too much {violence} on television.|violent|Muchos adjetivos en -ent forman el sustantivo en -ence: violence, incontable.
+
+@warm|warmth, warming|warm|warm|warmly
+C1|nouns|We were touched by the {warmth} of their welcome.|warm|Warm + th: warmth, «calidez, calor».
+
+@weak|weakness|weak|weaken|weakly
+B2|nouns|Chocolate is my one {weakness}. I can never say no.|weak|-ness forma sustantivos a partir de adjetivos: weakness, «debilidad».
+
+@wide|width|wide|widen|widely
+C1|others|They're going to {widen} the road to make room for a bike lane.|wide|-en forma verbos: widen, «ensanchar».
+C1|others|English is {widely} spoken in Sweden.|wide|Acompaña a un participio (spoken): adverbio. «Muy hablado, en muchos sitios».
+
+@wise|wisdom|wise, unwise||wisely
+C1|nouns|My grandfather was a man of great {wisdom}. Everyone asked him for advice.|wise|Wise → wisdom, sin «e»: «sabiduría».
+
+@worth|worth|worthless, worthwhile, worthy, unworthy||
+C1|adjectives|He thought the painting was a Picasso, but it turned out to be a {worthless} copy.|worth|-less, «sin»: worthless, «sin ningún valor».

@@ -1,0 +1,4074 @@
+{
+ "families": {
+  "able": {
+   "noun": [
+    "ability",
+    "inability",
+    "disability"
+   ],
+   "adjective": [
+    "able",
+    "unable",
+    "disabled"
+   ],
+   "verb": [
+    "enable",
+    "disable"
+   ],
+   "adverb": [
+    "ably"
+   ]
+  },
+  "accurate": {
+   "noun": [
+    "accuracy",
+    "inaccuracy"
+   ],
+   "adjective": [
+    "accurate",
+    "inaccurate"
+   ],
+   "verb": [],
+   "adverb": [
+    "accurately",
+    "inaccurately"
+   ]
+  },
+  "act": {
+   "noun": [
+    "act",
+    "action",
+    "activity",
+    "actor",
+    "inaction"
+   ],
+   "adjective": [
+    "active",
+    "inactive"
+   ],
+   "verb": [
+    "act",
+    "activate"
+   ],
+   "adverb": [
+    "actively"
+   ]
+  },
+  "advantage": {
+   "noun": [
+    "advantage",
+    "disadvantage"
+   ],
+   "adjective": [
+    "advantageous",
+    "disadvantaged"
+   ],
+   "verb": [],
+   "adverb": []
+  },
+  "advise": {
+   "noun": [
+    "advice",
+    "adviser",
+    "advisor"
+   ],
+   "adjective": [
+    "advisable",
+    "inadvisable"
+   ],
+   "verb": [
+    "advise"
+   ],
+   "adverb": []
+  },
+  "agree": {
+   "noun": [
+    "agreement",
+    "disagreement"
+   ],
+   "adjective": [
+    "agreeable",
+    "disagreeable"
+   ],
+   "verb": [
+    "agree",
+    "disagree"
+   ],
+   "adverb": []
+  },
+  "amaze": {
+   "noun": [
+    "amazement"
+   ],
+   "adjective": [
+    "amazed",
+    "amazing"
+   ],
+   "verb": [
+    "amaze"
+   ],
+   "adverb": [
+    "amazingly"
+   ]
+  },
+  "anger": {
+   "noun": [
+    "anger"
+   ],
+   "adjective": [
+    "angry"
+   ],
+   "verb": [
+    "anger"
+   ],
+   "adverb": [
+    "angrily"
+   ]
+  },
+  "annoy": {
+   "noun": [
+    "annoyance"
+   ],
+   "adjective": [
+    "annoyed",
+    "annoying"
+   ],
+   "verb": [
+    "annoy"
+   ],
+   "adverb": [
+    "annoyingly"
+   ]
+  },
+  "appear": {
+   "noun": [
+    "appearance",
+    "disappearance"
+   ],
+   "adjective": [
+    "apparent"
+   ],
+   "verb": [
+    "appear",
+    "disappear",
+    "reappear"
+   ],
+   "adverb": [
+    "apparently"
+   ]
+  },
+  "apply": {
+   "noun": [
+    "application",
+    "applicant"
+   ],
+   "adjective": [
+    "applicable"
+   ],
+   "verb": [
+    "apply"
+   ],
+   "adverb": []
+  },
+  "approve": {
+   "noun": [
+    "approval",
+    "disapproval"
+   ],
+   "adjective": [
+    "approving",
+    "disapproving"
+   ],
+   "verb": [
+    "approve",
+    "disapprove"
+   ],
+   "adverb": []
+  },
+  "argue": {
+   "noun": [
+    "argument"
+   ],
+   "adjective": [
+    "argumentative"
+   ],
+   "verb": [
+    "argue"
+   ],
+   "adverb": [
+    "arguably"
+   ]
+  },
+  "arrive": {
+   "noun": [
+    "arrival"
+   ],
+   "adjective": [],
+   "verb": [
+    "arrive"
+   ],
+   "adverb": []
+  },
+  "attract": {
+   "noun": [
+    "attraction"
+   ],
+   "adjective": [
+    "attractive",
+    "unattractive"
+   ],
+   "verb": [
+    "attract"
+   ],
+   "adverb": [
+    "attractively"
+   ]
+  },
+  "aware": {
+   "noun": [
+    "awareness"
+   ],
+   "adjective": [
+    "aware",
+    "unaware"
+   ],
+   "verb": [],
+   "adverb": []
+  },
+  "beauty": {
+   "noun": [
+    "beauty",
+    "beautician"
+   ],
+   "adjective": [
+    "beautiful"
+   ],
+   "verb": [
+    "beautify"
+   ],
+   "adverb": [
+    "beautifully"
+   ]
+  },
+  "believe": {
+   "noun": [
+    "belief",
+    "disbelief",
+    "believer"
+   ],
+   "adjective": [
+    "believable",
+    "unbelievable"
+   ],
+   "verb": [
+    "believe",
+    "disbelieve"
+   ],
+   "adverb": [
+    "unbelievably"
+   ]
+  },
+  "bore": {
+   "noun": [
+    "boredom",
+    "bore"
+   ],
+   "adjective": [
+    "bored",
+    "boring"
+   ],
+   "verb": [
+    "bore"
+   ],
+   "adverb": []
+  },
+  "care": {
+   "noun": [
+    "care",
+    "carer",
+    "carelessness"
+   ],
+   "adjective": [
+    "careful",
+    "careless",
+    "caring"
+   ],
+   "verb": [
+    "care"
+   ],
+   "adverb": [
+    "carefully",
+    "carelessly"
+   ]
+  },
+  "child": {
+   "noun": [
+    "child",
+    "childhood"
+   ],
+   "adjective": [
+    "childish",
+    "childlike",
+    "childless"
+   ],
+   "verb": [],
+   "adverb": [
+    "childishly"
+   ]
+  },
+  "choose": {
+   "noun": [
+    "choice"
+   ],
+   "adjective": [
+    "choosy"
+   ],
+   "verb": [
+    "choose"
+   ],
+   "adverb": []
+  },
+  "comfort": {
+   "noun": [
+    "comfort",
+    "discomfort"
+   ],
+   "adjective": [
+    "comfortable",
+    "uncomfortable",
+    "comfy"
+   ],
+   "verb": [
+    "comfort"
+   ],
+   "adverb": [
+    "comfortably",
+    "uncomfortably"
+   ]
+  },
+  "communicate": {
+   "noun": [
+    "communication"
+   ],
+   "adjective": [
+    "communicative",
+    "uncommunicative"
+   ],
+   "verb": [
+    "communicate"
+   ],
+   "adverb": []
+  },
+  "compete": {
+   "noun": [
+    "competition",
+    "competitor",
+    "competitiveness"
+   ],
+   "adjective": [
+    "competitive",
+    "uncompetitive"
+   ],
+   "verb": [
+    "compete"
+   ],
+   "adverb": [
+    "competitively"
+   ]
+  },
+  "complain": {
+   "noun": [
+    "complaint",
+    "complainer"
+   ],
+   "adjective": [],
+   "verb": [
+    "complain"
+   ],
+   "adverb": []
+  },
+  "confident": {
+   "noun": [
+    "confidence",
+    "overconfidence"
+   ],
+   "adjective": [
+    "confident",
+    "overconfident"
+   ],
+   "verb": [],
+   "adverb": [
+    "confidently"
+   ]
+  },
+  "connect": {
+   "noun": [
+    "connection",
+    "disconnection"
+   ],
+   "adjective": [
+    "connected"
+   ],
+   "verb": [
+    "connect",
+    "disconnect",
+    "reconnect"
+   ],
+   "adverb": []
+  },
+  "convenient": {
+   "noun": [
+    "convenience",
+    "inconvenience"
+   ],
+   "adjective": [
+    "convenient",
+    "inconvenient"
+   ],
+   "verb": [
+    "inconvenience"
+   ],
+   "adverb": [
+    "conveniently"
+   ]
+  },
+  "create": {
+   "noun": [
+    "creation",
+    "creator",
+    "creativity"
+   ],
+   "adjective": [
+    "creative",
+    "uncreative"
+   ],
+   "verb": [
+    "create",
+    "recreate"
+   ],
+   "adverb": [
+    "creatively"
+   ]
+  },
+  "curious": {
+   "noun": [
+    "curiosity"
+   ],
+   "adjective": [
+    "curious"
+   ],
+   "verb": [],
+   "adverb": [
+    "curiously"
+   ]
+  },
+  "danger": {
+   "noun": [
+    "danger"
+   ],
+   "adjective": [
+    "dangerous",
+    "endangered"
+   ],
+   "verb": [
+    "endanger"
+   ],
+   "adverb": [
+    "dangerously"
+   ]
+  },
+  "deaf": {
+   "noun": [
+    "deafness"
+   ],
+   "adjective": [
+    "deaf",
+    "deafening"
+   ],
+   "verb": [
+    "deafen"
+   ],
+   "adverb": []
+  },
+  "decide": {
+   "noun": [
+    "decision",
+    "indecision",
+    "decisiveness"
+   ],
+   "adjective": [
+    "decisive",
+    "indecisive",
+    "undecided"
+   ],
+   "verb": [
+    "decide"
+   ],
+   "adverb": [
+    "decisively"
+   ]
+  },
+  "deep": {
+   "noun": [
+    "depth"
+   ],
+   "adjective": [
+    "deep"
+   ],
+   "verb": [
+    "deepen"
+   ],
+   "adverb": [
+    "deeply"
+   ]
+  },
+  "depend": {
+   "noun": [
+    "dependence",
+    "independence",
+    "dependant"
+   ],
+   "adjective": [
+    "dependent",
+    "independent",
+    "dependable"
+   ],
+   "verb": [
+    "depend"
+   ],
+   "adverb": [
+    "independently"
+   ]
+  },
+  "destroy": {
+   "noun": [
+    "destruction",
+    "destroyer"
+   ],
+   "adjective": [
+    "destructive"
+   ],
+   "verb": [
+    "destroy"
+   ],
+   "adverb": []
+  },
+  "develop": {
+   "noun": [
+    "development",
+    "developer"
+   ],
+   "adjective": [
+    "developed",
+    "developing",
+    "undeveloped",
+    "underdeveloped"
+   ],
+   "verb": [
+    "develop",
+    "redevelop"
+   ],
+   "adverb": []
+  },
+  "die": {
+   "noun": [
+    "death"
+   ],
+   "adjective": [
+    "dead",
+    "deadly",
+    "dying"
+   ],
+   "verb": [
+    "die"
+   ],
+   "adverb": []
+  },
+  "disappoint": {
+   "noun": [
+    "disappointment"
+   ],
+   "adjective": [
+    "disappointed",
+    "disappointing"
+   ],
+   "verb": [
+    "disappoint"
+   ],
+   "adverb": [
+    "disappointingly"
+   ]
+  },
+  "discover": {
+   "noun": [
+    "discovery",
+    "discoverer"
+   ],
+   "adjective": [
+    "undiscovered"
+   ],
+   "verb": [
+    "discover"
+   ],
+   "adverb": []
+  },
+  "economy": {
+   "noun": [
+    "economy",
+    "economics",
+    "economist"
+   ],
+   "adjective": [
+    "economic",
+    "economical"
+   ],
+   "verb": [
+    "economise"
+   ],
+   "adverb": [
+    "economically"
+   ]
+  },
+  "educate": {
+   "noun": [
+    "education",
+    "educator"
+   ],
+   "adjective": [
+    "educational",
+    "educative",
+    "educated",
+    "uneducated"
+   ],
+   "verb": [
+    "educate"
+   ],
+   "adverb": [
+    "educationally"
+   ]
+  },
+  "employ": {
+   "noun": [
+    "employment",
+    "unemployment",
+    "employer",
+    "employee"
+   ],
+   "adjective": [
+    "employed",
+    "unemployed",
+    "employable"
+   ],
+   "verb": [
+    "employ"
+   ],
+   "adverb": []
+  },
+  "enjoy": {
+   "noun": [
+    "enjoyment"
+   ],
+   "adjective": [
+    "enjoyable"
+   ],
+   "verb": [
+    "enjoy"
+   ],
+   "adverb": [
+    "enjoyably"
+   ]
+  },
+  "environment": {
+   "noun": [
+    "environment",
+    "environmentalist"
+   ],
+   "adjective": [
+    "environmental"
+   ],
+   "verb": [],
+   "adverb": [
+    "environmentally"
+   ]
+  },
+  "excite": {
+   "noun": [
+    "excitement"
+   ],
+   "adjective": [
+    "excited",
+    "exciting",
+    "unexciting"
+   ],
+   "verb": [
+    "excite"
+   ],
+   "adverb": [
+    "excitedly"
+   ]
+  },
+  "expect": {
+   "noun": [
+    "expectation",
+    "expectancy"
+   ],
+   "adjective": [
+    "expected",
+    "unexpected"
+   ],
+   "verb": [
+    "expect"
+   ],
+   "adverb": [
+    "unexpectedly"
+   ]
+  },
+  "expense": {
+   "noun": [
+    "expense"
+   ],
+   "adjective": [
+    "expensive",
+    "inexpensive"
+   ],
+   "verb": [],
+   "adverb": []
+  },
+  "explain": {
+   "noun": [
+    "explanation"
+   ],
+   "adjective": [
+    "explanatory",
+    "unexplained"
+   ],
+   "verb": [
+    "explain"
+   ],
+   "adverb": []
+  },
+  "fail": {
+   "noun": [
+    "failure",
+    "failing"
+   ],
+   "adjective": [
+    "unfailing"
+   ],
+   "verb": [
+    "fail"
+   ],
+   "adverb": []
+  },
+  "fame": {
+   "noun": [
+    "fame"
+   ],
+   "adjective": [
+    "famous",
+    "infamous"
+   ],
+   "verb": [],
+   "adverb": [
+    "famously"
+   ]
+  },
+  "fortune": {
+   "noun": [
+    "fortune",
+    "misfortune"
+   ],
+   "adjective": [
+    "fortunate",
+    "unfortunate"
+   ],
+   "verb": [],
+   "adverb": [
+    "fortunately",
+    "unfortunately"
+   ]
+  },
+  "free": {
+   "noun": [
+    "freedom"
+   ],
+   "adjective": [
+    "free"
+   ],
+   "verb": [
+    "free"
+   ],
+   "adverb": [
+    "freely"
+   ]
+  },
+  "friend": {
+   "noun": [
+    "friend",
+    "friendship",
+    "friendliness"
+   ],
+   "adjective": [
+    "friendly",
+    "unfriendly",
+    "friendless"
+   ],
+   "verb": [
+    "befriend"
+   ],
+   "adverb": []
+  },
+  "generous": {
+   "noun": [
+    "generosity"
+   ],
+   "adjective": [
+    "generous",
+    "ungenerous"
+   ],
+   "verb": [],
+   "adverb": [
+    "generously"
+   ]
+  },
+  "govern": {
+   "noun": [
+    "government",
+    "governor"
+   ],
+   "adjective": [
+    "governmental"
+   ],
+   "verb": [
+    "govern"
+   ],
+   "adverb": []
+  },
+  "grow": {
+   "noun": [
+    "growth",
+    "grower"
+   ],
+   "adjective": [
+    "growing",
+    "grown"
+   ],
+   "verb": [
+    "grow",
+    "outgrow"
+   ],
+   "adverb": []
+  },
+  "happy": {
+   "noun": [
+    "happiness",
+    "unhappiness"
+   ],
+   "adjective": [
+    "happy",
+    "unhappy"
+   ],
+   "verb": [],
+   "adverb": [
+    "happily",
+    "unhappily"
+   ]
+  },
+  "harm": {
+   "noun": [
+    "harm"
+   ],
+   "adjective": [
+    "harmful",
+    "harmless",
+    "unharmed"
+   ],
+   "verb": [
+    "harm"
+   ],
+   "adverb": [
+    "harmlessly"
+   ]
+  },
+  "health": {
+   "noun": [
+    "health"
+   ],
+   "adjective": [
+    "healthy",
+    "unhealthy"
+   ],
+   "verb": [],
+   "adverb": [
+    "healthily"
+   ]
+  },
+  "help": {
+   "noun": [
+    "help",
+    "helper",
+    "helpfulness"
+   ],
+   "adjective": [
+    "helpful",
+    "unhelpful",
+    "helpless"
+   ],
+   "verb": [
+    "help"
+   ],
+   "adverb": [
+    "helpfully"
+   ]
+  },
+  "high": {
+   "noun": [
+    "height"
+   ],
+   "adjective": [
+    "high"
+   ],
+   "verb": [
+    "heighten"
+   ],
+   "adverb": [
+    "highly"
+   ]
+  },
+  "honest": {
+   "noun": [
+    "honesty",
+    "dishonesty"
+   ],
+   "adjective": [
+    "honest",
+    "dishonest"
+   ],
+   "verb": [],
+   "adverb": [
+    "honestly",
+    "dishonestly"
+   ]
+  },
+  "imagine": {
+   "noun": [
+    "imagination"
+   ],
+   "adjective": [
+    "imaginary",
+    "imaginative",
+    "unimaginative",
+    "unimaginable"
+   ],
+   "verb": [
+    "imagine"
+   ],
+   "adverb": [
+    "imaginatively"
+   ]
+  },
+  "important": {
+   "noun": [
+    "importance",
+    "unimportance"
+   ],
+   "adjective": [
+    "important",
+    "unimportant"
+   ],
+   "verb": [],
+   "adverb": [
+    "importantly"
+   ]
+  },
+  "impress": {
+   "noun": [
+    "impression"
+   ],
+   "adjective": [
+    "impressive",
+    "unimpressive",
+    "impressed",
+    "unimpressed"
+   ],
+   "verb": [
+    "impress"
+   ],
+   "adverb": [
+    "impressively"
+   ]
+  },
+  "improve": {
+   "noun": [
+    "improvement"
+   ],
+   "adjective": [
+    "improved"
+   ],
+   "verb": [
+    "improve"
+   ],
+   "adverb": []
+  },
+  "inform": {
+   "noun": [
+    "information",
+    "informant"
+   ],
+   "adjective": [
+    "informative",
+    "uninformative",
+    "informed"
+   ],
+   "verb": [
+    "inform",
+    "misinform"
+   ],
+   "adverb": []
+  },
+  "invent": {
+   "noun": [
+    "invention",
+    "inventor",
+    "inventiveness"
+   ],
+   "adjective": [
+    "inventive"
+   ],
+   "verb": [
+    "invent",
+    "reinvent"
+   ],
+   "adverb": [
+    "inventively"
+   ]
+  },
+  "invite": {
+   "noun": [
+    "invitation"
+   ],
+   "adjective": [
+    "inviting",
+    "uninvited"
+   ],
+   "verb": [
+    "invite"
+   ],
+   "adverb": []
+  },
+  "know": {
+   "noun": [
+    "knowledge"
+   ],
+   "adjective": [
+    "knowledgeable",
+    "known",
+    "unknown"
+   ],
+   "verb": [
+    "know"
+   ],
+   "adverb": [
+    "knowingly",
+    "unknowingly"
+   ]
+  },
+  "legal": {
+   "noun": [
+    "legality"
+   ],
+   "adjective": [
+    "legal",
+    "illegal"
+   ],
+   "verb": [
+    "legalise"
+   ],
+   "adverb": [
+    "legally",
+    "illegally"
+   ]
+  },
+  "like": {
+   "noun": [
+    "likeness",
+    "liking",
+    "dislike",
+    "likelihood"
+   ],
+   "adjective": [
+    "likeable",
+    "alike",
+    "likely",
+    "unlikely"
+   ],
+   "verb": [
+    "like",
+    "dislike"
+   ],
+   "adverb": []
+  },
+  "lonely": {
+   "noun": [
+    "loneliness"
+   ],
+   "adjective": [
+    "lonely"
+   ],
+   "verb": [],
+   "adverb": []
+  },
+  "long": {
+   "noun": [
+    "length"
+   ],
+   "adjective": [
+    "long",
+    "lengthy"
+   ],
+   "verb": [
+    "lengthen"
+   ],
+   "adverb": []
+  },
+  "lose": {
+   "noun": [
+    "loss",
+    "loser"
+   ],
+   "adjective": [
+    "lost"
+   ],
+   "verb": [
+    "lose"
+   ],
+   "adverb": []
+  },
+  "luck": {
+   "noun": [
+    "luck"
+   ],
+   "adjective": [
+    "lucky",
+    "unlucky"
+   ],
+   "verb": [],
+   "adverb": [
+    "luckily",
+    "unluckily"
+   ]
+  },
+  "manage": {
+   "noun": [
+    "management",
+    "manager"
+   ],
+   "adjective": [
+    "manageable",
+    "unmanageable",
+    "managerial"
+   ],
+   "verb": [
+    "manage",
+    "mismanage"
+   ],
+   "adverb": []
+  },
+  "marry": {
+   "noun": [
+    "marriage"
+   ],
+   "adjective": [
+    "married",
+    "unmarried"
+   ],
+   "verb": [
+    "marry",
+    "remarry"
+   ],
+   "adverb": []
+  },
+  "mature": {
+   "noun": [
+    "maturity",
+    "immaturity"
+   ],
+   "adjective": [
+    "mature",
+    "immature"
+   ],
+   "verb": [
+    "mature"
+   ],
+   "adverb": [
+    "maturely"
+   ]
+  },
+  "move": {
+   "noun": [
+    "movement",
+    "move"
+   ],
+   "adjective": [
+    "moving",
+    "unmoved",
+    "movable"
+   ],
+   "verb": [
+    "move",
+    "remove"
+   ],
+   "adverb": []
+  },
+  "music": {
+   "noun": [
+    "music",
+    "musician"
+   ],
+   "adjective": [
+    "musical",
+    "unmusical"
+   ],
+   "verb": [],
+   "adverb": [
+    "musically"
+   ]
+  },
+  "nation": {
+   "noun": [
+    "nation",
+    "nationality",
+    "nationalism"
+   ],
+   "adjective": [
+    "national",
+    "international"
+   ],
+   "verb": [
+    "nationalise"
+   ],
+   "adverb": [
+    "nationally",
+    "internationally"
+   ]
+  },
+  "nature": {
+   "noun": [
+    "nature"
+   ],
+   "adjective": [
+    "natural",
+    "unnatural",
+    "supernatural"
+   ],
+   "verb": [],
+   "adverb": [
+    "naturally",
+    "unnaturally"
+   ]
+  },
+  "necessary": {
+   "noun": [
+    "necessity"
+   ],
+   "adjective": [
+    "necessary",
+    "unnecessary"
+   ],
+   "verb": [
+    "necessitate"
+   ],
+   "adverb": [
+    "necessarily",
+    "unnecessarily"
+   ]
+  },
+  "obey": {
+   "noun": [
+    "obedience",
+    "disobedience"
+   ],
+   "adjective": [
+    "obedient",
+    "disobedient"
+   ],
+   "verb": [
+    "obey",
+    "disobey"
+   ],
+   "adverb": [
+    "obediently"
+   ]
+  },
+  "occasion": {
+   "noun": [
+    "occasion"
+   ],
+   "adjective": [
+    "occasional"
+   ],
+   "verb": [],
+   "adverb": [
+    "occasionally"
+   ]
+  },
+  "patient": {
+   "noun": [
+    "patience",
+    "impatience"
+   ],
+   "adjective": [
+    "patient",
+    "impatient"
+   ],
+   "verb": [],
+   "adverb": [
+    "patiently",
+    "impatiently"
+   ]
+  },
+  "perform": {
+   "noun": [
+    "performance",
+    "performer"
+   ],
+   "adjective": [],
+   "verb": [
+    "perform"
+   ],
+   "adverb": []
+  },
+  "person": {
+   "noun": [
+    "person",
+    "personality"
+   ],
+   "adjective": [
+    "personal",
+    "impersonal"
+   ],
+   "verb": [
+    "personalise"
+   ],
+   "adverb": [
+    "personally"
+   ]
+  },
+  "please": {
+   "noun": [
+    "pleasure",
+    "displeasure"
+   ],
+   "adjective": [
+    "pleasant",
+    "unpleasant",
+    "pleased",
+    "pleasing"
+   ],
+   "verb": [
+    "please",
+    "displease"
+   ],
+   "adverb": [
+    "pleasantly",
+    "unpleasantly"
+   ]
+  },
+  "poison": {
+   "noun": [
+    "poison",
+    "poisoning"
+   ],
+   "adjective": [
+    "poisonous"
+   ],
+   "verb": [
+    "poison"
+   ],
+   "adverb": []
+  },
+  "polite": {
+   "noun": [
+    "politeness"
+   ],
+   "adjective": [
+    "polite",
+    "impolite"
+   ],
+   "verb": [],
+   "adverb": [
+    "politely",
+    "impolitely"
+   ]
+  },
+  "politics": {
+   "noun": [
+    "politics",
+    "politician"
+   ],
+   "adjective": [
+    "political",
+    "apolitical"
+   ],
+   "verb": [],
+   "adverb": [
+    "politically"
+   ]
+  },
+  "pollute": {
+   "noun": [
+    "pollution",
+    "pollutant"
+   ],
+   "adjective": [
+    "polluted",
+    "unpolluted"
+   ],
+   "verb": [
+    "pollute"
+   ],
+   "adverb": []
+  },
+  "poor": {
+   "noun": [
+    "poverty"
+   ],
+   "adjective": [
+    "poor"
+   ],
+   "verb": [
+    "impoverish"
+   ],
+   "adverb": [
+    "poorly"
+   ]
+  },
+  "popular": {
+   "noun": [
+    "popularity"
+   ],
+   "adjective": [
+    "popular",
+    "unpopular"
+   ],
+   "verb": [
+    "popularise"
+   ],
+   "adverb": [
+    "popularly"
+   ]
+  },
+  "possible": {
+   "noun": [
+    "possibility",
+    "impossibility"
+   ],
+   "adjective": [
+    "possible",
+    "impossible"
+   ],
+   "verb": [],
+   "adverb": [
+    "possibly",
+    "impossibly"
+   ]
+  },
+  "predict": {
+   "noun": [
+    "prediction",
+    "predictability"
+   ],
+   "adjective": [
+    "predictable",
+    "unpredictable"
+   ],
+   "verb": [
+    "predict"
+   ],
+   "adverb": [
+    "predictably",
+    "unpredictably"
+   ]
+  },
+  "prefer": {
+   "noun": [
+    "preference"
+   ],
+   "adjective": [
+    "preferable",
+    "preferential"
+   ],
+   "verb": [
+    "prefer"
+   ],
+   "adverb": [
+    "preferably"
+   ]
+  },
+  "prepare": {
+   "noun": [
+    "preparation"
+   ],
+   "adjective": [
+    "prepared",
+    "unprepared",
+    "preparatory"
+   ],
+   "verb": [
+    "prepare"
+   ],
+   "adverb": []
+  },
+  "produce": {
+   "noun": [
+    "product",
+    "production",
+    "producer",
+    "productivity"
+   ],
+   "adjective": [
+    "productive",
+    "unproductive"
+   ],
+   "verb": [
+    "produce",
+    "reproduce"
+   ],
+   "adverb": [
+    "productively"
+   ]
+  },
+  "prove": {
+   "noun": [
+    "proof"
+   ],
+   "adjective": [
+    "proven",
+    "unproven"
+   ],
+   "verb": [
+    "prove",
+    "disprove"
+   ],
+   "adverb": []
+  },
+  "rational": {
+   "noun": [
+    "rationality"
+   ],
+   "adjective": [
+    "rational",
+    "irrational"
+   ],
+   "verb": [
+    "rationalise"
+   ],
+   "adverb": [
+    "rationally",
+    "irrationally"
+   ]
+  },
+  "react": {
+   "noun": [
+    "reaction"
+   ],
+   "adjective": [
+    "reactive"
+   ],
+   "verb": [
+    "react",
+    "overreact"
+   ],
+   "adverb": []
+  },
+  "real": {
+   "noun": [
+    "reality"
+   ],
+   "adjective": [
+    "real",
+    "unreal",
+    "realistic",
+    "unrealistic"
+   ],
+   "verb": [
+    "realise"
+   ],
+   "adverb": [
+    "really",
+    "realistically"
+   ]
+  },
+  "refuse": {
+   "noun": [
+    "refusal"
+   ],
+   "adjective": [],
+   "verb": [
+    "refuse"
+   ],
+   "adverb": []
+  },
+  "relate": {
+   "noun": [
+    "relation",
+    "relationship",
+    "relative"
+   ],
+   "adjective": [
+    "related",
+    "unrelated",
+    "relative"
+   ],
+   "verb": [
+    "relate"
+   ],
+   "adverb": [
+    "relatively"
+   ]
+  },
+  "rely": {
+   "noun": [
+    "reliability",
+    "reliance"
+   ],
+   "adjective": [
+    "reliable",
+    "unreliable",
+    "reliant"
+   ],
+   "verb": [
+    "rely"
+   ],
+   "adverb": [
+    "reliably"
+   ]
+  },
+  "responsible": {
+   "noun": [
+    "responsibility",
+    "irresponsibility"
+   ],
+   "adjective": [
+    "responsible",
+    "irresponsible"
+   ],
+   "verb": [],
+   "adverb": [
+    "responsibly",
+    "irresponsibly"
+   ]
+  },
+  "rude": {
+   "noun": [
+    "rudeness"
+   ],
+   "adjective": [
+    "rude"
+   ],
+   "verb": [],
+   "adverb": [
+    "rudely"
+   ]
+  },
+  "safe": {
+   "noun": [
+    "safety"
+   ],
+   "adjective": [
+    "safe",
+    "unsafe"
+   ],
+   "verb": [],
+   "adverb": [
+    "safely"
+   ]
+  },
+  "satisfy": {
+   "noun": [
+    "satisfaction",
+    "dissatisfaction"
+   ],
+   "adjective": [
+    "satisfied",
+    "dissatisfied",
+    "unsatisfied",
+    "satisfying",
+    "satisfactory",
+    "unsatisfactory"
+   ],
+   "verb": [
+    "satisfy"
+   ],
+   "adverb": [
+    "satisfactorily"
+   ]
+  },
+  "science": {
+   "noun": [
+    "science",
+    "scientist"
+   ],
+   "adjective": [
+    "scientific",
+    "unscientific"
+   ],
+   "verb": [],
+   "adverb": [
+    "scientifically"
+   ]
+  },
+  "short": {
+   "noun": [
+    "shortage",
+    "shortness"
+   ],
+   "adjective": [
+    "short"
+   ],
+   "verb": [
+    "shorten"
+   ],
+   "adverb": [
+    "shortly"
+   ]
+  },
+  "sick": {
+   "noun": [
+    "sickness"
+   ],
+   "adjective": [
+    "sick",
+    "sickly",
+    "sickening"
+   ],
+   "verb": [
+    "sicken"
+   ],
+   "adverb": []
+  },
+  "sleep": {
+   "noun": [
+    "sleep",
+    "sleeper",
+    "sleepiness"
+   ],
+   "adjective": [
+    "asleep",
+    "sleepy",
+    "sleepless"
+   ],
+   "verb": [
+    "sleep",
+    "oversleep"
+   ],
+   "adverb": [
+    "sleepily"
+   ]
+  },
+  "solve": {
+   "noun": [
+    "solution",
+    "solver"
+   ],
+   "adjective": [
+    "solvable",
+    "unsolved"
+   ],
+   "verb": [
+    "solve"
+   ],
+   "adverb": []
+  },
+  "strong": {
+   "noun": [
+    "strength"
+   ],
+   "adjective": [
+    "strong"
+   ],
+   "verb": [
+    "strengthen"
+   ],
+   "adverb": [
+    "strongly"
+   ]
+  },
+  "succeed": {
+   "noun": [
+    "success",
+    "succession"
+   ],
+   "adjective": [
+    "successful",
+    "unsuccessful",
+    "successive"
+   ],
+   "verb": [
+    "succeed"
+   ],
+   "adverb": [
+    "successfully",
+    "unsuccessfully"
+   ]
+  },
+  "suggest": {
+   "noun": [
+    "suggestion"
+   ],
+   "adjective": [],
+   "verb": [
+    "suggest"
+   ],
+   "adverb": []
+  },
+  "suit": {
+   "noun": [
+    "suitability"
+   ],
+   "adjective": [
+    "suitable",
+    "unsuitable"
+   ],
+   "verb": [
+    "suit"
+   ],
+   "adverb": [
+    "suitably"
+   ]
+  },
+  "surprise": {
+   "noun": [
+    "surprise"
+   ],
+   "adjective": [
+    "surprised",
+    "surprising",
+    "unsurprising"
+   ],
+   "verb": [
+    "surprise"
+   ],
+   "adverb": [
+    "surprisingly",
+    "unsurprisingly"
+   ]
+  },
+  "terror": {
+   "noun": [
+    "terror",
+    "terrorism",
+    "terrorist"
+   ],
+   "adjective": [
+    "terrified",
+    "terrifying"
+   ],
+   "verb": [
+    "terrify"
+   ],
+   "adverb": [
+    "terrifyingly"
+   ]
+  },
+  "think": {
+   "noun": [
+    "thought",
+    "thinker",
+    "thoughtfulness"
+   ],
+   "adjective": [
+    "thoughtful",
+    "thoughtless",
+    "unthinkable"
+   ],
+   "verb": [
+    "think",
+    "rethink"
+   ],
+   "adverb": [
+    "thoughtfully",
+    "thoughtlessly"
+   ]
+  },
+  "thirst": {
+   "noun": [
+    "thirst"
+   ],
+   "adjective": [
+    "thirsty"
+   ],
+   "verb": [],
+   "adverb": [
+    "thirstily"
+   ]
+  },
+  "true": {
+   "noun": [
+    "truth",
+    "untruth"
+   ],
+   "adjective": [
+    "true",
+    "untrue",
+    "truthful"
+   ],
+   "verb": [],
+   "adverb": [
+    "truly",
+    "truthfully"
+   ]
+  },
+  "understand": {
+   "noun": [
+    "understanding",
+    "misunderstanding"
+   ],
+   "adjective": [
+    "understandable",
+    "understanding",
+    "misunderstood"
+   ],
+   "verb": [
+    "understand",
+    "misunderstand"
+   ],
+   "adverb": [
+    "understandably"
+   ]
+  },
+  "use": {
+   "noun": [
+    "use",
+    "user",
+    "usefulness",
+    "misuse",
+    "usage"
+   ],
+   "adjective": [
+    "useful",
+    "useless",
+    "used",
+    "unused",
+    "usable",
+    "unusable",
+    "reusable"
+   ],
+   "verb": [
+    "use",
+    "misuse",
+    "reuse"
+   ],
+   "adverb": [
+    "usefully"
+   ]
+  },
+  "vary": {
+   "noun": [
+    "variety",
+    "variation",
+    "variable"
+   ],
+   "adjective": [
+    "various",
+    "varied",
+    "variable"
+   ],
+   "verb": [
+    "vary"
+   ],
+   "adverb": [
+    "variously"
+   ]
+  },
+  "violent": {
+   "noun": [
+    "violence",
+    "non-violence"
+   ],
+   "adjective": [
+    "violent",
+    "non-violent"
+   ],
+   "verb": [],
+   "adverb": [
+    "violently"
+   ]
+  },
+  "warm": {
+   "noun": [
+    "warmth",
+    "warming"
+   ],
+   "adjective": [
+    "warm"
+   ],
+   "verb": [
+    "warm"
+   ],
+   "adverb": [
+    "warmly"
+   ]
+  },
+  "weak": {
+   "noun": [
+    "weakness"
+   ],
+   "adjective": [
+    "weak"
+   ],
+   "verb": [
+    "weaken"
+   ],
+   "adverb": [
+    "weakly"
+   ]
+  },
+  "wide": {
+   "noun": [
+    "width"
+   ],
+   "adjective": [
+    "wide"
+   ],
+   "verb": [
+    "widen"
+   ],
+   "adverb": [
+    "widely"
+   ]
+  },
+  "wise": {
+   "noun": [
+    "wisdom"
+   ],
+   "adjective": [
+    "wise",
+    "unwise"
+   ],
+   "verb": [],
+   "adverb": [
+    "wisely"
+   ]
+  },
+  "worth": {
+   "noun": [
+    "worth"
+   ],
+   "adjective": [
+    "worthless",
+    "worthwhile",
+    "worthy",
+    "unworthy"
+   ],
+   "verb": [],
+   "adverb": []
+  }
+ },
+ "items": [
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Everyone loves her parties: she has a real ___ to make people feel at home.",
+   "right": [
+    "ability"
+   ],
+   "base": "able",
+   "note": "Able → ability, «capacidad». Se pierde la «e» y cambia la terminación."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "The new software will ___ us to work from anywhere.",
+   "right": [
+    "enable"
+   ],
+   "base": "able",
+   "note": "Enable, «permitir, hacer posible»: el prefijo en- forma un verbo."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "Nobody doubts the ___ of these figures: they have been checked twice.",
+   "right": [
+    "accuracy"
+   ],
+   "base": "accurate",
+   "note": "Muchos adjetivos en -⁠ate forman el sustantivo en -⁠acy: accurate → accuracy, «exactitud»."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "Please measure the window ___, or the curtains won't fit.",
+   "right": [
+    "accurately"
+   ],
+   "base": "accurate",
+   "note": "Acompaña a un verbo (measure), así que hace falta un adverbio: -⁠ly."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Swimming is my favourite outdoor ___.",
+   "right": [
+    "activity"
+   ],
+   "base": "act",
+   "note": "Activity, «actividad». Action sería «acción»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "My grandmother is ninety, but she's still very ___: she walks five miles a day.",
+   "right": [
+    "active"
+   ],
+   "base": "act",
+   "note": "-⁠ive forma adjetivos a partir de verbos: active, «activo»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "The main ___ of living here is the noise.",
+   "right": [
+    "disadvantage"
+   ],
+   "base": "advantage",
+   "note": "Dis- da el sentido contrario: disadvantage, «inconveniente»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Can you give me some ___ about which laptop to buy?",
+   "right": [
+    "advice"
+   ],
+   "base": "advise",
+   "note": "El verbo es advise, con «s»; el sustantivo es advice, con «c», y es incontable."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "It would be ___ to book well in advance in summer.",
+   "right": [
+    "advisable"
+   ],
+   "base": "advise",
+   "note": "-⁠able: «aconsejable»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "I'm sorry, but I completely ___ with you. You're wrong.",
+   "right": [
+    "disagree"
+   ],
+   "base": "agree",
+   "note": "El contrario de agree es disagree: «no estar de acuerdo»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "After ten hours of talks, both sides finally reached an ___.",
+   "right": [
+    "agreement"
+   ],
+   "base": "agree",
+   "note": "-⁠ment forma sustantivos a partir de verbos: reach an agreement, «llegar a un acuerdo»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "The view from the top was ___. I took a hundred photos.",
+   "right": [
+    "amazing"
+   ],
+   "base": "amaze",
+   "note": "-⁠ing describe lo que causa la sensación: amazing, «increíble». Amazed es cómo se siente la persona."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "“Get out of my house!” she shouted ___.",
+   "right": [
+    "angrily"
+   ],
+   "base": "anger",
+   "note": "Dice cómo gritó: adverbio. Angry → angrily, la «y» pasa a «i»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "My flatmate has an ___ habit of singing at six in the morning.",
+   "right": [
+    "annoying"
+   ],
+   "base": "annoy",
+   "note": "-⁠ing describe lo que causa la sensación: annoying, «molesto»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "The magician waved his hand and the rabbit ___. Nobody ever saw it again.",
+   "right": [
+    "disappeared"
+   ],
+   "base": "appear",
+   "note": "Disappear, «desaparecer»: una «s» y dos «p». En pasado, con -⁠ed."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The new haircut has completely changed her ___.",
+   "right": [
+    "appearance"
+   ],
+   "base": "appear",
+   "note": "-⁠ance forma sustantivos: appearance, «aspecto, apariencia»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "I've filled in the ___ for the job, but I haven't sent it yet.",
+   "right": [
+    "application"
+   ],
+   "base": "apply",
+   "note": "Apply → application, «solicitud». La «y» se convierte en «ic»."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "Only one ___ turned up for the interview, so she got the job.",
+   "right": [
+    "applicant"
+   ],
+   "base": "apply",
+   "note": "-⁠ant forma algunos nombres de persona: applicant, «solicitante, candidato»."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "We can't start building without the council's ___.",
+   "right": [
+    "approval"
+   ],
+   "base": "approve",
+   "note": "Algunos verbos forman el sustantivo en -⁠al: approval, arrival, refusal."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "We had an ___ about money and we haven't spoken since.",
+   "right": [
+    "argument"
+   ],
+   "base": "argue",
+   "note": "Argument pierde la «e» de argue. Significa «discusión», además de «argumento»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Our estimated time of ___ is 6.15.",
+   "right": [
+    "arrival"
+   ],
+   "base": "arrive",
+   "note": "Algunos verbos forman el sustantivo en -⁠al: arrival, «llegada»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "The castle is the town's biggest tourist ___.",
+   "right": [
+    "attraction"
+   ],
+   "base": "attract",
+   "note": "-⁠ion forma sustantivos: tourist attraction, «atracción turística»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "The offer was so ___ that I couldn't say no.",
+   "right": [
+    "attractive"
+   ],
+   "base": "attract",
+   "note": "-⁠ive forma adjetivos: attractive, «atractivo»."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "The campaign aims to raise ___ of the dangers of smoking.",
+   "right": [
+    "awareness"
+   ],
+   "base": "aware",
+   "note": "-⁠ness forma sustantivos a partir de adjetivos: raise awareness, «concienciar»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "What a ___ garden! I love those roses.",
+   "right": [
+    "beautiful"
+   ],
+   "base": "beauty",
+   "note": "-⁠ful forma adjetivos: la «y» de beauty pasa a «i», y -⁠ful lleva una sola «l»."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "She plays the piano ___.",
+   "right": [
+    "beautifully"
+   ],
+   "base": "beauty",
+   "note": "Acompaña a un verbo (plays): adverbio. Beautiful + ly, con dos «l»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "It is my ___ that he is telling the truth.",
+   "right": [
+    "belief"
+   ],
+   "base": "believe",
+   "note": "El verbo believe termina en -⁠ve; el sustantivo belief, «creencia», en -⁠f."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "It's ___ that he's still alive after falling from the fifth floor.",
+   "right": [
+    "unbelievable"
+   ],
+   "base": "believe",
+   "note": "Dos piezas: un- (no) y -⁠able (que se puede). «Increíble»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The children were half asleep out of sheer ___.",
+   "right": [
+    "boredom"
+   ],
+   "base": "bore",
+   "note": "-⁠dom forma unos pocos sustantivos: boredom, freedom, wisdom."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "I'm ___. There's nothing to do in this village.",
+   "right": [
+    "bored"
+   ],
+   "base": "bore",
+   "note": "-⁠ed dice cómo se siente la persona: «estoy aburrido». I'm boring sería «soy aburrido»."
+  },
+  {
+   "level": "B1",
+   "topic": "others",
+   "text": "Drive ___! The roads are icy.",
+   "right": [
+    "carefully"
+   ],
+   "base": "care",
+   "note": "Acompaña a un verbo (drive): adverbio. Careful + ly, con dos «l»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "It was ___ of you to leave the door unlocked all night.",
+   "right": [
+    "careless"
+   ],
+   "base": "care",
+   "note": "-⁠less significa «sin»: careless, «descuidado». Careful sería lo contrario."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "I spent most of my ___ in a small village with my grandparents.",
+   "right": [
+    "childhood"
+   ],
+   "base": "child",
+   "note": "-⁠hood indica una etapa o condición: childhood, «infancia»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "Stop crying and don't be so ___! You're forty years old.",
+   "right": [
+    "childish"
+   ],
+   "base": "child",
+   "note": "Childish, «infantil, inmaduro», es negativo. Childlike, «como de niño», no lo es."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "You have no ___: the last bus has gone, so you'll have to walk.",
+   "right": [
+    "choice"
+   ],
+   "base": "choose",
+   "note": "Choose es verbo; choice, «elección», es sustantivo."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "This sofa is so ___ that I fell asleep.",
+   "right": [
+    "comfortable",
+    "comfy"
+   ],
+   "base": "comfort",
+   "note": "-⁠able forma adjetivos: comfortable, «cómodo». Comfy es la forma coloquial."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "I can't wear these shoes for long. They're really ___.",
+   "right": [
+    "uncomfortable"
+   ],
+   "base": "comfort",
+   "note": "Un- + comfortable: «incómodo». Lleva prefijo y sufijo."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Good ___ is essential in any team.",
+   "right": [
+    "communication"
+   ],
+   "base": "communicate",
+   "note": "Muchos verbos en -⁠ate forman el sustantivo en -⁠ation: communicate → communication."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "She won first prize in a photography ___.",
+   "right": [
+    "competition"
+   ],
+   "base": "compete",
+   "note": "Compete → competition, «concurso, competición». Competitor es la persona."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "He's so ___ that he can't even lose at cards.",
+   "right": [
+    "competitive"
+   ],
+   "base": "compete",
+   "note": "-⁠itive forma el adjetivo: competitive, «competitivo»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "I'd like to make a ___ about the service in this restaurant.",
+   "right": [
+    "complaint"
+   ],
+   "base": "complain",
+   "note": "Complain es verbo; el sustantivo, complaint, añade una «t»: make a complaint, «poner una queja»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "I have complete ___ in my doctor: she has never been wrong.",
+   "right": [
+    "confidence"
+   ],
+   "base": "confident",
+   "note": "Muchos adjetivos en -⁠ent forman el sustantivo en -⁠ence: confidence, «confianza»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "I have a very slow internet ___ at home.",
+   "right": [
+    "connection"
+   ],
+   "base": "connect",
+   "note": "-⁠ion forma sustantivos a partir de verbos: connection, «conexión»."
+  },
+  {
+   "level": "C1",
+   "topic": "negatives",
+   "text": "We apologise for any ___ caused by the delay.",
+   "right": [
+    "inconvenience"
+   ],
+   "base": "convenient",
+   "note": "In- + convenience: es la fórmula habitual para pedir disculpas por las molestias."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "Artists are usually very ___ people.",
+   "right": [
+    "creative"
+   ],
+   "base": "create",
+   "note": "-⁠ive forma adjetivos: creative, «creativo»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The school encourages ___ through music, painting and drama.",
+   "right": [
+    "creativity"
+   ],
+   "base": "create",
+   "note": "Creative + -⁠ity: creativity, «creatividad». Creation sería «creación»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "She opened the letter out of ___, although it wasn't for her.",
+   "right": [
+    "curiosity"
+   ],
+   "base": "curious",
+   "note": "Curious → curiosity: se pierde la «u» de -⁠ous. «Por curiosidad»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "It's ___ to swim here. There are sharks.",
+   "right": [
+    "dangerous"
+   ],
+   "base": "danger",
+   "note": "-⁠ous forma adjetivos: dangerous, «peligroso»."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "The panda is no longer an ___ species, thanks to years of hard work.",
+   "right": [
+    "endangered"
+   ],
+   "base": "danger",
+   "note": "En- + danger + -⁠ed: endangered species, «especie en peligro de extinción»."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "The noise of the engines was ___: we had to shout.",
+   "right": [
+    "deafening"
+   ],
+   "base": "deaf",
+   "note": "Deafen es «ensordecer», y deafening, «ensordecedor»: -⁠ing describe lo que causa el efecto."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "I need more time to make a ___.",
+   "right": [
+    "decision"
+   ],
+   "base": "decide",
+   "note": "La «d» de -⁠de pasa a «s»: decide → decision, como conclude → conclusion."
+  },
+  {
+   "level": "C1",
+   "topic": "negatives",
+   "text": "He's so ___ that it takes him an hour to order a pizza.",
+   "right": [
+    "indecisive"
+   ],
+   "base": "decide",
+   "note": "In- + decisive: indecisive, «indeciso» por carácter."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The ___ of the pool is two metres.",
+   "right": [
+    "depth"
+   ],
+   "base": "deep",
+   "note": "Algunos adjetivos de medida forman el sustantivo en -⁠th: deep → depth, long → length, wide → width."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "I was ___ moved by her speech.",
+   "right": [
+    "deeply"
+   ],
+   "base": "deep",
+   "note": "Acompaña a un adjetivo (moved): adverbio. «Profundamente conmovido»."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "At eighteen I left home because I wanted to be ___.",
+   "right": [
+    "independent"
+   ],
+   "base": "depend",
+   "note": "In- + dependent, con «e» en las dos últimas sílabas: «independiente»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The ___ of the rainforest affects us all.",
+   "right": [
+    "destruction"
+   ],
+   "base": "destroy",
+   "note": "Destroy cambia mucho: destruction, «destrucción»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "The company spends millions on the ___ of new medicines.",
+   "right": [
+    "development"
+   ],
+   "base": "develop",
+   "note": "-⁠ment forma sustantivos: development, «desarrollo», sin «e» después de la «p»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "He inherited the house after the ___ of his aunt.",
+   "right": [
+    "death"
+   ],
+   "base": "die",
+   "note": "El verbo es die, el adjetivo dead y el sustantivo death, «muerte»."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "Don't touch that mushroom! It contains a ___ poison.",
+   "right": [
+    "deadly"
+   ],
+   "base": "die",
+   "note": "Deadly acaba en -⁠ly, pero es adjetivo: «mortal, letal»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "The film was ___. I expected something better.",
+   "right": [
+    "disappointing"
+   ],
+   "base": "disappoint",
+   "note": "-⁠ing describe lo que causa la sensación: «decepcionante». Disappointed es quien la siente."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "To my great ___, the concert was cancelled.",
+   "right": [
+    "disappointment"
+   ],
+   "base": "disappoint",
+   "note": "To my disappointment, «para mi decepción»: hace falta un sustantivo, con -⁠ment."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The ___ of penicillin changed medicine forever.",
+   "right": [
+    "discovery"
+   ],
+   "base": "discover",
+   "note": "Discover + y: «descubrimiento». Pocas palabras siguen este modelo."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "A small car is much more ___ than a big one: it uses half the petrol.",
+   "right": [
+    "economical"
+   ],
+   "base": "economy",
+   "note": "Economical, «que gasta poco». Economic es «de la economía»: economic crisis."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "She's a famous ___ who advises the government on taxes.",
+   "right": [
+    "economist"
+   ],
+   "base": "economy",
+   "note": "-⁠ist forma nombres de persona: economist, «economista»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Every child has the right to a good ___.",
+   "right": [
+    "education"
+   ],
+   "base": "educate",
+   "note": "Muchos verbos en -⁠ate forman el sustantivo en -⁠ation: education, «educación» en el sentido de formación."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "This museum is fun, but also ___: my son learnt a lot about dinosaurs.",
+   "right": [
+    "educational",
+    "educative"
+   ],
+   "base": "educate",
+   "note": "Education + -⁠al: educational, «educativo». Educative existe, pero es muy poco frecuente. Educated es «culto»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "She's the ideal ___: she's always on time and never complains to her boss.",
+   "right": [
+    "employee"
+   ],
+   "base": "employ",
+   "note": "-⁠ee es quien recibe la acción (empleado) y -⁠er, quien la hace (employer, el que da empleo)."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "He lost his job in May and he's still ___.",
+   "right": [
+    "unemployed"
+   ],
+   "base": "employ",
+   "note": "Un- + employed: «en paro»."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "The factory closed, and ___ in the area doubled.",
+   "right": [
+    "unemployment"
+   ],
+   "base": "employ",
+   "note": "Un- + employment: «desempleo, paro»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "Thank you for a very ___ evening. We had a great time.",
+   "right": [
+    "enjoyable"
+   ],
+   "base": "enjoy",
+   "note": "-⁠able forma adjetivos: enjoyable, «agradable, ameno»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "Plastic is one of our biggest ___ problems.",
+   "right": [
+    "environmental"
+   ],
+   "base": "environment",
+   "note": "-⁠al forma adjetivos: environmental, «medioambiental»."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "We only sell ___ friendly products.",
+   "right": [
+    "environmentally"
+   ],
+   "base": "environment",
+   "note": "Acompaña a un adjetivo (friendly): adverbio. «Respetuoso con el medioambiente»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "The children are really ___ about the trip. They can't sleep!",
+   "right": [
+    "excited"
+   ],
+   "base": "excite",
+   "note": "-⁠ed dice cómo se siente la persona: excited, «ilusionado»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "There was great ___ in the town when the film crew arrived.",
+   "right": [
+    "excitement"
+   ],
+   "base": "excite",
+   "note": "-⁠ment forma sustantivos: excitement, «emoción, entusiasmo», y conserva la «e»."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "His visit was completely ___. Nobody knew he was coming.",
+   "right": [
+    "unexpected"
+   ],
+   "base": "expect",
+   "note": "Un- + expected: «inesperado»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The hotel was perfect. It exceeded all our ___.",
+   "right": [
+    "expectations"
+   ],
+   "base": "expect",
+   "note": "-⁠ation forma sustantivos. Expectation es contable y aquí, con all our, va en plural: «expectativas»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "I'd love that watch, but it's too ___ for me.",
+   "right": [
+    "expensive"
+   ],
+   "base": "expense",
+   "note": "-⁠ive forma adjetivos: expensive, «caro»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "She left without giving us an ___.",
+   "right": [
+    "explanation"
+   ],
+   "base": "explain",
+   "note": "Explain pierde la «i» en explanation, «explicación»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The project was a complete ___, and the company lost a fortune.",
+   "right": [
+    "failure"
+   ],
+   "base": "fail",
+   "note": "Failure, «fracaso»: unos pocos sustantivos acaban en -⁠ure, como pressure o pleasure."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "My daughter dreams of being a ___ singer.",
+   "right": [
+    "famous"
+   ],
+   "base": "fame",
+   "note": "-⁠ous forma adjetivos: famous, «famoso»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "I'd love to come. ___, I have to work that day.",
+   "right": [
+    "Unfortunately"
+   ],
+   "base": "fortune",
+   "note": "Va al principio y afecta a toda la frase: adverbio. Un- por el sentido: «por desgracia»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "After ten years in prison, he finally got his ___ back.",
+   "right": [
+    "freedom"
+   ],
+   "base": "free",
+   "note": "-⁠dom forma unos pocos sustantivos: freedom, «libertad»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Their ___ started at school and has lasted fifty years.",
+   "right": [
+    "friendship"
+   ],
+   "base": "friend",
+   "note": "-⁠ship indica una relación o condición: friendship, «amistad»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "Our neighbours are very ___. They always stop and chat.",
+   "right": [
+    "friendly"
+   ],
+   "base": "friend",
+   "note": "Friendly acaba en -⁠ly, pero es adjetivo: «simpático, amable»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Thanks to the ___ of our members, we can buy a new ambulance.",
+   "right": [
+    "generosity"
+   ],
+   "base": "generous",
+   "note": "Generous → generosity: se pierde la «u» de -⁠ous."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "The prime minister formed a new ___ after the election.",
+   "right": [
+    "government"
+   ],
+   "base": "govern",
+   "note": "Govern + ment: ojo con la «n», que casi no se oye."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The country has enjoyed ten years of economic ___.",
+   "right": [
+    "growth"
+   ],
+   "base": "grow",
+   "note": "Growth, «crecimiento»: -⁠th suele añadirse a adjetivos (long → length), pero aquí se añade a un verbo."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Money can't buy ___.",
+   "right": [
+    "happiness"
+   ],
+   "base": "happy",
+   "note": "-⁠ness forma sustantivos a partir de adjetivos: la «y» pasa a «i»."
+  },
+  {
+   "level": "B1",
+   "topic": "others",
+   "text": "They got married and lived ___ ever after.",
+   "right": [
+    "happily"
+   ],
+   "base": "happy",
+   "note": "Acompaña a un verbo (lived): adverbio. La «y» pasa a «i»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "Too much sun is ___ to your skin.",
+   "right": [
+    "harmful"
+   ],
+   "base": "harm",
+   "note": "-⁠ful, «que tiene»: harmful, «perjudicial». Harmless sería «inofensivo»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "Don't be afraid of that spider. It's completely ___.",
+   "right": [
+    "harmless"
+   ],
+   "base": "harm",
+   "note": "-⁠less, «sin»: harmless, «inofensivo»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "He eats well and does a lot of sport, so he's very ___.",
+   "right": [
+    "healthy"
+   ],
+   "base": "health",
+   "note": "-⁠y forma adjetivos: healthy, «sano, saludable»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "Eating chips every day is very ___.",
+   "right": [
+    "unhealthy"
+   ],
+   "base": "health",
+   "note": "Un- + healthy: «poco saludable»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "Thanks for your advice. It was really ___.",
+   "right": [
+    "helpful"
+   ],
+   "base": "help",
+   "note": "-⁠ful, «que tiene», con una sola «l»: helpful, «útil»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "What's the ___ of that mountain?",
+   "right": [
+    "height"
+   ],
+   "base": "high",
+   "note": "High → height, «altura». Ojo: no acaba en -⁠th, sino en -⁠ht."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "This is a ___ successful company with offices all over the world.",
+   "right": [
+    "highly"
+   ],
+   "base": "high",
+   "note": "Highly, «muy, sumamente», acompaña a adjetivos: highly successful, highly recommended."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "It was ___ of him to keep the wallet he had found.",
+   "right": [
+    "dishonest"
+   ],
+   "base": "honest",
+   "note": "El contrario de honest es dishonest, con dis-: «deshonesto»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Thank you for your ___. I prefer to know the truth.",
+   "right": [
+    "honesty"
+   ],
+   "base": "honest",
+   "note": "Honest + y: honesty, «sinceridad, honradez»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Children have a wonderful ___.",
+   "right": [
+    "imagination"
+   ],
+   "base": "imagine",
+   "note": "Imagine → imagination, «imaginación»."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "As a child I had an ___ friend called Bruno.",
+   "right": [
+    "imaginary"
+   ],
+   "base": "imagine",
+   "note": "Imaginary, «imaginario, que no existe». Imaginative es «con mucha imaginación»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "My teacher always stresses the ___ of reading.",
+   "right": [
+    "importance"
+   ],
+   "base": "important",
+   "note": "Muchos adjetivos en -⁠ant forman el sustantivo en -⁠ance: importance, «importancia»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Wear a suit if you want to make a good ___.",
+   "right": [
+    "impression"
+   ],
+   "base": "impress",
+   "note": "-⁠ion forma sustantivos: make a good impression, «causar buena impresión»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "She speaks six languages, which is very ___.",
+   "right": [
+    "impressive"
+   ],
+   "base": "impress",
+   "note": "-⁠ive: impressive, «impresionante». Impressed es quien siente la admiración."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "There has been a great ___ in your spelling. Well done!",
+   "right": [
+    "improvement"
+   ],
+   "base": "improve",
+   "note": "-⁠ment forma sustantivos: improvement, «mejora», y conserva la «e»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "For more ___, visit our website.",
+   "right": [
+    "information"
+   ],
+   "base": "inform",
+   "note": "Information es incontable: nunca lleva an ni plural."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "It was a very ___ talk. I learnt a lot.",
+   "right": [
+    "informative"
+   ],
+   "base": "inform",
+   "note": "Informative, «instructivo, que da mucha información»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "The telephone was a brilliant ___.",
+   "right": [
+    "invention"
+   ],
+   "base": "invent",
+   "note": "-⁠ion es la cosa: invention, «invento». Inventor es la persona."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Thank you very much for your kind ___, but I'm afraid I can't come.",
+   "right": [
+    "invitation"
+   ],
+   "base": "invite",
+   "note": "Invite → invitation, «invitación». Invite como sustantivo existe, pero es coloquial."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "He has a good ___ of Spanish history.",
+   "right": [
+    "knowledge"
+   ],
+   "base": "know",
+   "note": "Knowledge, «conocimiento», es incontable, aunque se dice a good knowledge of."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "The painting is by an ___ artist. Nobody has ever found out who it was.",
+   "right": [
+    "unknown"
+   ],
+   "base": "know",
+   "note": "Un- + known: «desconocido»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "It's ___ to drive without a licence.",
+   "right": [
+    "illegal"
+   ],
+   "base": "legal",
+   "note": "Delante de «l» el prefijo in- se convierte en il-: illegal, illogical."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "Take an umbrella if you want, but it's ___ to rain.",
+   "right": [
+    "unlikely"
+   ],
+   "base": "like",
+   "note": "Likely es «probable», y unlikely, «improbable»: be unlikely to + infinitivo."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Many old people suffer from ___.",
+   "right": [
+    "loneliness"
+   ],
+   "base": "lonely",
+   "note": "-⁠ness forma sustantivos a partir de adjetivos: la «y» pasa a «i»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The ___ of the course is ten weeks.",
+   "right": [
+    "length"
+   ],
+   "base": "long",
+   "note": "Adjetivos de medida: long → length, wide → width, deep → depth."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "These trousers are too short. Can you ___ them?",
+   "right": [
+    "lengthen"
+   ],
+   "base": "long",
+   "note": "-⁠en forma verbos: length + en, «alargar». El contrario es shorten."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Doctors were worried about his sudden weight ___.",
+   "right": [
+    "loss"
+   ],
+   "base": "lose",
+   "note": "Lose es verbo; loss, «pérdida», es sustantivo y lleva dos «s»."
+  },
+  {
+   "level": "B1",
+   "topic": "others",
+   "text": "I dropped my phone, but ___ it didn't break.",
+   "right": [
+    "luckily"
+   ],
+   "base": "luck",
+   "note": "Afecta a toda la frase: adverbio. Lucky → luckily, «por suerte»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "In Spain, Tuesday the 13th is considered ___.",
+   "right": [
+    "unlucky"
+   ],
+   "base": "luck",
+   "note": "Un- + lucky: «que trae mala suerte»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Good ___ is what every business needs in difficult times.",
+   "right": [
+    "management"
+   ],
+   "base": "manage",
+   "note": "-⁠ment forma sustantivos: management, «gestión». Manager es la persona."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "They celebrated fifty years of ___ with a big party.",
+   "right": [
+    "marriage"
+   ],
+   "base": "marry",
+   "note": "Marry → marriage, «matrimonio»: la «y» pasa a «i» y se añade -⁠age."
+  },
+  {
+   "level": "C1",
+   "topic": "negatives",
+   "text": "He's thirty, but he's so ___ that he still throws his toys when he loses.",
+   "right": [
+    "immature"
+   ],
+   "base": "mature",
+   "note": "Delante de «m» el prefijo in- se convierte en im-: immature, con dos «m»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "I heard a noise and saw a sudden ___ behind the curtain.",
+   "right": [
+    "movement"
+   ],
+   "base": "move",
+   "note": "-⁠ment forma sustantivos: movement, «movimiento», y conserva la «e»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "My uncle is a professional ___. He plays the cello.",
+   "right": [
+    "musician"
+   ],
+   "base": "music",
+   "note": "-⁠ian forma nombres de persona: musician, politician, electrician."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "You must write your name, date of birth and ___ on this form.",
+   "right": [
+    "nationality"
+   ],
+   "base": "nation",
+   "note": "Nation + al + ity: nationality, «nacionalidad»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "Football players from twenty countries took part in the ___ tournament.",
+   "right": [
+    "international"
+   ],
+   "base": "nation",
+   "note": "Inter- significa «entre»: international, «internacional»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "Earthquakes and floods are ___ disasters.",
+   "right": [
+    "natural"
+   ],
+   "base": "nature",
+   "note": "-⁠al forma adjetivos: natural, «natural»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "Don't buy ___ things. Save your money.",
+   "right": [
+    "unnecessary"
+   ],
+   "base": "necessary",
+   "note": "Un- + necessary, con dos «n»: «innecesario»."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "Expensive restaurants aren't ___ better than cheap ones.",
+   "right": [
+    "necessarily"
+   ],
+   "base": "necessary",
+   "note": "Not necessarily, «no necesariamente»: la «y» pasa a «i»."
+  },
+  {
+   "level": "C1",
+   "topic": "negatives",
+   "text": "The soldier was punished because he had ___ an order.",
+   "right": [
+    "disobeyed"
+   ],
+   "base": "obey",
+   "note": "El contrario de obey es disobey. Después de had va el participio, con -⁠ed."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "I don't smoke much, just ___ at parties.",
+   "right": [
+    "occasionally"
+   ],
+   "base": "occasion",
+   "note": "Dice con qué frecuencia: adverbio. Occasional + ly, con dos «l»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "You need a lot of ___ to work with small children.",
+   "right": [
+    "patience"
+   ],
+   "base": "patient",
+   "note": "Muchos adjetivos en -⁠ent forman el sustantivo en -⁠ence: patience, «paciencia»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "Don't be so ___! The bus will be here in a minute.",
+   "right": [
+    "impatient"
+   ],
+   "base": "patient",
+   "note": "Delante de «p» el prefijo in- se convierte en im-: «impaciente»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The actors gave a wonderful ___ last night.",
+   "right": [
+    "performance"
+   ],
+   "base": "perform",
+   "note": "-⁠ance: performance, «actuación». Performer es la persona."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "She has a very strong ___.",
+   "right": [
+    "personality"
+   ],
+   "base": "person",
+   "note": "Person + al + ity: personality, «personalidad»."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "___, I think it's a terrible idea.",
+   "right": [
+    "Personally"
+   ],
+   "base": "person",
+   "note": "Afecta a toda la frase: adverbio. «Personalmente», con dos «l»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "It gives me great ___ to welcome our next speaker.",
+   "right": [
+    "pleasure"
+   ],
+   "base": "please",
+   "note": "Pleasure, «placer»: como pressure o failure, acaba en -⁠ure."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "There's an ___ smell coming from the kitchen. Is the fish off?",
+   "right": [
+    "unpleasant"
+   ],
+   "base": "please",
+   "note": "Un- + pleasant: «desagradable»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "Never eat wild mushrooms you don't recognise: many are ___.",
+   "right": [
+    "poisonous"
+   ],
+   "base": "poison",
+   "note": "-⁠ous forma adjetivos: poisonous, «venenoso»."
+  },
+  {
+   "level": "B1",
+   "topic": "others",
+   "text": "“Would you mind waiting outside, please?” he asked ___.",
+   "right": [
+    "politely"
+   ],
+   "base": "polite",
+   "note": "Acompaña a un verbo (asked): adverbio. Se conserva la «e»: politely."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "I don't trust that ___. He never keeps his promises.",
+   "right": [
+    "politician"
+   ],
+   "base": "politics",
+   "note": "-⁠ian forma nombres de persona: politician, «político»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "There are two main ___ parties in this country.",
+   "right": [
+    "political"
+   ],
+   "base": "politics",
+   "note": "El adjetivo es political. Politics, con «s», es «la política»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Air ___ is a serious problem in big cities.",
+   "right": [
+    "pollution"
+   ],
+   "base": "pollute",
+   "note": "Pollute → pollution, «contaminación», sin artículo cuando se habla en general."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Millions of people still live in ___.",
+   "right": [
+    "poverty"
+   ],
+   "base": "poor",
+   "note": "Poor cambia mucho: poverty, «pobreza»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The ___ of online games has grown enormously.",
+   "right": [
+    "popularity"
+   ],
+   "base": "popular",
+   "note": "-⁠ity forma sustantivos a partir de adjetivos: popularity."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "The new tax is so ___ that thousands have protested in the streets.",
+   "right": [
+    "unpopular"
+   ],
+   "base": "popular",
+   "note": "Un- + popular: «impopular»."
+  },
+  {
+   "level": "B1",
+   "topic": "negatives",
+   "text": "It's ___ to park here on Saturdays. I always go by bus.",
+   "right": [
+    "impossible"
+   ],
+   "base": "possible",
+   "note": "Delante de «p» el prefijo in- se convierte en im-: impossible."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "There's a ___ that the match will be cancelled.",
+   "right": [
+    "possibility"
+   ],
+   "base": "possible",
+   "note": "Possible → possibility, «posibilidad»."
+  },
+  {
+   "level": "C1",
+   "topic": "negatives",
+   "text": "The weather here is ___: you can have four seasons in one day.",
+   "right": [
+    "unpredictable"
+   ],
+   "base": "predict",
+   "note": "Tres piezas: un- + predict + -⁠able: «imprevisible»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "His ___ was correct: it snowed on Christmas Day.",
+   "right": [
+    "prediction"
+   ],
+   "base": "predict",
+   "note": "-⁠ion forma sustantivos: prediction, «predicción»."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "Do you have a ___, or shall I choose the wine?",
+   "right": [
+    "preference"
+   ],
+   "base": "prefer",
+   "note": "Prefer → preference, «preferencia», sin doblar la «r» (pero preferred, con doble «r»)."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Good ___ is the secret of a successful interview.",
+   "right": [
+    "preparation"
+   ],
+   "base": "prepare",
+   "note": "Prepare → preparation, «preparación»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "It was a very ___ meeting. We solved all our problems in an hour.",
+   "right": [
+    "productive"
+   ],
+   "base": "produce",
+   "note": "Productive, «productivo». Product es la cosa, y producer, la persona o empresa."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The police know he did it, but they have no ___.",
+   "right": [
+    "proof"
+   ],
+   "base": "prove",
+   "note": "El verbo prove termina en -⁠ve; el sustantivo proof, «prueba», en -⁠f."
+  },
+  {
+   "level": "C1",
+   "topic": "negatives",
+   "text": "She has an ___ fear of butterflies.",
+   "right": [
+    "irrational"
+   ],
+   "base": "rational",
+   "note": "Delante de «r» el prefijo in- se convierte en ir-: irrational, irresponsible."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "What was her ___ when you told her the news?",
+   "right": [
+    "reaction"
+   ],
+   "base": "react",
+   "note": "-⁠ion forma sustantivos: reaction, «reacción»."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "Calm down! It's only a scratch. Don't ___.",
+   "right": [
+    "overreact"
+   ],
+   "base": "react",
+   "note": "Over- significa «demasiado»: overreact, «reaccionar de forma exagerada»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "He looks confident, but in ___ he's very shy.",
+   "right": [
+    "reality"
+   ],
+   "base": "real",
+   "note": "-⁠ity forma sustantivos: in reality, «en realidad»."
+  },
+  {
+   "level": "C1",
+   "topic": "negatives",
+   "text": "It's ___ to expect to learn a language in a month.",
+   "right": [
+    "unrealistic"
+   ],
+   "base": "real",
+   "note": "Un- + realistic: «poco realista». Unreal sería «irreal»."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "We asked for our money back, but all we got was a firm ___.",
+   "right": [
+    "refusal"
+   ],
+   "base": "refuse",
+   "note": "Algunos verbos forman el sustantivo en -⁠al: refusal, «negativa»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "She has a very good ___ with her stepmother.",
+   "right": [
+    "relationship"
+   ],
+   "base": "relate",
+   "note": "-⁠ship: relationship, «relación» entre personas."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "The exam was ___ easy compared with last year's.",
+   "right": [
+    "relatively"
+   ],
+   "base": "relate",
+   "note": "Acompaña a un adjetivo (easy): adverbio. «Relativamente»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "My car is twenty years old, but it's very ___. It has never broken down.",
+   "right": [
+    "reliable"
+   ],
+   "base": "rely",
+   "note": "Rely → reliable, «fiable»: la «y» pasa a «i»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Looking after a dog is a big ___.",
+   "right": [
+    "responsibility"
+   ],
+   "base": "responsible",
+   "note": "Responsible → responsibility: -⁠ible pasa a -⁠ibility."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "It was ___ of them to leave a baby alone in the car.",
+   "right": [
+    "irresponsible"
+   ],
+   "base": "responsible",
+   "note": "Delante de «r» el prefijo in- se convierte en ir-: «irresponsable»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "I won't accept such ___ from a customer.",
+   "right": [
+    "rudeness"
+   ],
+   "base": "rude",
+   "note": "-⁠ness forma sustantivos a partir de adjetivos: rudeness, «mala educación»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "For your own ___, please wear a helmet.",
+   "right": [
+    "safety"
+   ],
+   "base": "safe",
+   "note": "Safe → safety, «seguridad» frente a accidentes. Security es frente a ataques o robos."
+  },
+  {
+   "level": "B1",
+   "topic": "others",
+   "text": "Despite the storm, the pilot landed the plane ___.",
+   "right": [
+    "safely"
+   ],
+   "base": "safe",
+   "note": "Acompaña a un verbo (landed): adverbio. «Sin problemas, sin peligro»."
+  },
+  {
+   "level": "C1",
+   "topic": "negatives",
+   "text": "If you are ___ with our service, please fill in this complaint form.",
+   "right": [
+    "dissatisfied",
+    "unsatisfied"
+   ],
+   "base": "satisfy",
+   "note": "Dis- + satisfied, con doble «s» al unirse: «descontento». También se acepta unsatisfied, aunque es menos habitual aquí."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Marie Curie was a famous ___.",
+   "right": [
+    "scientist"
+   ],
+   "base": "science",
+   "note": "-⁠ist forma nombres de persona: scientist, «científico»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "There is no ___ evidence that this diet works.",
+   "right": [
+    "scientific"
+   ],
+   "base": "science",
+   "note": "El adjetivo es scientific. Scientist es la persona."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "There's a serious ___ of nurses in this hospital.",
+   "right": [
+    "shortage"
+   ],
+   "base": "short",
+   "note": "Shortage, «escasez, falta». Shortness es «lo corto» o «lo bajo»."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "The plane will be landing ___. Please fasten your seat belts.",
+   "right": [
+    "shortly"
+   ],
+   "base": "short",
+   "note": "Shortly significa «dentro de poco», no «cortamente»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "I can't read in the car because I suffer from travel ___.",
+   "right": [
+    "sickness"
+   ],
+   "base": "sick",
+   "note": "-⁠ness forma sustantivos: travel sickness, «mareo en los viajes»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "Shh! The baby has finally fallen ___.",
+   "right": [
+    "asleep"
+   ],
+   "base": "sleep",
+   "note": "Fall asleep, «quedarse dormido». Sleepy es «con sueño»."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "Sorry I'm late. I ___ because my alarm didn't go off.",
+   "right": [
+    "overslept"
+   ],
+   "base": "sleep",
+   "note": "Over- + slept: oversleep, «quedarse dormido más de la cuenta». Es irregular en pasado."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "We must find a ___ to this problem.",
+   "right": [
+    "solution"
+   ],
+   "base": "solve",
+   "note": "Solve → solution, «solución»: a solution to a problem, con to."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "I didn't have the ___ to lift the box.",
+   "right": [
+    "strength"
+   ],
+   "base": "strong",
+   "note": "Strong → strength, «fuerza», como long → length."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "These exercises will ___ your back.",
+   "right": [
+    "strengthen"
+   ],
+   "base": "strong",
+   "note": "-⁠en forma verbos, aquí a partir del sustantivo: strength → strengthen, «fortalecer»."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "I ___ recommend this book. It changed my life.",
+   "right": [
+    "strongly"
+   ],
+   "base": "strong",
+   "note": "Acompaña a un verbo (recommend): adverbio. «Recomiendo encarecidamente»."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "The party was a great ___. Everyone had fun.",
+   "right": [
+    "success"
+   ],
+   "base": "succeed",
+   "note": "El verbo es succeed; el sustantivo, success, «éxito», con doble «c» y doble «s» final."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "She's a very ___ businesswoman. She owns ten shops.",
+   "right": [
+    "successful"
+   ],
+   "base": "succeed",
+   "note": "Success + ful: successful, «de éxito», con una sola «l» al final."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Can I make a ___? Let's go by train.",
+   "right": [
+    "suggestion"
+   ],
+   "base": "suggest",
+   "note": "-⁠ion forma sustantivos: make a suggestion, «hacer una sugerencia»."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "It was an ___ film for small children. It was far too violent.",
+   "right": [
+    "unsuitable"
+   ],
+   "base": "suit",
+   "note": "Un- + suitable: «no apto, inadecuado»."
+  },
+  {
+   "level": "B2",
+   "topic": "others",
+   "text": "I was expecting a difficult exam, but it was ___ easy.",
+   "right": [
+    "surprisingly"
+   ],
+   "base": "surprise",
+   "note": "Acompaña a un adjetivo (easy): adverbio. «Sorprendentemente fácil»."
+  },
+  {
+   "level": "B2",
+   "topic": "adjectives",
+   "text": "I'm ___ of snakes. I can't even look at a photo of one.",
+   "right": [
+    "terrified"
+   ],
+   "base": "terror",
+   "note": "-⁠ed dice cómo se siente la persona: be terrified of, «tener pánico a»."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "How ___ of you to remember my birthday! Thank you.",
+   "right": [
+    "thoughtful"
+   ],
+   "base": "think",
+   "note": "Thoughtful, «atento, considerado». Thoughtless sería lo contrario."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "I'm really ___. Can I have some water?",
+   "right": [
+    "thirsty"
+   ],
+   "base": "thirst",
+   "note": "-⁠y forma adjetivos: be thirsty, «tener sed», con be."
+  },
+  {
+   "level": "B1",
+   "topic": "nouns",
+   "text": "Are you telling me the ___?",
+   "right": [
+    "truth"
+   ],
+   "base": "true",
+   "note": "True → truth, sin «e»: tell the truth, «decir la verdad»."
+  },
+  {
+   "level": "B2",
+   "topic": "negatives",
+   "text": "There's been a ___: I said Tuesday, not Thursday.",
+   "right": [
+    "misunderstanding"
+   ],
+   "base": "understand",
+   "note": "Mis- significa «mal»: misunderstanding, «malentendido»."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "After such a long flight, it's ___ that you're tired.",
+   "right": [
+    "understandable"
+   ],
+   "base": "understand",
+   "note": "-⁠able: «comprensible». Understanding, de una persona, es «comprensivo»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "This umbrella is ___. It has two big holes in it.",
+   "right": [
+    "useless",
+    "unusable"
+   ],
+   "base": "use",
+   "note": "-⁠less, «sin»: useless, «inútil, que no sirve». Useful sería «útil». También se acepta unusable, «inutilizable»."
+  },
+  {
+   "level": "B1",
+   "topic": "adjectives",
+   "text": "My phone has a torch, which is really ___ when I'm camping.",
+   "right": [
+    "useful"
+   ],
+   "base": "use",
+   "note": "-⁠ful, «que tiene», con una sola «l»: useful, «útil»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "The market sells a wide ___ of cheeses.",
+   "right": [
+    "variety"
+   ],
+   "base": "vary",
+   "note": "Vary → variety: a wide variety of, «una gran variedad de»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "There's too much ___ on television.",
+   "right": [
+    "violence"
+   ],
+   "base": "violent",
+   "note": "Muchos adjetivos en -⁠ent forman el sustantivo en -⁠ence: violence, incontable."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "We were touched by the ___ of their welcome.",
+   "right": [
+    "warmth"
+   ],
+   "base": "warm",
+   "note": "Warm + th: warmth, «calidez, calor»."
+  },
+  {
+   "level": "B2",
+   "topic": "nouns",
+   "text": "Chocolate is my one ___. I can never say no.",
+   "right": [
+    "weakness"
+   ],
+   "base": "weak",
+   "note": "-⁠ness forma sustantivos a partir de adjetivos: weakness, «debilidad»."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "They're going to ___ the road to make room for a bike lane.",
+   "right": [
+    "widen"
+   ],
+   "base": "wide",
+   "note": "-⁠en forma verbos: widen, «ensanchar»."
+  },
+  {
+   "level": "C1",
+   "topic": "others",
+   "text": "English is ___ spoken in Sweden.",
+   "right": [
+    "widely"
+   ],
+   "base": "wide",
+   "note": "Acompaña a un participio (spoken): adverbio. «Muy hablado, en muchos sitios»."
+  },
+  {
+   "level": "C1",
+   "topic": "nouns",
+   "text": "My grandfather was a man of great ___. Everyone asked him for advice.",
+   "right": [
+    "wisdom"
+   ],
+   "base": "wise",
+   "note": "Wise → wisdom, sin «e»: «sabiduría»."
+  },
+  {
+   "level": "C1",
+   "topic": "adjectives",
+   "text": "He thought the painting was a Picasso, but it turned out to be a ___ copy.",
+   "right": [
+    "worthless"
+   ],
+   "base": "worth",
+   "note": "-⁠less, «sin»: worthless, «sin ningún valor»."
+  }
+ ]
+}
