@@ -2,6 +2,7 @@ import "./style.css";
 import { el, show } from "./ui.js";
 import { showStart as crossword } from "./crossword-game.js";
 import { installOption, startOffline } from "./install.js";
+import { isApp } from "./native.js";
 import { showStart as spotTheSlip } from "./spot-the-slip.js";
 import { showStart as theAOrNothing } from "./the-a-or-nothing.js";
 import { showStart as sayItAnotherWay } from "./say-it-another-way.js";
@@ -43,7 +44,7 @@ const GAMES = [
   {
     id: "say-it-another-way",
     title: "Say It Another Way",
-    text: "Rewrite the sentence with the key word, as in the Cambridge exams.",
+    text: "Rewrite the sentence with the key word, as in many English exams.",
     level: "B1–C1",
     play: sayItAnotherWay,
   },
@@ -110,3 +111,4 @@ function route() {
 window.addEventListener("hashchange", route);
 route();
 startOffline();
+if (isApp) import("./app.js").then(({ startApp }) => startApp());

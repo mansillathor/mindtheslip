@@ -1,6 +1,7 @@
 import { afterPlaying, currentStreak, dayNumber } from "./days.js";
 import { countPending, pickDaily } from "./daily-mix.js";
 import { FULL_POINTS, playExercises, showResults } from "./exercise-round.js";
+import { refreshReminder, reminderPicker } from "./reminder.js";
 import { pending } from "./review.js";
 import { rewriteSource } from "./say-it-another-way.js";
 import { soundSource } from "./sharp-ears.js";
@@ -67,7 +68,7 @@ export function showStart() {
     best: () => currentStreak(habit) && inARow(currentStreak(habit)),
     save,
     play: newRound,
-    extra: waiting ? el("p", { className: "count", textContent: `Mistakes you are still learning: ${waiting}` }) : null,
+    extra: el("div", {}, ...reminderPicker(), ...(waiting ? [el("p", { className: "count", textContent: `Mistakes you are still learning: ${waiting}` })] : [])),
   });
 }
 
@@ -89,6 +90,7 @@ function finish(round, daily) {
     refreshHabit();
     habit = afterPlaying(habit);
     save();
+    refreshReminder();
   }
   const missed = round.results.some((r) => r.points < FULL_POINTS);
   showResults({

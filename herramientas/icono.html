@@ -1,4 +1,4 @@
 <!doctype html><!-- The app icon. herramientas/build_icons.sh turns it into the PNG files of public/. -->
-<style>html,body{margin:0;height:100%;background:#fff4d6}body{display:grid;place-items:center}svg{width:var(--size,78vmin)}</style>
-<script>document.documentElement.style.setProperty("--size", location.hash.slice(1) || "78vmin")</script>
+<style>html,body{margin:0;height:100%;background:#fff4d6}body{display:grid;place-items:center}.clear,.clear body{background:none}svg{width:var(--size,78vmin)}</style>
+<script>if (location.hash.includes("clear")) document.documentElement.className = "clear"; document.documentElement.style.setProperty("--size", location.hash.slice(1).split(",")[0] || "78vmin")</script>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g stroke="#2b2d42" stroke-width="3" stroke-linejoin="round"><path d="M4 9h56v34H34L20 57V43H4z" fill="#2b2d42" transform="translate(0 3)"/><path d="M4 9h56v34H34L20 57V43H4z" fill="#ffd23f"/></g><g fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M26 17H16v18h10M16 26h8" stroke="#ff5d8f"/><path d="M36 35V17l12 18V17" stroke="#4361ee"/></g></svg>

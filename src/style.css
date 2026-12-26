@@ -25,10 +25,23 @@
 body {
   margin: 0;
   min-height: 100vh;
-  padding: 2rem 1rem;
+  /* The notch and the bars of a phone take part of the screen when there is no browser around the page. */
+  --above: 2rem;
+  --beside: 1rem;
+  padding: calc(var(--above) + env(safe-area-inset-top, 0px)) calc(var(--beside) + env(safe-area-inset-right, 0px)) calc(var(--above) + env(safe-area-inset-bottom, 0px)) calc(var(--beside) + env(safe-area-inset-left, 0px));
   background: var(--cream);
   color: var(--ink);
   line-height: 1.4;
+}
+
+/* Keeps the clock of the phone readable when the page moves under it. */
+body::before {
+  content: "";
+  position: fixed;
+  z-index: 5;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  background: var(--cream);
 }
 
 .page {
@@ -687,7 +700,8 @@ mark {
 
 @media (max-width: 600px) {
   body {
-    padding: 1rem 0.9rem;
+    --above: 1rem;
+    --beside: 0.9rem;
   }
 }
 
@@ -862,4 +876,20 @@ mark {
 
 .install {
   margin-top: 2rem;
+}
+
+/* ---------- Daily reminder ---------- */
+
+.clock {
+  min-height: 44px;
+  padding: 0.4rem 0.7rem;
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.clock:disabled {
+  opacity: 0.45;
 }

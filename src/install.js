@@ -1,10 +1,11 @@
 // Installing the web on the home screen, and playing without a connection.
+import { isApp } from "./native.js";
 import { button, el } from "./ui.js";
 
 const place = el("section", { className: "install" });
 let offer = null;
 
-const installed = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const installed = () => isApp || matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 const isApple = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
 function draw() {
@@ -46,5 +47,5 @@ window.addEventListener("appinstalled", () => {
 
 // The service worker keeps a copy of the whole web. It is only created when building.
 export function startOffline() {
-  if (import.meta.env.PROD && "serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+  if (import.meta.env.PROD && !isApp && "serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
 }

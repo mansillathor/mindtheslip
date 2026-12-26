@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mind the Slip</string>
+    <string name="title_activity_main">Mind the Slip</string>
+    <string name="package_name">io.github.mansillathor.mindtheslip</string>
+    <string name="custom_url_scheme">io.github.mansillathor.mindtheslip</string>
+</resources>

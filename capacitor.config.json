@@ -1,0 +1,16 @@
+{
+  "appId": "io.github.mansillathor.mindtheslip",
+  "appName": "Mind the Slip",
+  "webDir": "dist",
+  "backgroundColor": "#fff4d6",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_reminder",
+      "iconColor": "#ff5d8f"
+    },
+    "SystemBars": {
+      "style": "LIGHT",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}
