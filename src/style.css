@@ -878,6 +878,15 @@ mark {
   margin-top: 2rem;
 }
 
+.install-steps {
+  margin: 0 0 1rem;
+  padding-left: 1.4rem;
+}
+
+.install-steps li {
+  margin-bottom: 0.4rem;
+}
+
 /* ---------- Daily reminder ---------- */
 
 .clock {
